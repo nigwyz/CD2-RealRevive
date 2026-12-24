@@ -1,0 +1,34 @@
+﻿ca_info_shop 1905
+ca_info_game_item 17118
+ca_info_item 2476
+ca_info_gun 88
+ca_info_close_combat 4
+ca_info_game_mode 29
+ca_info_drama 8
+ca_info_china_shop 128
+ca_info_china_rand_rule 1808
+ca_info_game_item_exchange 24
+ca_info_trap 29
+ca_info_build_elf 13
+ca_info_consume 24
+ca_info_buff 40
+ca_info_structure_level 15
+ca_info_reward 615
+ca_info_shop_bundle 4
+ca_info_grading 25
+base_items: 4268
+cosmetic ids: 3817
+head frames: 170
+danses offertes: [9900, 9950]
+danses(homme): 1 danses(femme): 1
+missing: {'item': 23, 'game_item': 346, 'gun': 0}
+incompletes tenues: 38
+ak47 equil: {1441: (0.18, 0.556), 1442: (0.18, 0.556), 1443: (0.18, 0.556), 1444: (0.18, 0.556)}
+gun 1542 in table: Carabine de chasse (Epique) 1543: Carabine de chasse (Legendaire)
+item 1005: Lame de givre
+close combat keys: [1001, 1002, 1003, 1005]
+game_item 12090: {'big_icon': 'ui1/bt_salon/noel_obj_cadeau_g.png', 'can_give': 0, 'content': 'قëرفô', 'desc': 'Cadeau de Noel : 5000 contre un coupon dans la Boutique de Noel.', 'display_on': 1, 'icon': 'ui1/bt_salon/noel_obj_cadeau.png', 'id': 12090, 'name': 'Cadeau de Noel', 'rarity': 4, 'type': 18}
+exchange 24: {'exchange_item_cnt': 5000, 'exchange_item_id': 12090, 'item_cnt': 1, 'item_id': 12091, 'off_time': '', 'on_time': ''}
+loot: common 51 by rarity {1: 4, 2: 10, 3: 15, 4: 14, 5: 8} special 9 exotic 15 ammo [2001, 2002, 2003, 2005, 2006]
+special ids [1321, 1322, 1331, 1332, 1451, 1452, 1453, 1671, 1672]
+exotic ids [1621, 1622, 1623, 1631, 1632, 1641, 1642, 1651, 1652, 1661, 1662, 1663, 1681, 1682, 1683]

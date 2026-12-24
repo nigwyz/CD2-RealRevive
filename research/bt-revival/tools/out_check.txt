@@ -1,0 +1,6 @@
+type1 count 87
+gun ids in item type1: 84
+gun ids NOT type1: [('13001', 13, '武装无人机'), ('920019', 20, '干扰音响')]
+type1 not gun: [('1001', '大锤', 10), ('1002', '大刀', 10), ('1003', '双刀', 10)]
+fields total 181, present in all 86: 143, >=80: 144
+min fields per gun: 145

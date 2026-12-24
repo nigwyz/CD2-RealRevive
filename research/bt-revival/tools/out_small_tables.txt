@@ -1,0 +1,1620 @@
+==================== ca_info_battle_battle 6 ====================
+{
+ "1013": {
+  "customized_num": 200,
+  "desc": "靶场",
+  "id": 1013,
+  "player_num": 100,
+  "release": true,
+  "scene_id": 111,
+  "valid_range": [
+   -20000,
+   20000,
+   20000,
+   -20000
+  ]
+ },
+ "1015": {
+  "customized_num": 200,
+  "desc": "全新启明星之谷（测试）",
+  "id": 1015,
+  "player_num": 100,
+  "release": true,
+  "scene_id": 113,
+  "valid_range": [
+   -20000,
+   20000,
+   20000,
+   -20000
+  ]
+ },
+ "1016": {
+  "customized_num": 200,
+  "desc": "全新启明星之谷",
+  "id": 1016,
+  "player_num": 100,
+  "release": true,
+  "scene_id": 114,
+  "valid_range": [
+   -20000,
+   20000,
+   20000,
+   -20000
+  ]
+ },
+ "1017": {
+  "battle_load_conf": [
+   "freshman_guide"
+  ],
+  "customized_num": 1,
+  "desc": "新场景新手指引",
+  "id": 1017,
+  "player_num": 1,
+  "release": true,
+  "scene_id": 115,
+  "valid_range": [
+   -17500,
+   17500,
+   17500,
+   -17500
+  ]
+ },
+ "1018": {
+  "customized_num": 200,
+  "desc": "新场景训练场",
+  "id": 1018,
+  "player_num": 100,
+  "release": true,
+  "scene_id": 115,
+  "valid_range": [
+   -20000,
+   20000,
+   20000,
+   -20000
+  ]
+ },
+ "1019": {
+  "customized_num": 100,
+  "desc": "初心岛",
+  "id": 1019,
+  "player_num": 100,
+  "release": true,
+  "scene_id": 116,
+  "valid_range": [
+   -20000,
+   20000,
+   20000,
+   -20000
+  ]
+ }
+}
+==================== ca_info_drama 8 ====================
+{
+ "1000": {
+  "hurt": 0,
+  "next_safe_radius": 34000,
+  "poision_weather": [
+   "wind"
+  ],
+  "ratio": 0.0001,
+  "safe_radius": 34000,
+  "shrink_last_time": 0,
+  "start_time": 0,
+  "wait_time": 60
+ },
+ "1001": {
+  "hurt": 1,
+  "next_safe_radius": 12288,
+  "poision_weather": [
+   "rain",
+   "wind"
+  ],
+  "ratio": 0.8,
+  "safe_radius": 34000,
+  "shrink_last_time": 180,
+  "start_time": 60,
+  "wait_time": 200
+ },
+ "1002": {
+  "hurt": 2,
+  "next_safe_radius": 6144,
+  "poision_weather": [
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 12288,
+  "shrink_last_time": 90,
+  "start_time": 440,
+  "wait_time": 150
+ },
+ "1003": {
+  "hurt": 3,
+  "next_safe_radius": 4096,
+  "poision_weather": [
+   "lightning",
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 6144,
+  "shrink_last_time": 90,
+  "start_time": 680,
+  "wait_time": 120
+ },
+ "1004": {
+  "hurt": 5,
+  "next_safe_radius": 2048,
+  "poision_weather": [
+   "lightning",
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 4096,
+  "shrink_last_time": 90,
+  "start_time": 890,
+  "wait_time": 120
+ },
+ "1005": {
+  "hurt": 5,
+  "next_safe_radius": 1024,
+  "poision_weather": [
+   "lightning",
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 2048,
+  "shrink_last_time": 60,
+  "start_time": 1100,
+  "wait_time": 120
+ },
+ "1006": {
+  "hurt": 5,
+  "next_safe_radius": 512,
+  "poision_weather": [
+   "lightning",
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 1024,
+  "shrink_last_time": 40,
+  "start_time": 1280,
+  "wait_time": 90
+ },
+ "1007": {
+  "hurt": 5,
+  "next_safe_radius": 0,
+  "poision_weather": [
+   "lightning",
+   "snow",
+   "wind",
+   "rain"
+  ],
+  "ratio": 1.0,
+  "safe_radius": 512,
+  "shrink_last_time": 30,
+  "start_time": 1410,
+  "wait_time": 90
+ }
+}
+==================== ca_info_scene 5 ====================
+{
+ "111": {
+  "scene_name": "bc"
+ },
+ "113": {
+  "scene_name": "upgrade_4096"
+ },
+ "114": {
+  "scene_name": "upgrade_4096"
+ },
+ "115": {
+  "scene_name": "upgrade_4096"
+ },
+ "116": {
+  "scene_name": "cxd"
+ }
+}
+==================== ca_info_close_combat 3 ====================
+{
+ "1001": {
+  "action_time": 1.2,
+  "attach_socket": "hoe",
+  "attack_height_offset": 13.0,
+  "attack_interval": 0.5,
+  "attack_lengh": 20.0,
+  "can_hit_terrain": 1,
+  "hit_effect": "effect/demo/scene_jz_shouji_01.sfx",
+  "hit_effect_size": 1.0,
+  "is_reboundable": true,
+  "name": "锄头",
+  "radius": 5.0,
+  "rebound_interval": [
+   0.1,
+   0.3
+  ],
+  "shape_delay": 0.1,
+  "shape_time": 0.2,
+  "switch_time": 0.5,
+  "weapon_id": 11
+ },
+ "1002": {
+  "action_time": 1.2,
+  "attach_socket": "blade",
+  "attack_height_offset": 13.0,
+  "attack_interval": 0.5,
+  "attack_lengh": 25.0,
+  "can_hit_terrain": 1,
+  "hit_effect": "effect/demo/scene_jz_shouji_01.sfx",
+  "hit_effect_size": 1.0,
+  "is_reboundable": false,
+  "name": "大刀",
+  "radius": 5.0,
+  "rebound_interval": [
+   0.1,
+   0.3
+  ],
+  "shape_delay": 0.1,
+  "shape_time": 0.2,
+  "switch_time": 0.5,
+  "weapon_id": 11
+ },
+ "1003": {
+  "action_time": 1.2,
+  "attach_socket": "blade",
+  "attack_height_offset": 13.0,
+  "attack_interval": 0.5,
+  "attack_lengh": 25.0,
+  "can_hit_terrain": 1,
+  "hit_effect": "effect/demo/scene_jz_shouji_01.sfx",
+  "hit_effect_size": 1.0,
+  "is_reboundable": false,
+  "name": "双刀",
+  "radius": 5.0,
+  "rebound_interval": [
+   0.1,
+   0.3
+  ],
+  "shape_delay": 0.1,
+  "shape_time": 0.2,
+  "switch_time": 0.5,
+  "weapon_id": 11
+ }
+}
+==================== ca_info_show_kill_dist 39 ====================
+{
+ "ag": {
+  "show_dist": 1
+ },
+ "ak47": {
+  "show_dist": 1
+ },
+ "arch": {
+  "show_dist": 1
+ },
+ "as": {
+  "show_dist": 0
+ },
+ "awp": {
+  "show_dist": 1
+ },
+ "bowling": {
+  "show_dist": 1
+ },
+ "chariot": {
+  "show_dist": 0
+ },
+ "d_blade": {
+  "show_dist": 0
+ },
+ "dcp": {
+  "show_dist": 1
+ },
+ "flame": {
+  "show_dist": 0
+ },
+ "flame_ag": {
+  "show_dist": 0
+ },
+ "gatling": {
+  "show_dist": 1
+ },
+ "gl": {
+  "show_dist": 1
+ },
+ "hoe": {
+  "show_dist": 0
+ },
+ "ice_ag": {
+  "show_dist": 0
+ },
+ "konghe": {
+  "show_dist": 1
+ },
+ "m16": {
+  "show_dist": 1
+ },
+ "photon": {
+  "show_dist": 0
+ },
+ "pistol": {
+  "show_dist": 1
+ },
+ "plasma": {
+  "show_dist": 1
+ },
+ "pricker": {
+  "show_dist": 1
+ },
+ "pump": {
+  "show_dist": 1
+ },
+ "revolver": {
+  "show_dist": 1
+ },
+ "rocket": {
+  "show_dist": 1
+ },
+ "sasr": {
+  "show_dist": 1
+ },
+ "scar": {
+  "show_dist": 1
+ },
+ "sg": {
+  "show_dist": 1
+ },
+ "sp": {
+  "show_dist": 1
+ },
+ "storm": {
+  "show_dist": 1
+ },
+ "sword": {
+  "show_dist": 0
+ },
+ "trap": {
+  "show_dist": 0
+ },
+ "trpg": {
+  "show_dist": 0
+ },
+ "ts": {
+  "show_dist": 1
+ },
+ "tsg": {
+  "show_dist": 1
+ },
+ "uav": {
+  "show_dist": 0
+ },
+ "vhs": {
+  "show_dist": 1
+ },
+ "vss": {
+  "show_dist": 1
+ },
+ "we": {
+  "show_dist": 0
+ },
+ "xm8": {
+  "show_dist": 1
+ }
+}
+==================== ca_info_small_img_for_gun 39 ====================
+{
+ "ag": {
+  "id": 21,
+  "kill_effects": 1,
+  "name": "ag",
+  "show_name": "手雷",
+  "url": "ui1/textures/tips_gun6_pic.png"
+ },
+ "ak47": {
+  "id": 12,
+  "kill_effects": 1,
+  "name": "ak47",
+  "show_name": "AK47步枪",
+  "url": "ui1/textures/tips_gun23_pic.png"
+ },
+ "arch": {
+  "id": 19,
+  "kill_effects": 1,
+  "name": "arch",
+  "show_name": "X-1未来弓箭",
+  "url": "ui1/textures/tips_gun9_pic.png"
+ },
+ "as": {
+  "id": 37,
+  "kill_effects": 0,
+  "name": "as",
+  "show_name": "空袭遥控器",
+  "url": "ui1/textures/tips_explosion_pic.png"
+ },
+ "awp": {
+  "id": 13,
+  "kill_effects": 1,
+  "name": "awp",
+  "show_name": "AWP狙击枪",
+  "url": "ui1/textures/tips_gun1_pic.png"
+ },
+ "bowling": {
+  "id": 23,
+  "kill_effects": 1,
+  "name": "bowling",
+  "show_name": "保龄球弹",
+  "url": "ui1/textures/tips_gun6_pic.png"
+ },
+ "chariot": {
+  "id": 26,
+  "kill_effects": 1,
+  "name": "chariot",
+  "show_name": "战车",
+  "url": "ui1/textures/tips_car_pic.png"
+ },
+ "d_blade": {
+  "id": 39,
+  "kill_effects": 1,
+  "name": "d_blade",
+  "show_name": "武士之刃",
+  "url": "ui1/textures/tips_gun39_pic.png"
+ },
+ "dcp": {
+  "id": 29,
+  "kill_effects": 1,
+  "name": "dcp",
+  "show_name": "RG电磁炮",
+  "url": "ui1/textures/tips_gun25_pic.png"
+ },
+ "flame": {
+  "id": 18,
+  "kill_effects": 1,
+  "name": "flame",
+  "show_name": "M5喷火器",
+  "url": "ui1/textures/tips_gun7_pic.png"
+ },
+ "flame_ag": {
+  "id": 35,
+  "kill_effects": 1,
+  "name": "flame_ag",
+  "show_name": "燃烧弹",
+  "url": "ui1/textures/tips_fire_pic.png"
+ },
+ "gatling": {
+  "id": 20,
+  "kill_effects": 1,
+  "name": "gatling",
+  "show_name": "M134加特林",
+  "url": "ui1/textures/tips_gun12_pic.png"
+ },
+ "gl": {
+  "id": 17,
+  "kill_effects": 1,
+  "name": "gl",
+  "show_name": "MGL榴弹发射器",
+  "url": "ui1/textures/tips_gun19_pic.png"
+ },
+ "hoe": {
+  "id": 25,
+  "kill_effects": 1,
+  "name": "hoe",
+  "show_name": "近战武器",
+  "url": "ui1/textures/tips_gun24_pic.png"
+ },
+ "ice_ag": {
+  "id": 38,
+  "kill_effects": 1,
+  "name": "ice_ag",
+  "show_name": "冰冻手雷",
+  "url": "ui1/textures/tips_gun6_pic.png"
+ },
+ "konghe": {
+  "id": 22,
+  "kill_effects": 1,
+  "name": "konghe",
+  "show_name": "恐吓弹",
+  "url": "ui1/textures/tips_gun6_pic.png"
+ },
+ "m16": {
+  "id": 8,
+  "kill_effects": 1,
+  "name": "m16",
+  "show_name": "M16步枪",
+  "url": "ui1/textures/tips_gun8_pic.png"
+ },
+ "photon": {
+  "id": 32,
+  "kill_effects": 1,
+  "name": "photon",
+  "show_name": "P95光子发射器",
+  "url": "ui1/textures/tips_photon_pic.png"
+ },
+ "pistol": {
+  "id": 1,
+  "kill_effects": 1,
+  "name": "pistol",
+  "show_name": "92F手枪",
+  "url": "ui1/textures/tips_gun17_pic.png"
+ },
+ "plasma": {
+  "id": 28,
+  "kill_effects": 1,
+  "name": "plasma",
+  "show_name": "PL等离子冲锋枪",
+  "url": "ui1/textures/tips_gun28_pic.png"
+ },
+ "pricker": {
+  "id": 30,
+  "kill_effects": 1,
+  "name": "pricker",
+  "show_name": "刺针枪",
+  "url": "ui1/textures/tips_gun27_pic.png"
+ },
+ "pump": {
+  "id": 5,
+  "kill_effects": 1,
+  "name": "pump",
+  "show_name": "S1897霰弹枪",
+  "url": "ui1/textures/tips_gun4_pic.png"
+ },
+ "revolver": {
+  "id": 2,
+  "kill_effects": 1,
+  "name": "revolver",
+  "show_name": "P357左轮枪",
+  "url": "ui1/textures/tips_gun2_pic.png"
+ },
+ "rocket": {
+  "id": 16,
+  "kill_effects": 1,
+  "name": "rocket",
+  "show_name": "RPG7火箭筒",
+  "url": "ui1/textures/tips_gun14_pic.png"
+ },
+ "sasr": {
+  "id": 14,
+  "kill_effects": 1,
+  "name": "sasr",
+  "show_name": "PSG-1狙击枪",
+  "url": "ui1/textures/tips_gun13_pic.png"
+ },
+ "scar": {
+  "id": 9,
+  "kill_effects": 1,
+  "name": "scar",
+  "show_name": "SCAR步枪",
+  "url": "ui1/textures/tips_gun11_pic.png"
+ },
+ "sg": {
+  "id": 7,
+  "kill_effects": 1,
+  "name": "sg",
+  "show_name": "UZI冲锋枪",
+  "url": "ui1/textures/tips_gun5_pic.png"
+ },
+ "sp": {
+  "id": 3,
+  "kill_effects": 1,
+  "name": "sp",
+  "show_name": "P229手枪",
+  "url": "ui1/textures/tips_gun21_pic.png"
+ },
+ "storm": {
+  "id": 31,
+  "kill_effects": 1,
+  "name": "storm",
+  "show_name": "ST40超能步枪",
+  "url": "ui1/textures/tips_gun20_pic.png"
+ },
+ "sword": {
+  "id": 34,
+  "kill_effects": 1,
+  "name": "sword",
+  "show_name": "近战武器",
+  "url": "ui1/textures/tips_knife_pic.png"
+ },
+ "trap": {
+  "id": 27,
+  "kill_effects": 1,
+  "name": "trap",
+  "show_name": "陷阱",
+  "url": "ui1/textures/tips_trap_pic.png"
+ },
+ "trpg": {
+  "id": 33,
+  "kill_effects": 1,
+  "name": "trpg",
+  "show_name": "F-1追踪火箭筒",
+  "url": "ui1/textures/tips_gun26_pic.png"
+ },
+ "ts": {
+  "id": 4,
+  "kill_effects": 1,
+  "name": "ts",
+  "show_name": "DTR霰弹枪",
+  "url": "ui1/textures/tips_gun16_pic.png"
+ },
+ "tsg": {
+  "id": 6,
+  "kill_effects": 1,
+  "name": "tsg",
+  "show_name": "UMP9冲锋枪",
+  "url": "ui1/textures/tips_gun18_pic.png"
+ },
+ "uav": {
+  "id": 36,
+  "kill_effects": 1,
+  "name": "uav",
+  "show_name": "无人机",
+  "url": "ui1/textures/tips_gun29_pic.png"
+ },
+ "vhs": {
+  "id": 10,
+  "kill_effects": 1,
+  "name": "vhs",
+  "show_name": "VHS步枪",
+  "url": "ui1/textures/tips_gun10_pic.png"
+ },
+ "vss": {
+  "id": 15,
+  "kill_effects": 1,
+  "name": "vss",
+  "show_name": "VSS狙击枪",
+  "url": "ui1/textures/tips_gun22_pic.png"
+ },
+ "we": {
+  "id": 24,
+  "kill_effects": 1,
+  "name": "we",
+  "show_name": "析构机",
+  "url": "ui1/textures/tips_gun24_pic.png"
+ },
+ "xm8": {
+  "id": 11,
+  "kill_effects": 1,
+  "name": "xm8",
+  "show_name": "XM8步枪",
+  "url": "ui1/textures/tips_gun15_pic.png"
+ }
+}
+==================== ca_info_structure_level 15 ====================
+{
+ "[8001, 1]": {
+  "create_duration": 4,
+  "creating_sfx_path": "effects/fx/scene/structure_wall_01d.sfx",
+  "increase_hp": 0,
+  "max_hp": 100,
+  "name": "竖墙（1级）",
+  "pbr_model_path": "model_regular/structure/wall_pbr_lv1.gim",
+  "start_hp": 100
+ },
+ "[8001, 2]": {
+  "create_duration": 6,
+  "creating_sfx_path": "effects/fx/scene/structure_wall_01d.sfx",
+  "increase_hp": 10,
+  "max_hp": 180,
+  "name": "竖墙（2级）",
+  "pbr_model_path": "model_regular/structure/wall_pbr_lv2.gim",
+  "start_hp": 120
+ },
+ "[8001, 3]": {
+  "create_duration": 8,
+  "creating_sfx_path": "effects/fx/scene/structure_wall_01d.sfx",
+  "increase_hp": 15,
+  "max_hp": 280,
+  "name": "竖墙（3级）",
+  "pbr_model_path": "model_regular/structure/wall_pbr_lv3.gim",
+  "start_hp": 160
+ },
+ "[8001, 4]": {
+  "create_duration": 10,
+  "creating_sfx_path": "effects/fx/scene/structure_wall_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 380,
+  "name": "竖墙（4级）",
+  "pbr_model_path": "model_regular/structure/wall_pbr_lv4.gim",
+  "start_hp": 180
+ },
+ "[8001, 5]": {
+  "create_duration": 12,
+  "creating_sfx_path": "effects/fx/scene/structure_wall_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 440,
+  "name": "竖墙（5级）",
+  "pbr_model_path": "model_regular/structure/wall_pbr_lv5.gim",
+  "start_hp": 200
+ },
+ "[8002, 1]": {
+  "create_duration": 4,
+  "creating_sfx_path": "effects/fx/scene/structure_floor_01d.sfx",
+  "increase_hp": 0,
+  "max_hp": 80,
+  "name": "水平板（1级）",
+  "pbr_model_path": "model_regular/structure/floor_pbr_lv1.gim",
+  "start_hp": 80
+ },
+ "[8002, 2]": {
+  "create_duration": 6,
+  "creating_sfx_path": "effects/fx/scene/structure_floor_01d.sfx",
+  "increase_hp": 10,
+  "max_hp": 150,
+  "name": "水平板（2级）",
+  "pbr_model_path": "model_regular/structure/floor_pbr_lv2.gim",
+  "start_hp": 90
+ },
+ "[8002, 3]": {
+  "create_duration": 8,
+  "creating_sfx_path": "effects/fx/scene/structure_floor_01d.sfx",
+  "increase_hp": 15,
+  "max_hp": 250,
+  "name": "水平板（3级）",
+  "pbr_model_path": "model_regular/structure/floor_pbr_lv3.gim",
+  "start_hp": 130
+ },
+ "[8002, 4]": {
+  "create_duration": 10,
+  "creating_sfx_path": "effects/fx/scene/structure_floor_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 350,
+  "name": "水平板（4级）",
+  "pbr_model_path": "model_regular/structure/floor_pbr_lv4.gim",
+  "start_hp": 150
+ },
+ "[8002, 5]": {
+  "create_duration": 12,
+  "creating_sfx_path": "effects/fx/scene/structure_floor_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 400,
+  "name": "水平板（5级）",
+  "pbr_model_path": "model_regular/structure/floor_pbr_lv5.gim",
+  "start_hp": 160
+ },
+ "[8003, 1]": {
+  "create_duration": 4,
+  "creating_sfx_path": "effects/fx/scene/structure_upstair_01d.sfx",
+  "increase_hp": 0,
+  "max_hp": 80,
+  "name": "斜坡（1级）",
+  "pbr_model_path": "model_regular/structure/upstair_pbr_lv1.gim",
+  "start_hp": 80
+ },
+ "[8003, 2]": {
+  "create_duration": 6,
+  "creating_sfx_path": "effects/fx/scene/structure_upstair_01d.sfx",
+  "increase_hp": 10,
+  "max_hp": 150,
+  "name": "斜坡（2级）",
+  "pbr_model_path": "model_regular/structure/upstair_pbr_lv2.gim",
+  "start_hp": 90
+ },
+ "[8003, 3]": {
+  "create_duration": 8,
+  "creating_sfx_path": "effects/fx/scene/structure_upstair_01d.sfx",
+  "increase_hp": 15,
+  "max_hp": 250,
+  "name": "斜坡（3级）",
+  "pbr_model_path": "model_regular/structure/upstair_pbr_lv3.gim",
+  "start_hp": 130
+ },
+ "[8003, 4]": {
+  "create_duration": 10,
+  "creating_sfx_path": "effects/fx/scene/structure_upstair_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 350,
+  "name": "斜坡（4级）",
+  "pbr_model_path": "model_regular/structure/upstair_pbr_lv4.gim",
+  "start_hp": 150
+ },
+ "[8003, 5]": {
+  "create_duration": 12,
+  "creating_sfx_path": "effects/fx/scene/structure_upstair_01d.sfx",
+  "increase_hp": 20,
+  "max_hp": 400,
+  "name": "斜坡（5级）",
+  "pbr_model_path": "model_regular/structure/upstair_pbr_lv5.gim",
+  "start_hp": 160
+ }
+}
+==================== ca_info_temperature_const 27 ====================
+{
+ "BATTLE_ID": [
+  1015,
+  1016
+ ],
+ "BONFIRE_FLAME_BUFF_ID": 31,
+ "BONFIRE_FLAME_CHARIOT_DAMAGE": 20,
+ "BONFIRE_FLAME_HEIGHT": 5,
+ "BONFIRE_FLAME_PLAYER_DAMAGE": 10,
+ "BONFIRE_FLAME_RADIUS": 3,
+ "BONFIRE_FLAME_RELATIVE_POS": [
+  0,
+  6,
+  0
+ ],
+ "BONFIRE_FLAME_STRUCT_DAMAGE": 20,
+ "BONFIRE_POINT": [
+  [
+   -6680.1,
+   1441.36,
+   10160.75
+  ],
+  [
+   -6733.5,
+   1114.77,
+   11606.24
+  ],
+  [
+   -6961.61,
+   1154.28,
+   12510.83
+  ],
+  [
+   -7821.25,
+   1087.46,
+   10575.24
+  ],
+  [
+   -7727.47,
+   1190.0,
+   14358.86
+  ],
+  [
+   -7380.91,
+   1178.69,
+   15861.17
+  ],
+  [
+   -7688.62,
+   1295.93,
+   16567.74
+  ],
+  [
+   -8027.67,
+   1265.93,
+   11920.23
+  ],
+  [
+   -8137.53,
+   1299.99,
+   13587.0
+  ],
+  [
+   -8096.8,
+   718.84,
+   17965.25
+  ],
+  [
+   -8970.16,
+   808.82,
+   7503.29
+  ],
+  [
+   -9023.21,
+   1191.56,
+   9569.42
+  ],
+  [
+   -8656.65,
+   1119.77,
+   10281.36
+  ],
+  [
+   -9243.78,
+   1890.25,
+   12384.66
+  ],
+  [
+   -8905.88,
+   1592.52,
+   13057.66
+  ],
+  [
+   -9853.11,
+   734.16,
+   7408.26
+  ],
+  [
+   -9706.26,
+   1257.51,
+   10399.36
+  ],
+  [
+   -9473.36,
+   1190.0,
+   16522.89
+  ],
+  [
+   -10403.46,
+   1337.95,
+   8431.83
+  ],
+  [
+   -10090.98,
+   1855.21,
+   9498.37
+  ],
+  [
+   -9943.71,
+   1382.72,
+   11334.9
+  ],
+  [
+   -10544.99,
+   1641.89,
+   12352.13
+  ],
+  [
+   -10264.47,
+   1402.92,
+   14316.65
+  ],
+  [
+   -10529.59,
+   1449.52,
+   15917.82
+  ],
+  [
+   -11067.39,
+   1536.87,
+   9889.54
+  ],
+  [
+   -11725.4,
+   1680.47,
+   9373.68
+  ],
+  [
+   -11719.74,
+   1301.32,
+   10288.3
+  ],
+  [
+   -12061.91,
+   1819.8,
+   13878.63
+  ],
+  [
+   -12141.63,
+   1503.29,
+   14765.49
+  ],
+  [
+   -11858.07,
+   1330.05,
+   16200.26
+  ],
+  [
+   -12287.32,
+   707.04,
+   18668.79
+  ],
+  [
+   -12851.18,
+   1435.0,
+   15622.21
+  ],
+  [
+   -13412.96,
+   1419.49,
+   11821.06
+  ],
+  [
+   -13947.07,
+   1749.63,
+   9858.19
+  ],
+  [
+   -15215.21,
+   2030.0,
+   12520.57
+  ],
+  [
+   -15108.13,
+   1765.02,
+   14513.58
+  ],
+  [
+   -15143.98,
+   740.82,
+   17069.84
+  ],
+  [
+   -15699.63,
+   2275.0,
+   10785.64
+  ],
+  [
+   -16698.52,
+   2220.02,
+   13928.47
+  ],
+  [
+   -17561.7,
+   1433.59,
+   9602.41
+  ],
+  [
+   -17874.66,
+   1232.93,
+   15963.68
+  ],
+  [
+   -1236.29,
+   945.63,
+   10474.31
+  ],
+  [
+   -1618.01,
+   1035.02,
+   6416.4
+  ],
+  [
+   -1683.57,
+   1051.23,
+   7373.29
+  ],
+  [
+   -2008.86,
+   944.97,
+   11868.86
+  ],
+  [
+   -2090.69,
+   801.59,
+   13099.03
+  ],
+  [
+   -2647.67,
+   1050.0,
+   9649.85
+  ],
+  [
+   -3931.32,
+   1121.97,
+   6229.16
+  ],
+  [
+   -3731.37,
+   1120.0,
+   7040.76
+  ],
+  [
+   -4102.15,
+   1332.51,
+   8654.07
+  ],
+  [
+   -4135.48,
+   1225.3,
+   10546.82
+  ],
+  [
+   -3598.21,
+   1119.93,
+   11190.44
+  ],
+  [
+   -4191.95,
+   901.35,
+   12077.98
+  ],
+  [
+   -4792.96,
+   837.54,
+   13048.48
+  ],
+  [
+   -5261.21,
+   1490.38,
+   10474.08
+  ],
+  [
+   -5058.35,
+   733.38,
+   14004.15
+  ],
+  [
+   -6041.79,
+   977.68,
+   12171.71
+  ],
+  [
+   -5793.25,
+   803.84,
+   14937.45
+  ],
+  [
+   -5986.93,
+   874.83,
+   18124.64
+  ],
+  [
+   -239.51,
+   1015.35,
+   8829.55
+  ],
+  [
+   -296.57,
+   910.0,
+   10865.89
+  ],
+  [
+   733.57,
+   1173.26,
+   8341.05
+  ],
+  [
+   328.58,
+   944.92,
+   10386.03
+  ],
+  [
+   433.44,
+   899.03,
+   12422.08
+  ],
+  [
+   1787.84,
+   1033.92,
+   11080.33
+  ],
+  [
+   2461.21,
+   1049.9,
+   9937.97
+  ],
+  [
+   3350.05,
+   780.55,
+   12488.63
+  ],
+  [
+   3124.95,
+   712.5,
+   14079.82
+  ],
+  [
+   5270.87,
+   1030.0,
+   12158.88
+  ],
+  [
+   5910.3,
+   751.68,
+   13461.5
+  ]
+ ],
+ "BONFIRE_WARM_BUFF_ID": 30,
+ "BONFIRE_WARM_RADIUS": 75,
+ "GAME_MODE_EXCLUDE": [
+  2,
+  19,
+  22,
+  16,
+  25,
+  26,
+  28,
+  29,
+  30
+ ],
+ "LOWER_TEMPERATURE_DAMAGE_ITRL": 18,
+ "LOWER_TEMPERATURE_HURT": 1,
+ "LOWER_TEMPERATURE_SHIVER_ITRL": 21,
+ "LOW_TEMPERATURE_SHIVER_ITRL": 27,
+ "PLAYER_IN_FLAME_TICK": 0.2,
+ "PLAYER_NORMAL_TEMPERATURE": 37,
+ "PLAYER_TEMPERATURE_LOW": 35,
+ "PLAYER_TEMPERATURE_LOWER": 33,
+ "PLAYER_TEMPERATURE_LOWEST": 32,
+ "SHIVER_DELAY": 0.2,
+ "SHIVER_DURATION": 2,
+ "SNOW_AREA": [
+  [
+   [
+    -19700,
+    19637
+   ],
+   [
+    -4821,
+    19637
+   ],
+   [
+    -4821,
+    7646
+   ],
+   [
+    -19700,
+    7646
+   ]
+  ],
+  [
+   [
+    -4821,
+    15727
+   ],
+   [
+    2680,
+    15727
+   ],
+   [
+    2680,
+    9554
+   ],
+   [
+    -4821,
+    9554
+   ]
+  ],
+  [
+   [
+    -11564,
+    9204
+   ],
+   [
+    -3728,
+    9204
+   ],
+   [
+    -3728,
+    6763
+   ],
+   [
+    -11564,
+    6763
+   ]
+  ],
+  [
+   [
+    -4821,
+    9554
+   ],
+   [
+    2680,
+    9554
+   ],
+   [
+    -3740,
+    5187
+   ]
+  ]
+ ],
+ "TEMPERATURE_COOL_BUFF_ID": 28,
+ "TEMPERATURE_RECOVER_BUFF_ID": 29,
+ "THERMOMETER_HIDE_DELAY": 5
+}
+==================== ca_info_buff 40 ====================
+{
+ "1": {
+  "circle_effect": "effects/fx/common/buff_03x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 5.0,
+  "first_effect": "effects/fx/common/buff_01x.sfx",
+  "first_effect_size": 1.0,
+  "name": "混乱"
+ },
+ "10": {
+  "circle_effect": "effects/fx/common/buff_04x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 2.0,
+  "first_effect_size": 1.0,
+  "name": "昏迷"
+ },
+ "11": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3600.0,
+  "exclusive_buff": [
+   24
+  ],
+  "first_effect_size": 1.0,
+  "name": "冲刺"
+ },
+ "12": {
+  "circle_effect_size": 1.0,
+  "effect_time": 0.3,
+  "first_effect_size": 1.0,
+  "name": "击退"
+ },
+ "13": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3600.0,
+  "first_effect_size": 1.0,
+  "name": "炸飞"
+ },
+ "14": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "刺针枪优秀"
+ },
+ "15": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "刺针枪传说"
+ },
+ "16": {
+  "circle_effect_size": 2.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "三军免伤"
+ },
+ "17": {
+  "circle_effect": "effects/fx/weapon/fireshoothit_01z.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 5.0,
+  "first_effect_size": 1.0,
+  "name": "燃烧弹灼伤人"
+ },
+ "18": {
+  "circle_effect": "effects/fx/weapon/fireshoothit_01z.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 5.0,
+  "first_effect_size": 1.0,
+  "name": "燃烧弹烧建筑"
+ },
+ "19": {
+  "circle_effect_size": 1.0,
+  "effect_time": 500.0,
+  "first_effect_size": 1.0,
+  "name": "自创舞蹈buff"
+ },
+ "2": {
+  "circle_effect_size": 1.0,
+  "effect_time": 5.0,
+  "exclusive_buff": [
+   24
+  ],
+  "first_effect_size": 1.0,
+  "name": "跳舞"
+ },
+ "20": {
+  "circle_effect": "effects/fx/weapon/fireshoothit_01z.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "纷争领域-燃烧"
+ },
+ "21": {
+  "circle_effect": "effects/fx/shader/shouhu_04x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 90.0,
+  "first_effect_size": 1.0,
+  "name": "守护队长-鹰眼"
+ },
+ "22": {
+  "circle_effect": "effects/fx/shader/shouhu_04x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 120.0,
+  "first_effect_size": 1.0,
+  "name": "守护队长-坚韧"
+ },
+ "23": {
+  "circle_effect": "effects/fx/shader/shouhu_04x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 45.0,
+  "first_effect_size": 1.0,
+  "name": "守护队长-急救"
+ },
+ "24": {
+  "circle_effect": "effects/fx/weapon/nljt_02y.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 20.0,
+  "first_effect_size": 1.0,
+  "name": "超能力",
+  "params": {
+   "inc": 2,
+   "jump_inc_h": 2,
+   "jump_inc_v": 2.2
+  }
+ },
+ "25": {
+  "circle_effect_size": 1.0,
+  "effect_time": 5.2,
+  "first_effect_size": 1.0,
+  "name": "载具绷带"
+ },
+ "26": {
+  "circle_effect_size": 1.0,
+  "effect_time": 5.2,
+  "first_effect_size": 1.0,
+  "name": "载具血量护盾buff",
+  "params": {
+   "heal_hp": 20,
+   "heal_shield": 20
+  }
+ },
+ "27": {
+  "circle_effect_size": 1.0,
+  "effect_time": 50.2,
+  "first_effect_size": 1.0,
+  "name": "大黄蜂初始护盾buff",
+  "params": {
+   "heal_hp": 20,
+   "heal_shield": 20
+  }
+ },
+ "28": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3600.0,
+  "first_effect_size": 1.0,
+  "name": "体温降低",
+  "params": {
+   "interval": 3,
+   "tp_dec": 0.05
+  }
+ },
+ "29": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3600.0,
+  "first_effect_size": 1.0,
+  "name": "体温回复",
+  "params": {
+   "interval": 1,
+   "tp_inc": 1
+  }
+ },
+ "3": {
+  "circle_effect": "effects/fx/weapon/fireshoothit_01z.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "燃烧"
+ },
+ "30": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3600.0,
+  "first_effect_size": 1.0,
+  "name": "篝火取暖",
+  "params": {
+   "interval": 0.5,
+   "tp_inc": 1
+  }
+ },
+ "31": {
+  "circle_effect": "effects/fx/weapon/fireshoothit_01z.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "篝火灼烧人"
+ },
+ "32": {
+  "circle_effect_size": 1.0,
+  "effect_time": 1.0,
+  "first_effect_size": 1.0,
+  "name": "冰冷喷射伤害"
+ },
+ "33": {
+  "circle_effect_size": 1.0,
+  "effect_time": 1.0,
+  "first_effect_size": 1.0,
+  "name": "烈焰喷射伤害"
+ },
+ "34": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "冰冷喷射减速",
+  "params": {
+   "dec": 0.5
+  }
+ },
+ "35": {
+  "circle_effect_size": 1.0,
+  "effect_time": 5.0,
+  "first_effect_size": 1.0,
+  "name": "烈焰喷射持续伤害"
+ },
+ "36": {
+  "circle_effect_size": 1.0,
+  "effect_time": 20.0,
+  "exclusive_buff": [
+   37
+  ],
+  "first_effect_size": 1.0,
+  "hit_buffs": [
+   38
+  ],
+  "name": "火之祝福"
+ },
+ "37": {
+  "circle_effect_size": 1.0,
+  "effect_time": 20.0,
+  "exclusive_buff": [
+   36
+  ],
+  "first_effect_size": 1.0,
+  "hit_buffs": [
+   39
+  ],
+  "name": "冰之祝福"
+ },
+ "38": {
+  "circle_effect": "effects/fx/common/huoyan_buff_01c.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 4.0,
+  "first_effect_size": 1.0,
+  "name": "火之祝福-燃烧",
+  "params": {
+   "damage_ratio": 0.07
+  }
+ },
+ "39": {
+  "circle_effect": "effects/fx/common/bingshuang_buff_01c.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "冰之祝福-减速",
+  "params": {
+   "dec": 0.5
+  }
+ },
+ "4": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "蜂巢伤害",
+  "params": {
+   "max_times": 6
+  }
+ },
+ "5": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "减速",
+  "params": {
+   "dec": 0.05
+  }
+ },
+ "6": {
+  "circle_effect": "effects/fx/common/fengchao_buff.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect_size": 1.0,
+  "name": "蜂巢混乱"
+ },
+ "7": {
+  "circle_effect_size": 1.0,
+  "effect_time": 25.0,
+  "first_effect_size": 1.0,
+  "name": "护盾饮料",
+  "params": {
+   "hp": 1,
+   "interval": 1,
+   "shield": 1
+  }
+ },
+ "8": {
+  "circle_effect_size": 1.0,
+  "effect_time": 3.0,
+  "first_effect": "effects/fx/weapon/ice_02y.sfx",
+  "first_effect_size": 1.0,
+  "name": "冰冻手雷"
+ },
+ "9": {
+  "circle_effect": "effects/fx/common/buff_04x.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 2.0,
+  "first_effect_size": 1.0,
+  "name": "电击昏迷"
+ },
+ "902": {
+  "circle_effect": "effects/fx/weapon/hdhf_01y.sfx",
+  "circle_effect_size": 1.0,
+  "effect_time": 20.0,
+  "first_effect_size": 1.0,
+  "name": "精华药剂",
+  "params": {
+   "interval": 1,
+   "shield": 3.5
+  }
+ }
+}

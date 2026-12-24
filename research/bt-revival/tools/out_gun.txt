@@ -1,0 +1,239 @@
+=== ca_info_gun: 86 entries ===
+fields (181):
+ads_coe:86, ads_position:86, aim_ads_coe:86, aim_ads_position:86, aim_auto_shoot:86, aim_deviation_coe:86, aim_recoil_coe:86, aim_shoot_ui_enlarge_time:86, aim_shoot_ui_recovery_time:86, aim_shoot_ui_size:86, aim_time:86, attach_socket:86, attack_duration:86, auto_position:86, auto_reload:86, auto_shoot_delay:86, auto_shoot_distance_coe:86, auto_shoot_distance_sight:86, auto_shoot_pitch_width:86, auto_shoot_target_width:86, auto_shoot_yaw_width:86, be_rebound_pct:86, boom_effect:86, boom_effect_size:86, boom_min_damage:86, boom_range:86, bullet_cap:86, bullet_gravity:86, bullet_hole_effect_size:86, bullet_model_size:86, bullet_num_per_shot:86, bullet_range_coe:86, bullet_shrink_interval:86, bullet_size:86, bullet_speed:86, bullet_time:86, can_hit_terrain:86, can_switch_clip:86, capacity:86, capacity_ex:86, cone_angle:86, crosshair_scale_frame:86, crosshair_shrink_scale:86, crosshair_size_pct:86, crosshair_type:86, crouch_deviation_coe:86, crouch_recoil_coe:86, cylinder_range:86, decelerate_acceleration:86, delayed_boom_time:86, destruct_use:86, deviation_reduce_coe:86, deviation_reduce_num:86, deviation_weight:86, fast_clip_reload_coe:86, fire_range:86, fire_sound_num:86, first_few_recoil_pitch_coe:86, first_few_recoil_yaw_coe:86, first_few_recoil_yaw_nums:86, fps_crouch_aim_anim:86, fps_stand_aim_anim:86, fps_stand_shoot_anim:86, fps_stand_switch_anim:86, gun_des:86, gun_name:86, gun_type:86, hit_boom:86, hit_effect:86, hit_effect_size:86, hit_stop:86, hold_gun_speed_coe:86, impact_sound:86, impact_sound_switch:86, instant_hit:86, jump_deviation_coe:86, jump_recoil_coe:86, lie_deviation_coe:86, lie_recoil_coe:86, max_boom_time:86, max_crosshair_radius:86, max_crosshair_zoom_velocity:86, max_damage:86, max_deviation_angle:86, max_recoil_decay_rate:86, max_recoil_deviation:86, max_recoil_pitch_speed:86, max_recoil_roll_speed:86, max_recoil_time:86, max_recoil_yaw_speed:86, min_crosshair_radius:86, min_deviation_angle:86, min_hit_effect_size:86, min_tra_bul_size:86, name:86, pc_bullet_gravity:86, pc_deviation_coe:86, pc_recoil_coe:86, pc_running_fire_num:86, pitch_recover_reset_limit:86, recoil_decay_rate:86, recoil_decay_time:86, recoil_deviation:86, recoil_recover_ads_coe:86, recover_acceleration:86, recover_delay:86, recover_percent:86, recover_speed:86, recover_time:86, reload_time:86, roll_time:86, running_fire_interval:86, running_fire_num:86, scattering_angle:86, shoot_anim_time:86, shoot_end_sound:86, shoot_sound_loop:86, show_aim_loading:86, single_reload_time:86, single_sound:86, stand_deviation_coe:86, stand_recoil_coe:86, start_distance:86, strong_distance:86, switch_time:86, tips_fire_range:86, tips_max_damage:86, tips_precise:86, tips_shoot_speed:86, tips_stability:86, tps_crouch_aim_anim:86, tps_stand_aim_anim:86, tps_stand_shoot_anim:86, tps_stand_switch_anim:86, trail_length:86, trajectory_effect_path:86, walk_deviation_coe:86, walk_recoil_coe:86, weapon_id:86, wptrail:86, yaw_hit_distance:86, yaw_recover_reset_limit:86, zeroing_distance:86, auto_shoot_stop_delay:83, fps_stand_reload_anim:78, tps_stand_reload_anim:78, fps_stand_handup_anim:77, tps_stand_handup_anim:77, max_tra_bul_size:64, aim_camera_speed_coe:62, before_aim_ads_coe:62, zoom_scale:62, bullet_type:61, unaim_time:58, bullet_smog_time:43, tps_shoulder_fire_anim:40, clip_model_path:36, bullet_model_path:31, special_field:27, bullet_model_path_lod1:17, aim_ui_size:15, gunsight_type:15, shoot_target_disable:13, post_fire_anim:6, support_post_fire:6, bullet_effect:5, bullet_effect_path:5, fps_stand_post_reload_anim:3, fps_stand_pre_reload_anim:3, tps_stand_post_reload_anim:3, tps_stand_pre_reload_anim:3, attack_anim:2, pre_attack_anim:2, fps_crouch_move_shoot:2, fps_crouch_preparatory_shooting:2, fps_stand_move_shoot:2, fps_stand_preparatory_shooting:2, tps_crouch_move_shoot:2, tps_crouch_preparatory_shooting:2, tps_stand_move_shoot:2, tps_stand_preparatory_shooting:2
+
+--- sample full entry 1011 ---
+{
+ "ads_coe": 0.0,
+ "ads_position": 14,
+ "aim_ads_coe": 0.0,
+ "aim_ads_position": 14,
+ "aim_auto_shoot": 0,
+ "aim_deviation_coe": 0.02,
+ "aim_recoil_coe": 0.8,
+ "aim_shoot_ui_enlarge_time": 0.035,
+ "aim_shoot_ui_recovery_time": 0.1,
+ "aim_shoot_ui_size": 1.06,
+ "aim_time": 0.0,
+ "attach_socket": "weapon",
+ "attack_duration": 0.2,
+ "auto_position": 0,
+ "auto_reload": 1,
+ "auto_shoot_delay": 0.0,
+ "auto_shoot_distance_coe": 1.0,
+ "auto_shoot_distance_sight": 30,
+ "auto_shoot_pitch_width": 8.0,
+ "auto_shoot_target_width": 82.0,
+ "auto_shoot_yaw_width": 4.8,
+ "be_rebound_pct": 0.0,
+ "boom_effect": "",
+ "boom_effect_size": 0.0,
+ "boom_min_damage": 0.35,
+ "boom_range": 20.0,
+ "bullet_cap": 999,
+ "bullet_gravity": 0.0,
+ "bullet_hole_effect_size": 0.35,
+ "bullet_model_size": 0.0,
+ "bullet_num_per_shot": 1,
+ "bullet_range_coe": 0.1,
+ "bullet_shrink_interval": 0.0,
+ "bullet_size": 0.0,
+ "bullet_speed": 2000,
+ "bullet_time": 5.0,
+ "can_hit_terrain": 1,
+ "can_switch_clip": 0,
+ "capacity": 999,
+ "capacity_ex": 3,
+ "cone_angle": 0.0,
+ "crosshair_scale_frame": 3,
+ "crosshair_shrink_scale": 0.7,
+ "crosshair_size_pct": 0.5,
+ "crosshair_type": 3,
+ "crouch_deviation_coe": 1.0,
+ "crouch_recoil_coe": 0.6,
+ "cylinder_range": 0.0,
+ "decelerate_acceleration": 1.0,
+ "delayed_boom_time": 0.0,
+ "destruct_use": 1,
+ "deviation_reduce_coe": 0.5,
+ "deviation_reduce_num": 3.0,
+ "deviation_weight": 1.0,
+ "fast_clip_reload_coe": 0.6,
+ "fire_range": 30,
+ "fire_sound_num": 1,
+ "first_few_recoil_pitch_coe": 0.5,
+ "first_few_recoil_yaw_coe": 0.5,
+ "first_few_recoil_yaw_nums": 3.0,
+ "fps_crouch_aim_anim": "stand_shoot_we",
+ "fps_stand_aim_anim": "stand_shoot_we",
+ "fps_stand_reload_anim": "stand_reload_flame",
+ "fps_stand_shoot_anim": "stand_fire_we_loop",
+ "fps_stand_switch_anim": "stand_switch_we",
+ "gun_des": "析构机",
+ "gun_name": "we",
+ "gun_type": 11,
+ "hit_boom": 1,
+ "hit_effect": "effects/fx/weapon/playshouji_01x.sfx",
+ "hit_effect_size": 1.1,
+ "hit_stop": 0,
+ "hold_gun_speed_coe": 1.0,
+ "impact_sound": "",
+ "impact_sound_switch": 0,
+ "instant_hit": 0,
+ "jump_deviation_coe": 1.0,
+ "jump_recoil_coe": 1.3,
+ "lie_deviation_coe": 0.6,
+ "lie_recoil_coe": 0.5,
+ "max_boom_time": 5.0,
+ "max_crosshair_radius": 20.0,
+ "max_crosshair_zoom_velocity": 200.0,
+ "max_damage": 10,
+ "max_deviation_angle": 2.0,
+ "max_recoil_decay_rate": 0.0,
+ "max_recoil_deviation": 0.0,
+ "max_recoil_pitch_speed": 1.0,
+ "max_recoil_roll_speed": 4.0,
+ "max_recoil_time": 0.1005,
+ "max_recoil_yaw_speed": 1.0,
+ "min_crosshair_radius": 0.4,
+ "min_deviation_angle": 2.0,
+ "min_hit_effect_size": 0.7,
+ "min_tra_bul_size": 0.0,
+ "name": "析构机",
+ "pc_bullet_gravity": 0.0,
+ "pc_deviation_coe": 1.2,
+ "pc_recoil_coe": 1.1,
+ "pc_running_fire_num": -1,
+ "pitch_recover_reset_limit": 0.611338286569,
+ "recoil_decay_rate": 0.0,
+ "recoil_decay_time": 0.24,
+ "recoil_deviation": 0.0,
+ "recoil_recover_ads_coe": 0.0,
+ "recover_acceleration": 1.50259206438,
+ "recover_delay": 0.102,
+ "recover_percent": 1.0,
+ "recover_speed": 1.39063942737,
+ "recover_time": 0.4,
+ "reload_time": 3.0,
+ "roll_time": 0.07,
+ "running_fire_interval": 0.0,
+ "running_fire_num": -1,
+ "scattering_angle": 15.0,
+ "shoot_anim_time": 0.6,
+ "shoot_end_sound": "we_end",
+ "shoot_sound_loop": 1,
+ "show_aim_loading": 0,
+ "single_reload_time": 0.0,
+ "single_sound": "we_launch",
+ "stand_deviation_coe": 1.0,
+ "stand_recoil_coe": 1.0,
+ "start_distance": 250,
+ "strong_distance": 100,
+ "switch_time": 0.3,
+ "tips_fire_range": 0.024861878453,
+ "tips_max_damage": 0.1,
+ "tips_precise": 0.0294117647059,
+ "tips_shoot_speed": 0.333,
+ "tips_stability": 0.543258034283,
+ "tps_crouch_aim_anim": "stand_shoot_we",
+ "tps_stand_aim_anim": "stand_shoot_we",
+ "tps_stand_reload_anim": "stand_reload_flame",
+ "tps_stand_shoot_anim": "stand_fire_we_loop",
+ "tps_stand_switch_anim": "stand_switch_we",
+ "trail_length": 0,
+ "trajectory_effect_path": "",
+ "walk_deviation_coe": 1.0,
+ "walk_recoil_coe": 1.2,
+ "weapon_id": 9,
+ "wptrail": 1,
+ "yaw_hit_distance": 30.0,
+ "yaw_recover_reset_limit": 0.611338286569,
+ "zeroing_distance": "1000"
+}
+--- ALL gun rows (key, gun_name, name?, gun_type, class/type fields, capacities) ---
+1011 {"gun_name": "we", "name": "析构机", "gun_type": 11, "capacity": 999, "shoot_anim_time": 0.6}
+1101 {"gun_name": "pistol", "name": "92F手枪(精良)", "gun_type": 1, "capacity": 15, "shoot_anim_time": 0.235}
+1102 {"gun_name": "pistol", "name": "92F手枪(稀有)", "gun_type": 1, "capacity": 15, "shoot_anim_time": 0.235}
+1103 {"gun_name": "pistol", "name": "92F手枪(史诗)", "gun_type": 1, "capacity": 15, "shoot_anim_time": 0.235}
+1111 {"gun_name": "revolver", "name": "P357左轮枪(普通)", "gun_type": 1, "capacity": 6, "shoot_anim_time": 0.5}
+1112 {"gun_name": "revolver", "name": "P357左轮枪(精良)", "gun_type": 1, "capacity": 6, "shoot_anim_time": 0.5}
+1113 {"gun_name": "revolver", "name": "P357左轮枪(稀有)", "gun_type": 1, "capacity": 6, "shoot_anim_time": 0.5}
+1121 {"gun_name": "sp", "name": "P229手枪(精良)", "gun_type": 1, "capacity": 10, "shoot_anim_time": 0.35}
+1122 {"gun_name": "sp", "name": "P229手枪(稀有)", "gun_type": 1, "capacity": 10, "shoot_anim_time": 0.35}
+1123 {"gun_name": "sp", "name": "P229手枪(史诗)", "gun_type": 1, "capacity": 13, "shoot_anim_time": 0.35}
+1201 {"gun_name": "ts", "name": "DTR霰弹枪(精良)", "gun_type": 2, "capacity": 6, "shoot_anim_time": 0.5}
+1202 {"gun_name": "ts", "name": "DTR霰弹枪(稀有)", "gun_type": 2, "capacity": 6, "shoot_anim_time": 0.5}
+1203 {"gun_name": "ts", "name": "DTR霰弹枪(史诗)", "gun_type": 2, "capacity": 8, "shoot_anim_time": 0.5}
+1211 {"gun_name": "pump", "name": "S1897霰弹枪(普通)", "gun_type": 2, "capacity": 5, "shoot_anim_time": 1.2}
+1212 {"gun_name": "pump", "name": "S1897霰弹枪(精良)", "gun_type": 2, "capacity": 5, "shoot_anim_time": 1.2}
+1213 {"gun_name": "pump", "name": "S1897霰弹枪(稀有)", "gun_type": 2, "capacity": 5, "shoot_anim_time": 1.2}
+1301 {"gun_name": "tsg", "name": "UMP9冲锋枪(精良)", "gun_type": 3, "capacity": 30, "shoot_anim_time": 0.075}
+1302 {"gun_name": "tsg", "name": "UMP9冲锋枪(稀有)", "gun_type": 3, "capacity": 30, "shoot_anim_time": 0.075}
+1303 {"gun_name": "tsg", "name": "UMP9冲锋枪(史诗)", "gun_type": 3, "capacity": 35, "shoot_anim_time": 0.075}
+1311 {"gun_name": "sg", "name": "UZI冲锋枪(普通)", "gun_type": 3, "capacity": 35, "shoot_anim_time": 0.059}
+1312 {"gun_name": "sg", "name": "UZI冲锋枪(精良)", "gun_type": 3, "capacity": 35, "shoot_anim_time": 0.059}
+1313 {"gun_name": "sg", "name": "UZI冲锋枪(稀有)", "gun_type": 3, "capacity": 40, "shoot_anim_time": 0.059}
+1321 {"gun_name": "plasma", "name": "PL等离子冲锋枪(稀有)", "gun_type": 3, "capacity": 10, "shoot_anim_time": 0.11}
+1322 {"gun_name": "plasma", "name": "PL等离子冲锋枪(史诗)", "gun_type": 3, "capacity": 12, "shoot_anim_time": 0.11}
+1331 {"gun_name": "pricker", "name": "C111刺针枪(史诗)", "gun_type": 15, "capacity": 25, "shoot_anim_time": 0.125}
+1332 {"gun_name": "pricker", "name": "C111刺针枪(传说)", "gun_type": 15, "capacity": 30, "shoot_anim_time": 0.125}
+1401 {"gun_name": "m16", "name": "M16步枪(普通)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1402 {"gun_name": "m16", "name": "M16步枪(精良)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1403 {"gun_name": "m16", "name": "M16步枪(稀有)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1411 {"gun_name": "scar", "name": "SCAR步枪(普通)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1412 {"gun_name": "scar", "name": "SCAR步枪(精良)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1413 {"gun_name": "scar", "name": "SCAR步枪(稀有)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1414 {"gun_name": "scar", "name": "SCAR步枪(史诗)", "gun_type": 4, "capacity": 35, "shoot_anim_time": 0.13}
+1415 {"gun_name": "scar", "name": "SCAR步枪(传说)", "gun_type": 4, "capacity": 40, "shoot_anim_time": 0.13}
+1421 {"gun_name": "vhs", "name": "VHS步枪(精良)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.07}
+1422 {"gun_name": "vhs", "name": "VHS步枪(稀有)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.07}
+1423 {"gun_name": "vhs", "name": "VHS步枪(史诗)", "gun_type": 4, "capacity": 35, "shoot_anim_time": 0.07}
+1431 {"gun_name": "xm8", "name": "XM8步枪(稀有)", "gun_type": 4, "capacity": 20, "shoot_anim_time": 0.24}
+1432 {"gun_name": "xm8", "name": "XM8步枪(史诗)", "gun_type": 4, "capacity": 25, "shoot_anim_time": 0.24}
+1433 {"gun_name": "xm8", "name": "XM8步枪(传说)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.24}
+1441 {"gun_name": "ak47", "name": "AK47步枪(精良)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1442 {"gun_name": "ak47", "name": "AK47步枪(稀有)", "gun_type": 4, "capacity": 30, "shoot_anim_time": 0.13}
+1443 {"gun_name": "ak47", "name": "AK47步枪(史诗)", "gun_type": 4, "capacity": 35, "shoot_anim_time": 0.13}
+1444 {"gun_name": "ak47", "name": "AK47步枪(传说)", "gun_type": 4, "capacity": 40, "shoot_anim_time": 0.13}
+1451 {"gun_name": "storm", "name": "ST40超能步枪(稀有)", "gun_type": 16, "capacity": 30, "shoot_anim_time": 0.2}
+1452 {"gun_name": "storm", "name": "ST40超能步枪(史诗)", "gun_type": 16, "capacity": 35, "shoot_anim_time": 0.2}
+1453 {"gun_name": "storm", "name": "ST40超能步枪(传说)", "gun_type": 16, "capacity": 40, "shoot_anim_time": 0.2}
+1501 {"gun_name": "awp", "name": "AWP狙击枪(稀有)", "gun_type": 5, "capacity": 5, "shoot_anim_time": 1.8}
+1502 {"gun_name": "awp", "name": "AWP狙击枪(史诗)", "gun_type": 5, "capacity": 8, "shoot_anim_time": 1.8}
+1503 {"gun_name": "awp", "name": "AWP狙击枪(传说)", "gun_type": 5, "capacity": 10, "shoot_anim_time": 1.8}
+1511 {"gun_name": "sasr", "name": "PSG-1狙击枪(稀有)", "gun_type": 5, "capacity": 15, "shoot_anim_time": 0.5}
+1512 {"gun_name": "sasr", "name": "PSG-1狙击枪(史诗)", "gun_type": 5, "capacity": 15, "shoot_anim_time": 0.5}
+1521 {"gun_name": "vss", "name": "VSS狙击枪(史诗)", "gun_type": 5, "capacity": 15, "shoot_anim_time": 0.4}
+1522 {"gun_name": "vss", "name": "VSS狙击枪(传说)", "gun_type": 5, "capacity": 20, "shoot_anim_time": 0.4}
+1601 {"gun_name": "rocket", "name": "RPG7火箭筒(稀有)", "gun_type": 6, "capacity": 1, "shoot_anim_time": 0.5}
+1602 {"gun_name": "rocket", "name": "RPG7火箭筒(史诗)", "gun_type": 6, "capacity": 1, "shoot_anim_time": 0.5}
+1603 {"gun_name": "rocket", "name": "RPG7火箭筒(传说)", "gun_type": 6, "capacity": 1, "shoot_anim_time": 0.5}
+1611 {"gun_name": "gl", "name": "MGL榴弹发射器(稀有)", "gun_type": 6, "capacity": 6, "shoot_anim_time": 0.8}
+1612 {"gun_name": "gl", "name": "MGL榴弹发射器(史诗)", "gun_type": 6, "capacity": 7, "shoot_anim_time": 0.8}
+1613 {"gun_name": "gl", "name": "MGL榴弹发射器(传说)", "gun_type": 6, "capacity": 8, "shoot_anim_time": 0.8}
+1621 {"gun_name": "flame", "name": "M5喷火器(稀有)", "gun_type": 7, "capacity": 120, "shoot_anim_time": 0.235}
+1622 {"gun_name": "flame", "name": "M5喷火器(史诗)", "gun_type": 7, "capacity": 150, "shoot_anim_time": 0.235}
+1623 {"gun_name": "flame", "name": "M5喷火器(传说)", "gun_type": 7, "capacity": 180, "shoot_anim_time": 0.235}
+1631 {"gun_name": "arch", "name": "X-1未来弓箭(史诗)", "gun_type": 9, "capacity": 100, "shoot_anim_time": 1.0}
+1632 {"gun_name": "arch", "name": "X-1未来弓箭(传说)", "gun_type": 9, "capacity": 120, "shoot_anim_time": 1.0}
+1641 {"gun_name": "gatling", "name": "M134加特林(史诗)", "gun_type": 10, "capacity": 300, "shoot_anim_time": 0.07}
+1642 {"gun_name": "gatling", "name": "M134加特林(传说)", "gun_type": 10, "capacity": 300, "shoot_anim_time": 0.07}
+1651 {"gun_name": "dcp", "name": "RG电磁炮(史诗)", "gun_type": 12, "capacity": 50, "shoot_anim_time": 1.0}
+1652 {"gun_name": "dcp", "name": "RG电磁炮(传说)", "gun_type": 12, "capacity": 50, "shoot_anim_time": 1.0}
+1661 {"gun_name": "photon", "name": "P95光子发射器(精良)", "gun_type": 13, "capacity": 300, "shoot_anim_time": 0.2}
+1662 {"gun_name": "photon", "name": "P95光子发射器(稀有)", "gun_type": 13, "capacity": 300, "shoot_anim_time": 0.2}
+1663 {"gun_name": "photon", "name": "P95光子发射器(史诗)", "gun_type": 13, "capacity": 300, "shoot_anim_time": 0.2}
+1671 {"gun_name": "trpg", "name": "F-1追踪火箭筒(史诗)", "gun_type": 14, "capacity": 1, "shoot_anim_time": 0.5}
+1672 {"gun_name": "trpg", "name": "F-1追踪火箭筒(传说)", "gun_type": 14, "capacity": 1, "shoot_anim_time": 0.5}
+1681 {"gun_name": "laser", "name": "S-8镭射光线(稀有)", "gun_type": 18, "capacity": 300, "shoot_anim_time": 0.2}
+1682 {"gun_name": "laser", "name": "S-8镭射光线(史诗)", "gun_type": 18, "capacity": 300, "shoot_anim_time": 0.2}
+1683 {"gun_name": "laser", "name": "S-8镭射光线(传说)", "gun_type": 18, "capacity": 300, "shoot_anim_time": 0.2}
+1801 {"gun_name": "ag", "name": "手雷", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+1802 {"gun_name": "konghe", "name": "恐吓弹", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+1803 {"gun_name": "bowling", "name": "保龄球弹", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+1804 {"gun_name": "ice_ag", "name": "冰冻手雷", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+1805 {"gun_name": "flame_ag", "name": "燃烧弹", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+1806 {"gun_name": "football", "name": "足球", "gun_type": 8, "capacity": 5, "shoot_anim_time": 2.0}
+12001 {"gun_name": "sensor", "name": "热能感应器", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.0}
+13001 {"gun_name": "uav", "name": "无人机机枪", "gun_type": 10, "capacity": 100, "shoot_anim_time": 0.11}
+920019 {"gun_name": "disturb_audio", "name": "干扰音响", "gun_type": 8, "capacity": 5, "shoot_anim_time": 1.2}

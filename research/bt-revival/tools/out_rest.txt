@@ -1,0 +1,757 @@
+=============== ca_info_grading 25 ===============
+{"1": {"grading1": 1, "grading1_name": "初心青铜", "grading2": 2, "show_grading": 1}, "10": {"grading1": 4, "grading1_name": "坚毅铂金", "grading2": 4, "score": 3350, "show_grading": 1}, "11": {"grading1": 4, "grading1_name": "坚毅铂金", "grading2": 3, "score": 3700, "show_grading": 1}, "12": {"grading1": 4, "grading1_name": "坚毅铂金", "grading2": 2, "score": 4050, "show_grading": 1}, "13": {"grading1": 4, "grading1_name": "坚毅铂金", "grading2": 1, "score": 4400, "show_grading": 1}, "14": {"grading1": 5, "grading1_name": "不灭钻石", "grading2": 5, "score": 4750, "show_grading": 1}, "15": {"grading1": 5, "grading1_name": "不灭钻石", "grading2": 4, "score": 5150, "show_grading": 1}, "16": {"grading1": 5, "grading1_name": "不灭钻石", "grading2": 3, "score": 5550, "show_grading": 1}, "17": {"grading1": 5, "grading1_name": "不灭钻石", "grading2": 2, "score": 5950, "show_grading": 1}, "18": {"grading1": 5, "grading1_name": "不灭钻石", "grading2": 1, "score": 6350, "show_grading": 1}, "19": {"grading1": 6, "grading1_name": "星辉枪王", "grading2": 5, "score": 6750, "show_grading": 1}, "2": {"grading1": 1, "grading1_name": "初心青铜", "grading2": 1, "score": 1200, "show_grading": 1}, "20": {"grading1": 6, "grading1_name": "星辉枪王", "grading2": 4, "score": 7200, "show_grading": 1}, "21": {"grading1": 6, "grading1_name": "星辉枪王", "grading2": 3, "score": 7650, "show_grading": 1}, "22": {"grading1": 6, "grading1_name": "星辉枪王", "grading2": 2, "score": 8100, "show_grading": 1}, "23": {"grading1": 6, "grading1_name": "星辉枪王", "grading2": 1, "score": 8550, "show_grading": 1}, "24": {"grading1": 7, "grading1_name": "暗月枪神", "grading2": 1, "score": 9000}, "25": {"grading1": 8, "grading1_name": "破晓至尊", "grading2": 1, "score": 9000}, "3": {"grading1": 2, "grading1_name": "勇气白银", "grading2": 3, "score": 1400, "show_grading": 1}, "4": {"grading1": 2, "grading1_name": "勇气白银", "grading2": 2, "score": 1650, "show_grading": 1}, "5": {"grading1": 2, "grading1_name": "勇气白银", "grading2": 1, "score": 1900, "show_grading": 1}, "6": {"grading1": 3, "grading1_name": "无畏黄金", "grading2": 4, "score": 2150, "show_grading": 1}, "7": {"grading1": 3, "grading1_name": "无畏黄金", "grading2": 3, "score": 2450, "show_grading": 1}, "8": {"grading1": 3, "grading1_name": "无畏黄金", "grading2": 2, "score": 2750, "show_grading": 1}, "9": {"grading1": 3, "grading1_name": "无畏黄金", "grading2": 1, "score": 3050, "show_grading": 1}}
+
+=============== ca_info_season_exp 99 ===============
+{"1": {"exp": 50}, "10": {"exp": 500}, "11": {"exp": 600}, "12": {"exp": 700}, "13": {"exp": 800}, "14": {"exp": 900}, "15": {"exp": 1000}, "16": {"exp": 1100}, "17": {"exp": 1200}, "18": {"exp": 1300}, "19": {"exp": 1400}, "2": {"exp": 100}, "20": {"exp": 1500}, "21": {"exp": 1600}, "22": {"exp": 1700}, "23": {"exp": 1800}, "24": {"exp": 1900}, "25": {"exp": 2000}, "26": {"exp": 2100}, "27": {"exp": 2200}, "28": {"exp": 2300}, "29": {"exp": 2400}, "3": {"exp": 150}, "30": {"exp": 2500}, "31": {"exp": 2650}, "32": {"exp": 2800}, "33": {"exp": 2950}, "34": {"exp": 3100}, "35": {"exp": 3250}, "36": {"exp": 3400}, "37": {"exp": 3550}, "38": {"exp": 3700}, "39": {"exp": 3850}, "4": {"exp": 200}, "40": {"exp": 4000}, "41": {"exp": 4150}, "42": {"exp": 4300}, "43": {"exp": 4450}, "44": {"exp": 4600}, "45": {"exp": 4750}, "46": {"exp": 4900}, "47": {"exp": 5050}, "48": {"exp": 5200}, "49": {"exp": 5350}, "5": {"exp": 250}, "50": {"exp": 5500}, "51": {"exp": 5700}, "52": {"exp": 5900}, "53": {"exp": 6100}, "54": {"exp": 6300}, "55": {"exp": 6500}, "56": {"exp": 6700}, "57": {"exp": 6900}, "58": {"exp": 7100}, "59": {"exp": 7300}, "6": {"exp": 300}, "60": {"exp": 7500}, "61": {"exp": 7800}, "62": {"exp": 8100}, "63": {"exp": 8400}, "64": {"exp": 8700}, "65": {"exp": 9000}, "66": {"exp": 9300}, "67": {"exp": 9600}, "68": {"exp": 9900}, "69": {"exp": 10200}, "7": {"exp": 350}, "70": {"exp": 10500}, "71": {"exp": 10900}, "72": {"exp": 11300}, "73": {"exp": 11700}, "74": {"exp": 12100}, "75": {"exp": 12500}, "76": {"exp": 12900}, "77": {"exp": 13300}, "78": {"exp": 13700}, "79": {"exp": 14100}, "8": {"exp": 400}, "80": {"exp": 14500}, "81": {"exp": 15000}, "82": {"exp": 15500}, "83": {"exp": 16000}, "84": {"exp": 16500}, "85": {"exp": 17000}, "86": {"exp": 17500}, "87": {"exp": 18000}, "88": {"exp": 18500}, "89": {"exp": 19000}, "9": {"exp": 450}, "90": {"exp": 19500}, "91": {"exp": 20000}, "92": {"exp": 21000}, "93": {"exp": 22000}, "94": {"exp": 23000}, "95": {"exp": 24000}, "96": {"exp": 25000}, "97": {"exp": 26000}, "98": {"exp": 27000}, "99": {"exp": 28000}}
+
+=============== ca_info_build_skill 5 ===============
+{"1": {"build_cost": 10, "carry_capacity": 2000, "level_up_cost": 100, "rapid_build_charge_time": 20.0, "rapid_build_charges_max": 1, "structure_level": 1}, "2": {"build_cost": 10, "carry_capacity": 2500, "level_up_cost": 300, "rapid_build_charge_time": 20.0, "rapid_build_charges_max": 2, "structure_level": 2}, "3": {"build_cost": 10, "carry_capacity": 3000, "level_up_cost": 600, "rapid_build_charge_time": 20.0, "rapid_build_charges_max": 2, "structure_level": 3}, "4": {"build_cost": 10, "carry_capacity": 3500, "level_up_cost": 1800, "rapid_build_charge_time": 20.0, "rapid_build_charges_max": 3, "structure_level": 4}, "5": {"build_cost": 10, "carry_capacity": 4000, "level_up_cost": -1, "rapid_build_charge_time": 20.0, "rapid_build_charges_max": 3, "structure_level": 5}}
+
+=============== ca_info_revive_points 13 ===============
+{"1": {"direction": 0.0, "position": [-11251.46, 1527.87, 11430.05]}, "10": {"direction": 0.0, "position": [-14180, 817, -14982]}, "11": {"direction": 0.0, "position": [-5101, 1256, -11418]}, "12": {"direction": 0.0, "position": [1777, 1390, -6018]}, "13": {"direction": 0.0, "position": [5210, 1213, -11116]}, "2": {"direction": 0.0, "position": [-8446, 1120, 10284]}, "3": {"direction": 0.0, "position": [-846, 1042, 8572]}, "4": {"direction": 0.0, "position": [5476, 1215, 4588]}, "5": {"direction": 0.0, "position": [11168, 1080, 8123]}, "6": {"direction": 0.0, "position": [10808, 1136, -3862]}, "7": {"direction": 0.0, "position": [-2681, 1513, -686]}, "8": {"direction": 0.0, "position": [-13475, 1260, 3180]}, "9": {"direction": 0.0, "position": [-10403, 1021, -7063]}}
+
+=============== ca_info_shop_bundle 4 ===============
+{"1": {"bundle_id": 1, "desc": "大黄蜂外观包（男）", "icon": "ui1/icon/mall_gift/big_hornets_gift_m_supreme_pic.png", "item_id": 18001, "item_ls": [3168, 13045, 4782, 9972], "recommend_type": [2], "show_list": [3168, 4782]}, "2": {"bundle_id": 2, "desc": "大黄蜂外观包（女）", "icon": "ui1/icon/mall_gift/big_hornets_gift_f_supreme_pic.png", "item_id": 18002, "item_ls": [3169, 13045, 4783, 9973], "recommend_type": [2], "show_list": [3169, 4783]}, "3": {"bundle_id": 3, "desc": "大黄蜂武器包", "icon": "ui1/icon/mall_gift/big_hornets_gift_f_supreme_gun_pic.png", "item_id": 18003, "item_ls": [1184, 1185, 2059], "recommend_type": [2], "show_list": [1184, 2059]}, "4": {"bundle_id": 4, "desc": "大黄蜂时尚包", "icon": "ui1/icon/mall_gift/big_hornets_gift_f_supreme_painting_pic.png", "item_id": 18004, "item_ls": [36, 37, 38, 35, 39], "recommend_type": [2], "show_list": [7108]}}
+
+=============== ca_info_game_item_exchange 23 ===============
+{"1": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3083, "off_time": "", "on_time": ""}, "10": {"exchange_item_cnt": 520, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 2052, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "11": {"exchange_item_cnt": 2688, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 13062, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "12": {"exchange_item_cnt": 2688, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 21008, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "13": {"exchange_item_cnt": 528, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 1161, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "14": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3095, "off_time": "", "on_time": ""}, "15": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3096, "off_time": "", "on_time": ""}, "16": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3297, "off_time": "", "on_time": ""}, "17": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3298, "off_time": "", "on_time": ""}, "18": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3161, "off_time": "", "on_time": ""}, "19": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3162, "off_time": "", "on_time": ""}, "2": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3084, "off_time": "", "on_time": ""}, "20": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3196, "off_time": "", "on_time": ""}, "21": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3197, "off_time": "", "on_time": ""}, "22": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3329, "off_time": "", "on_time": ""}, "23": {"exchange_item_cnt": 30, "exchange_item_id": 12056, "item_cnt": 1, "item_id": 3332, "off_time": "", "on_time": ""}, "3": {"exchange_item_cnt": 1, "exchange_item_id": 17528, "item_cnt": 1, "item_id": 17527, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "4": {"exchange_item_cnt": 10, "exchange_item_id": 17528, "item_cnt": 10, "item_id": 17527, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "5": {"exchange_item_cnt": 288, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 3250, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "6": {"exchange_item_cnt": 288, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 3251, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "7": {"exchange_item_cnt": 168, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 5130, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "8": {"exchange_item_cnt": 288, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 5131, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}, "9": {"exchange_item_cnt": 1314, "exchange_item_id": 12060, "item_cnt": 1, "item_id": 2064, "off_time": "2019-9-4 8:00:00", "on_time": "2019-8-7 8:00:00"}}
+
+=============== ca_info_game_mode 29 ===============
+1 {"game_mode": 1, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1008]}
+2 {"game_mode": 2, "has_robot": 1, "is_show_in_handbook": true, "alt_battle_ids": [1016]}
+3 {"game_mode": 3, "is_show_in_handbook": false, "alt_battle_ids": [1011, 1017]}
+4 {"game_mode": 4, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+5 {"game_mode": 5, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+6 {"game_mode": 6, "is_show_in_handbook": false, "alt_battle_ids": [1008]}
+7 {"game_mode": 7, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+8 {"game_mode": 8, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+9 {"game_mode": 9, "is_show_in_handbook": false, "alt_battle_ids": [1008]}
+10 {"game_mode": 10, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+11 {"game_mode": 11, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+12 {"game_mode": 12, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1014]}
+13 {"game_mode": 13, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+14 {"game_mode": 14, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+15 {"game_mode": 15, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+16 {"game_mode": 16, "has_robot": 1, "is_show_in_handbook": true, "alt_battle_ids": [1016]}
+17 {"game_mode": 17, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+18 {"game_mode": 18, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+19 {"game_mode": 19, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+20 {"game_mode": 20, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+21 {"game_mode": 21, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+22 {"game_mode": 22, "is_show_in_handbook": true, "alt_battle_ids": [1016]}
+23 {"game_mode": 23, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+24 {"game_mode": 24, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+25 {"game_mode": 25, "is_show_in_handbook": false, "alt_battle_ids": [1016, 1019]}
+26 {"game_mode": 26, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+28 {"game_mode": 28, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+29 {"game_mode": 29, "has_robot": 1, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+30 {"game_mode": 30, "is_show_in_handbook": false, "alt_battle_ids": [1016]}
+fields: ['alt_battle_ids', 'btn_csb', 'content', 'content2', 'detail_img_path_1', 'detail_img_path_2', 'game_mode', 'has_robot', 'icon_path', 'is_new', 'is_show_in_handbook', 'mode_desc', 'mode_img_path', 'pic', 'pic2', 'room_can_random', 'room_default_player_num', 'room_max_player_num', 'rule_desc', 'show_order', 'tips_desc', 'title', 'vehicle_cfg']
+sample 1: {"alt_battle_ids": [1008], "btn_csb": "lobby_matching_mode_classical.csb", "content": "    最为经典的游戏模式，玩家降落到地图上各处，搜索资源，击败对手。不断收集勋章，才能获得最后的胜利。", "content2": "    最为经典的游戏模式，玩家降落到地图上各处，搜索资源，击败对手。不断收集勋章，才能获得最后的胜利。", "detail_img_path_1": "ui2/mode/battlefield_medal_01.png", "detail_img_path_2": "ui2/mode/battlefield_medal_02.png", "game_mode": 1, "has_robot": 1, "icon_path": "ui1/textures/battledield_1.png", "is_new": false, "is_show_in_handbook": false, "mode_desc": "    最为经典的游戏模式，玩家降落到地图上各处，搜索资源，击败对手。不断收集勋章，才能获得最后的胜利。", "mode_img_path": "ui2/mode/room_model2_pic_normal.png", "pic": "ui2/mode/room_model2_pic_normal.png", "pic2": "ui2/mode/room_model2_pic_normal.png", "room_can_random": 1, "room_default_player_num": 100, "room_max_player_num": 200, "rule_desc": "    #c273e73最为经典的游戏模式，玩家降落到地图上各处，搜索资源，击败对手。不断收集勋章，才能获得最后的胜利。#l", "show_order": 2, "tips_desc": "敬请期待！", "title": "百人经典", "vehicle_cfg"
+
+=============== ca_info_build_elf 13 ===============
+fields: build_time:13, cost:13, desc:13, is_coming_soon:13, item_cost:13, item_id:13, name:13, order:13, type:13, weapon_order:13, exclude_mode:2
+  1 {"build_time": 2, "cost": 0, "desc": "合成并获得一个冰冻手雷", "is_coming_soon": 0, "item_cost": [[7023, 1], [1801, 1]], "item_id": 1804, "name": "冰冻手雷", "order": 1, "type": 3, "weapon_order": 1}
+  10 {"build_time": 3, "cost": 8, "desc": "合成并获得一个护盾生成器", "is_coming_soon": 0, "item_cost": [], "item_id": 20017, "name": "护盾生成器", "order": 4, "type": 1, "weapon_order": 3}
+  11 {"build_time": 3, "cost": 4, "desc": "合成并获得一个磁能护盾", "is_coming_soon": 0, "item_cost": [], "item_id": 20012, "name": "磁能护盾", "order": 3, "type": 1, "weapon_order": 4}
+
+=============== ca_info_china_shop 94 ===============
+fields: banner_res:94, buy_type1:94, buy_type2:94, guarantee:94, id:94, open_buy_type2:94, random_id:94, single_cost1:94, single_cost2:94, ten_cost1:94, ten_cost2:94, rate_show:85
+  14000 {"banner_res": "", "buy_type1": 1, "buy_type2": 0, "guarantee": 0, "id": 14000, "open_buy_type2": 0, "random_id": 1010009, "single_cost1": 1888, "single_cost2": 0, "ten_cost1": 0, "ten_cost2": 0}
+  14001 {"banner_res": "", "buy_type1": 2, "buy_type2": 0, "guarantee": 0, "id": 14001, "open_buy_type2": 0, "random_id": 1010010, "single_cost1": 688, "single_cost2": 0, "ten_cost1": 0, "ten_cost2": 0}
+  14002 {"banner_res": "", "buy_type1": 5, "buy_type2": 0, "guarantee": 0, "id": 14002, "open_buy_type2": 0, "random_id": 1010011, "single_cost1": 2398, "single_cost2": 0, "ten_cost1": 0, "ten_cost2": 0}
+
+=============== ca_info_conquer_zone 5 ===============
+fields: buff_content:5, buff_res:5, higher:5, icon_res:5, lower:5, map_icon_res:5, name:5, radius_xz:5, world_blue_control_sfx:5, world_none_control_sfx:5, world_pos:5, world_red_control_sfx:5, zone_id:5
+  1 {"buff_content": "每2秒获得1颗所有类型的子弹", "buff_res": "ui1/dispute/dispute_buff_wind_pic.png", "higher": 1630.0, "icon_res": "ui1/dispute/dispute_icon_wind_pic.png", "lower": 1570.0, "map_icon_res": "ui1/dispute/dispute_map_wind_pic.png", "name": "风据点", "radius_xz": 86.0, "world_blue_control_sfx": "effects/fx/common/judian_15y.sfx", "world_none_control_sfx": "effects/fx/common/judian_10y.sfx", "world_pos": [-11724, 1588, -10616], "world_red_control_sfx": "effects/fx/common/judian_05y.sfx", "zone_id": 1}
+  2 {"buff_content": "每10秒获得1点复合拼版", "buff_res": "ui1/dispute/dispute_buff_soil_pic.png", "higher": 880.0, "icon_res": "ui1/dispute/dispute_icon_soil_pic.png", "lower": 820.0, "map_icon_res": "ui1/dispute/dispute_map_soil_pic.png", "name": "土据点", "radius_xz": 86.0, "world_blue_control_sfx": "effects/fx/common/judian_14y.sfx", "world_none_control_sfx": "effects/fx/common/judian_09y.sfx", "world_pos": [-10388, 840, -15541], "world_red_control_sfx": "effects/fx/common/judian_04y.sfx", "zone_id": 2}
+  3 {"buff_content": "每1秒获得1点生命值", "buff_res": "ui1/dispute/dispute_buff_water_pic.png", "higher": 930.0, "icon_res": "ui1/dispute/dispute_icon_water_pic.png", "lower": 870.0, "map_icon_res": "ui1/dispute/dispute_map_water_pic.png", "name": "水据点", "radius_xz": 86.0, "world_blue_control_sfx": "effects/fx/common/judian_12y.sfx", "world_none_control_sfx": "effects/fx/common/judian_07y.sfx", "world_pos": [-8632, 897, -8801], "world_red_control_sfx": "effects/fx/common/judian_02y.sfx", "zone_id": 3}
+
+=============== ca_info_consume 24 ===============
+fields: anim:24, can_move:24, cancel_range:24, consume_cd:24, effect_param:24, effect_type:24, end_anim:24, game_mode_consume_cd:24, start_anim:24, sfx:21, socket:21, attach_socket:20, fail_tip:20, sfx_fps:20, require_param:17, require_type:16, max_move_level:10, can_use_on_move:9, attach_model_scale:6, use_item_sfx:3, use_item_socket:3, spec_param:3, attach_model_path:2, sfx_delay:2, item_sfx:1, item_socket:1
+  13001 {"anim": "stand_xhzb_idle", "attach_model_scale": 0.45, "attach_socket": "weapon", "can_move": 0, "cancel_range": 10, "consume_cd": 3.0, "effect_param": [], "effect_type": "", "end_anim": "stand_xhzb_end", "fail_tip": "无法使用", "game_mode_consume_cd": {}, "max_move_level": 2, "sfx": "effects/fx/common/xhzb_buff_01x.sfx", "sfx_fps": "effects/fx/common/xhzb_buff_02x.sfx", "socket": "fx_buf_mfx", "start_anim": "stand_xhzb_start", "use_item_sfx": "effects/fx/common/xhzb_idle_01l.sfx", "use_item_socket": "wp_r"}
+  20019 {"anim": "stand_xhzb_idle", "attach_model_scale": 0.45, "attach_socket": "weapon", "can_move": 1, "can_use_on_move": 1, "cancel_range": 10, "consume_cd": 3.0, "effect_param": [0.3], "effect_type": "signal", "end_anim": "stand_xhzb_end", "fail_tip": "信号已满，无法使用", "game_mode_consume_cd": {}, "max_move_level": 2, "require_param": [1.0], "require_type": ["signal"], "sfx": "effects/fx/common/xhzb_buff_01x.sfx", "sfx_fps": "effects/fx/common/xhzb_buff_02x.sfx", "socket": "fx_buf_mfx", "start_anim": "stand_xhzb_start", "use_item_sfx": "effects/fx/common/xhzb_idle_01l.sfx", "use_item_socket": "wp_r"}
+  4001 {"anim": "stand_bandage_idle", "attach_socket": "weapon", "can_move": 1, "can_use_on_move": 1, "cancel_range": 10, "consume_cd": 3.0, "effect_param": [0.15, 0.3], "effect_type": "hp", "end_anim": "stand_bandage_end", "fail_tip": "生命值和信号值已满，无法使用", "game_mode_consume_cd": {"22": 1.5}, "max_move_level": 2, "require_param": [1.0, 1.0], "require_type": ["hp", "signal"], "sfx": "effects/fx/common/buffhp_1z.sfx", "sfx_fps": "effects/fx/common/fpshp_1z.sfx", "socket": "fx_buf_mfx", "start_anim": "stand_bandage_start"}
+
+=============== ca_info_death_mode_zone 18 ===============
+fields: category:18, center:18, id:18, img_path:18, radius:18, zone_name:18
+  1 {"category": 1, "center": [4359, -2987], "id": 1, "img_path": "ui2/death_map/death_map_14_tiantangjiuzhuang.png", "radius": 3000, "zone_name": "天堂酒庄"}
+  10 {"category": 2, "center": [13054, 11717], "id": 10, "img_path": "ui2/death_map/death_map_3_haiancun.png", "radius": 3000, "zone_name": "海岸村"}
+  11 {"category": 3, "center": [-15500, 10932], "id": 11, "img_path": "ui2/death_map/death_map_4_huxiaoshanzhuang_left.png", "radius": 3000, "zone_name": "呼啸山庄·西"}
+
+=============== ca_info_fightteam_box 10 ===============
+fields: need_act:10, reward1:10, reward2:10, reward3:10
+  1 {"need_act": 300, "reward1": 100730, "reward2": 100760, "reward3": 100780}
+  10 {"need_act": 7500, "reward1": 100739, "reward2": 100769, "reward3": 100789}
+  2 {"need_act": 660, "reward1": 100731, "reward2": 100761, "reward3": 100781}
+
+=============== ca_info_fightteam_shop 20 ===============
+fields: buy_type:20, ft_medal_cost:20, item_id:20, item_num:20, week_cnt_limit_cn:20
+  1 {"buy_type": [10], "ft_medal_cost": 400, "item_id": 700902, "item_num": 1, "week_cnt_limit_cn": 5}
+  10 {"buy_type": [10], "ft_medal_cost": 2500, "item_id": 1128, "item_num": 1, "week_cnt_limit_cn": 1}
+  11 {"buy_type": [10], "ft_medal_cost": 3000, "item_id": 3022, "item_num": 1, "week_cnt_limit_cn": 1}
+
+=============== ca_info_reward 615 ===============
+fields: daily_limit:615, normal_reward_items:615, rand_reward_items_ls:615, reward_id:615
+  10000 {"daily_limit": 1, "normal_reward_items": [{"item_cnt": 163, "item_id": 12000, "probability": 10000}, {"item_cnt": 163, "item_id": 12000, "probability": 5000}], "rand_reward_items_ls": [], "reward_id": 10000}
+  100001 {"daily_limit": 8, "normal_reward_items": [{"item_cnt": 50, "item_id": 12003, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 100001}
+  100002 {"daily_limit": 3, "normal_reward_items": [{"item_cnt": 100, "item_id": 12003, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 100002}
+
+=============== ca_info_shop 554 ===============
+fields: item_id:554, limit:554, type:554, buy_type:480, valid:474, diamond_cost:141, star_cost:90, gold_cost:35
+  10000 {"buy_type": [0], "item_id": 10000, "limit": {}, "type": 1, "valid": 1}
+  10001 {"buy_type": [0], "item_id": 10001, "limit": {}, "type": 1, "valid": 1}
+  10002 {"buy_type": [0], "item_id": 10002, "limit": {}, "type": 1, "valid": 1}
+
+=============== ca_info_trap 29 ===============
+fields: cd:29, detailed_introduction:29, detect_radius:29, effect_time:29, func_type:29, idle_model:29, introduce:29, item_id:29, material_id:29, max_hp:29, name:29, prepare:29, prepare_model:29, rarity:29, scale:29, set_type:29, suitable:29, trigger_type:29, vehicle_collision:29, trigger_model:25, recover_model:22, triggered_model:21, client_class:20, place_action_voice:16, trigger_action_voice:13, params:12, idle_action_voice:11, wall_ex:11, set_bg:9, trigger_sfx:8
+  1 {"cd": 19.0, "detailed_introduction": "陷阱类型，对半径3米内的所有非友方单位造成3次每次50点伤害，CD时间20秒，可在没有遮挡及障碍物的地面上放置。", "detect_radius": 55.0, "effect_time": 1.6, "func_type": 1, "idle_action_voice": "trap_idle", "idle_model": "item/xj_baoxiang01/xj_baoxiang01_jt.gim", "introduce": "痛击周围的对手", "item_id": 20000, "material_id": 7003, "max_hp": 100, "name": "兔子箱", "params": {"interval": 0.5, "times": 3, "value": 50}, "place_action_voice": "trap_box_set", "prepare": 1, "prepare_model": "item/xj_baoxiang01/xj_baoxiang01_jt.gim", "rarity": 2, "recover_action": "trigger_end", "recover_action_voice": "trap_box_active_end", "recover_model": "item/xj_baoxiang01/xj_baoxiang01
+  10 {"cd": 0.0, "client_class": "entity.mechanism.SubstitudeTrap", "detailed_introduction": "机关类型，在目标位置形成一个跟你长的一模一样的替身来迷惑你的对手，非友方玩家攻击后会被标记在地图上，可在没有遮挡及障碍物的位置放置。", "detect_radius": 55.0, "effect_time": 1.0, "func_type": 2, "idle_model": "item/tishenwawa/tishenwawa.gim", "introduce": "迷惑你的对手", "item_id": 20009, "material_id": 7003, "max_hp": 1, "name": "替身娃娃", "prepare": 1, "prepare_model": "item/tishenwawa/tishenwawa.gim", "rarity": 2, "scale": 0.35, "set_type": 2, "suitable": [], "trigger_type": 3, "vehicle_collision": 1}
+  11 {"cd": 0.0, "client_class": "entity.mechanism.ColaRocket", "detailed_introduction": "机关类型，召唤一个可乐推进器，帮助自己向前冲击一段距离，遇到障碍物停止，遇到非友方玩家，将玩家击晕2秒并造成50点伤害，可手动取消。", "detect_radius": 0.0, "effect_time": 1.0, "extra": {"hit_dam": 50, "rush_dis": 1200}, "func_type": 2, "idle_model": "item/klpropeller/klpropeller.gim", "introduce": "帮助你向前冲击", "item_id": 20010, "material_id": 7003, "max_hp": 500, "name": "可乐推进器", "prepare": 0, "prepare_model": "item/klpropeller/klpropeller.gim", "rarity": 3, "scale": 1.0, "set_type": 1, "suitable": [], "trigger_type": 1, "vehicle_collision": 0}
+
+=============== ca_info_trap_fix_pos 31 ===============
+fields: pos:31, trap_id:31
+  1 {"pos": [-14888.947266, 1749.998901, 14620.390625], "trap_id": 20}
+  10 {"pos": [502.784424, 982.499878, 10373.001953], "trap_id": 20}
+  11 {"pos": [7317.881836, 1574.247681, 8612.511719], "trap_id": 20}
+
+=============== ca_info_vehicle_points 66 ===============
+fields: position:66
+  1 {"position": [-11390, 1328.76, 10505.89]}
+  10 {"position": [10831.4, 1192.66, 5282.04]}
+  11 {"position": [2706.05, 945.0, 6517.63]}
+
+=============== ca_info_china_rand_rule 1170 ===============
+fields: can_repeat:1170, gender_limit:1170, id:1170, is_special_reward:1170, item_id:1170, lower_limit:1170, random_id:1170, rerandom_id:1170, upper_limit:1170, weight:1170
+  101000001 {"can_repeat": 1, "gender_limit": 0, "id": 101000001, "is_special_reward": 0, "item_id": 1001, "lower_limit": 1, "random_id": 1010000, "rerandom_id": 0, "upper_limit": 1, "weight": 10}
+  101000002 {"can_repeat": 1, "gender_limit": 0, "id": 101000002, "is_special_reward": 0, "item_id": 1002, "lower_limit": 1, "random_id": 1010000, "rerandom_id": 0, "upper_limit": 1, "weight": 10}
+  101000003 {"can_repeat": 1, "gender_limit": 0, "id": 101000003, "is_special_reward": 0, "item_id": 1049, "lower_limit": 1, "random_id": 1010000, "rerandom_id": 0, "upper_limit": 1, "weight": 10}
+
+=============== ca_info_scene 5 ===============
+fields: scene_name:5
+  111 {"scene_name": "bc"}
+  113 {"scene_name": "upgrade_4096"}
+  114 {"scene_name": "upgrade_4096"}
+
+=== ca_info_build_elf all ===
+1 {"build_time": 2, "cost": 0, "desc": "合成并获得一个冰冻手雷", "is_coming_soon": 0, "item_cost": [[7023, 1], [1801, 1]], "item_id": 1804, "name": "冰冻手雷", "order": 1, "type": 3, "weapon_order": 1}
+2 {"build_time": 3, "cost": 6, "desc": "合成并获得一个可乐推进器", "exclude_mode": [11], "is_coming_soon": 0, "item_cost": [], "item_id": 20010, "name": "可乐推进器", "order": 1, "type": 1, "weapon_order": 1}
+3 {"build_time": 3, "cost": 8, "desc": "合成并获得一个弹跳板", "exclude_mode": [26], "is_coming_soon": 0, "item_cost": [], "item_id": 20002, "name": "弹跳板", "order": 2, "type": 1, "weapon_order": 2}
+4 {"build_time": 3, "cost": 2, "desc": "合成并获得一个替身娃娃", "is_coming_soon": 0, "item_cost": [], "item_id": 20009, "name": "替身娃娃", "order": 6, "type": 1, "weapon_order": 7}
+5 {"build_time": 3, "cost": 3, "desc": "合成并获得一个蜂巢陷阱", "is_coming_soon": 0, "item_cost": [], "item_id": 20003, "name": "蜂巢", "order": 5, "type": 2, "weapon_order": 8}
+6 {"build_time": 3, "cost": 3, "desc": "合成并获得一个充气泵", "is_coming_soon": 0, "item_cost": [], "item_id": 20004, "name": "充气泵", "order": 4, "type": 2, "weapon_order": 9}
+7 {"build_time": 3, "cost": 3, "desc": "合成并获得一个兔子箱", "is_coming_soon": 0, "item_cost": [], "item_id": 20000, "name": "兔子箱", "order": 3, "type": 2, "weapon_order": 10}
+8 {"build_time": 3, "cost": 4, "desc": "合成并获得一个定时炸弹", "is_coming_soon": 0, "item_cost": [], "item_id": 20013, "name": "定时炸弹", "order": 2, "type": 2, "weapon_order": 6}
+9 {"build_time": 3, "cost": 3, "desc": "合成并获得一个气爆炸弹", "is_coming_soon": 0, "item_cost": [], "item_id": 20011, "name": "气爆炸弹", "order": 1, "type": 2, "weapon_order": 5}
+10 {"build_time": 3, "cost": 8, "desc": "合成并获得一个护盾生成器", "is_coming_soon": 0, "item_cost": [], "item_id": 20017, "name": "护盾生成器", "order": 4, "type": 1, "weapon_order": 3}
+11 {"build_time": 3, "cost": 4, "desc": "合成并获得一个磁能护盾", "is_coming_soon": 0, "item_cost": [], "item_id": 20012, "name": "磁能护盾", "order": 3, "type": 1, "weapon_order": 4}
+12 {"build_time": 3, "cost": 2, "desc": "合成并获得一个电击地雷", "is_coming_soon": 0, "item_cost": [], "item_id": 20008, "name": "电击地雷", "order": 53, "type": 2, "weapon_order": 60}
+15 {"build_time": 3, "cost": 8, "desc": "合成并获得一个轰炸制导仪", "is_coming_soon": 0, "item_cost": [], "item_id": 20014, "name": "轰炸制导仪", "order": 5, "type": 1, "weapon_order": 3}
+
+=== ca_info_consume all ===
+4001 {"consume_cd": 3.0, "effect_type": "hp", "effect_param": [0.15, 0.3], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_bandage_idle", "attach_socket": "weapon"}
+4002 {"consume_cd": 6.0, "effect_type": "hp", "effect_param": [1.0, 1.0], "can_move": 1, "cancel_range": 10, "anim": "stand_inject_idle", "attach_socket": "arch"}
+4003 {"consume_cd": 3.0, "effect_type": "hp", "effect_param": [0.15], "can_move": 0, "max_move_level": 10, "cancel_range": 0, "anim": "stand_bandage_idle", "attach_socket": "weapon"}
+4004 {"consume_cd": 6.0, "effect_type": "hp", "effect_param": [1.0], "can_move": 0, "max_move_level": 10, "cancel_range": 0, "anim": "stand_inject_idle", "attach_socket": "arch"}
+4005 {"consume_cd": 1.5, "effect_type": "", "effect_param": [], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_bandage_idle", "attach_socket": "weapon"}
+4101 {"consume_cd": 5.0, "effect_type": "ac", "effect_param": [0.5], "can_move": 0, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+4102 {"consume_cd": 3.0, "effect_type": "juice", "effect_param": [7.0], "can_move": 0, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+4103 {"consume_cd": 2.0, "effect_type": "ac", "effect_param": [0.25], "can_move": 0, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+4201 {"consume_cd": 5.0, "effect_type": "ghillie", "effect_param": [], "can_move": 0, "cancel_range": 10, "anim": "stand_bandage_idle"}
+4301 {"consume_cd": 5.0, "effect_type": "df", "effect_param": [0.25], "can_move": 0, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+4501 {"consume_cd": 3.0, "effect_type": "container", "effect_param": [], "can_move": 1, "cancel_range": 10, "anim": "stand_mofang_idle", "attach_socket": "weapon"}
+4601 {"consume_cd": 0.0, "effect_type": "ac", "effect_param": [0.25], "can_move": 1, "cancel_range": 0, "anim": "stand_mofang_idle", "attach_socket": "weapon"}
+4602 {"consume_cd": 0.0, "effect_type": "ac", "effect_param": [0.25], "can_move": 1, "cancel_range": 0, "anim": "stand_mofang_idle", "attach_socket": "weapon"}
+4801 {"consume_cd": 0.0, "effect_type": "", "effect_param": [], "can_move": 0, "cancel_range": 0, "anim": "stand_chuansong_idle"}
+4901 {"consume_cd": 0.0, "effect_type": "", "effect_param": [], "can_move": 0, "cancel_range": 0, "anim": "excavate_loop"}
+4902 {"consume_cd": 0.0, "effect_type": "exp", "effect_param": [150.0], "can_move": 1, "cancel_range": 0, "anim": "stand_mofang_idle", "attach_socket": "weapon"}
+7024 {"consume_cd": 2.0, "effect_type": "warm_time", "effect_param": [180.0], "can_move": 0, "cancel_range": 0, "anim": "stand_mofang_idle", "attach_socket": "weapon"}
+7201 {"consume_cd": 0.0, "effect_type": "", "effect_param": [], "can_move": 0, "cancel_range": 0, "anim": "stand_treatment_idle"}
+7204 {"consume_cd": 3.0, "effect_type": "hp", "effect_param": [0.15, 0.3], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_bandage_idle", "attach_socket": "weapon"}
+7205 {"consume_cd": 3.0, "effect_type": "hp", "effect_param": [0.15, 0.3], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_bandage_idle", "attach_socket": "weapon"}
+13001 {"consume_cd": 3.0, "effect_type": "", "effect_param": [], "can_move": 0, "max_move_level": 2, "cancel_range": 10, "anim": "stand_xhzb_idle", "attach_socket": "weapon"}
+20019 {"consume_cd": 3.0, "effect_type": "signal", "effect_param": [0.3], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_xhzb_idle", "attach_socket": "weapon"}
+920022 {"consume_cd": 3.0, "effect_type": "juice", "effect_param": [902.0], "can_move": 1, "max_move_level": 2, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+920026 {"consume_cd": 10.0, "effect_type": "mixed_medicine", "effect_param": [1.0], "can_move": 2, "max_move_level": 10, "cancel_range": 10, "anim": "stand_drink_idle", "attach_socket": "weapon"}
+
+=== ca_info_trap all ===
+1 {"name": "兔子箱", "item_id": 20000, "material_id": 7003, "max_hp": 100, "func_type": 1, "cd": 19.0, "effect_time": 1.6, "detect_radius": 55.0, "params": {"interval": 0.5, "times": 3, "value": 50}, "introduce": "痛击周围的对手"}
+2 {"name": "跳舞毯", "item_id": 20001, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 19.5, "effect_time": 5.0, "detect_radius": 55.0, "params": {"times": 1}, "introduce": "让对手疯狂舞蹈"}
+3 {"name": "弹跳板", "item_id": 20002, "material_id": 7001, "max_hp": 500, "func_type": 2, "cd": 1.5, "effect_time": 0.4, "detect_radius": 55.0, "params": {"times": 1}, "introduce": "帮助自己高高跃起"}
+4 {"name": "蜂巢", "item_id": 20003, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 19.0, "effect_time": 3.0, "detect_radius": 55.0, "params": {"times": 1}, "introduce": "让对手陷入蜂群"}
+5 {"name": "充气泵", "item_id": 20004, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 19.0, "effect_time": 0.4, "detect_radius": 55.0, "params": {"interval": 0.2, "times": 1, "value": 20}, "introduce": "将对手高高抛起"}
+6 {"name": "液氮喷射器", "item_id": 20005, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 19.0, "effect_time": 5.0, "detect_radius": 55.0, "params": {"interval": 0.5, "times": 10, "value": 12}, "introduce": "快速冷冻所有对手"}
+7 {"name": "太阳战车", "item_id": 20006, "material_id": 7001, "max_hp": 5000, "func_type": 2, "cd": 19.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "横冲直撞的战车"}
+8 {"name": "高塔战车", "item_id": 20007, "material_id": 7002, "max_hp": 5000, "func_type": 2, "cd": 19.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "横冲直撞的战车"}
+9 {"name": "电击地雷", "item_id": 20008, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "params": {"times": 1, "value": 75}, "introduce": "电击周围的对手"}
+10 {"name": "替身娃娃", "item_id": 20009, "material_id": 7003, "max_hp": 1, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "introduce": "迷惑你的对手"}
+11 {"name": "可乐推进器", "item_id": 20010, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "帮助你向前冲击"}
+12 {"name": "气爆炸弹", "item_id": 20011, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "params": {"dis": 50, "interval": 0.2, "keep": 0.3, "times": 1, "value": 50}, "introduce": "击退你的对手"}
+13 {"name": "磁能护盾", "item_id": 20012, "material_id": 7003, "max_hp": 1500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "形成超强防御"}
+14 {"name": "定时炸弹", "item_id": 20013, "material_id": 7003, "max_hp": 750, "func_type": 1, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "params": {"damping_radis": 100, "max_dam": 500, "max_dis": 200, "min_dam": 150}, "introduce": "倒计时结束后爆炸"}
+15 {"name": "轰炸制导仪", "item_id": 20014, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "params": {"max_dam": 500, "max_dis": 100, "min_dam": 160, "scan_dis": 1000}, "introduce": "精准打击对手"}
+16 {"name": "弹射座椅", "item_id": 20015, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 1.5, "effect_time": 1.0, "detect_radius": 55.0, "introduce": "将自己抛射出去"}
+17 {"name": "聚能装置", "item_id": 20016, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "短暂提升跑跳能力"}
+18 {"name": "护盾生成器", "item_id": 20017, "material_id": 7003, "max_hp": 150, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 30.0, "introduce": "护盾生成器"}
+19 {"name": "健康护盾", "item_id": 20018, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 0.0, "effect_time": 30.0, "detect_radius": 0.0, "introduce": "抵挡150点伤害"}
+20 {"name": "固定弹射座椅", "item_id": 20015, "material_id": 7003, "max_hp": 999999, "func_type": 2, "cd": 1.5, "effect_time": 1.0, "detect_radius": 55.0, "introduce": "将自己抛射出去"}
+21 {"name": "信号增强器", "item_id": 20019, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "增加30点信号值"}
+22 {"name": "山地车", "item_id": 20020, "material_id": 7003, "max_hp": 1200, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 55.0, "introduce": "山地车"}
+23 {"name": "滑板", "item_id": 7025, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "滑板"}
+24 {"name": "火滑板", "item_id": 7035, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "火滑板"}
+25 {"name": "冰滑板", "item_id": 7036, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "冰滑板"}
+26 {"name": "风滑板", "item_id": 7037, "material_id": 7003, "max_hp": 500, "func_type": 2, "cd": 0.0, "effect_time": 1.0, "detect_radius": 0.0, "introduce": "风滑板"}
+27 {"name": "风之祝福旋风", "item_id": 20002, "material_id": 7001, "max_hp": 9999, "func_type": 2, "cd": 1.5, "effect_time": 0.4, "detect_radius": 50.0, "params": {"times": 1}, "introduce": "帮助友方高高跃起"}
+901 {"name": "干扰音响", "item_id": 920019, "material_id": 7003, "max_hp": 500, "func_type": 1, "cd": 19.0, "effect_time": 1.0, "detect_radius": 50.0, "introduce": "屏蔽范围内的音效"}
+906 {"name": "派对烟花", "item_id": 920025, "material_id": 7003, "max_hp": 999999, "func_type": 2, "cd": 200.0, "effect_time": 18.0, "detect_radius": 50.0, "params": {"interval": 200, "times": 1}, "introduce": "召唤空投"}
+
+=== ca_info_reward samples ===
+10000 {"daily_limit": 1, "normal_reward_items": [{"item_cnt": 163, "item_id": 12000, "probability": 10000}, {"item_cnt": 163, "item_id": 12000, "probability": 5000}], "rand_reward_items_ls": [], "reward_id": 10000}
+100001 {"daily_limit": 8, "normal_reward_items": [{"item_cnt": 50, "item_id": 12003, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 100001}
+100002 {"daily_limit": 3, "normal_reward_items": [{"item_cnt": 100, "item_id": 12003, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 100002}
+100003 {"daily_limit": 8, "normal_reward_items": [{"item_cnt": 50, "item_id": 12003, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 100003}
+10001 {"daily_limit": 1, "normal_reward_items": [{"item_cnt": 1000, "item_id": 12000, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 10001}
+10002 {"daily_limit": 1, "normal_reward_items": [{"item_cnt": 5000, "item_id": 12000, "probability": 10000}], "rand_reward_items_ls": [], "reward_id": 10002}
+=== ca_info_shop samples ===
+10000 {"buy_type": [0], "item_id": 10000, "limit": {}, "type": 1, "valid": 1}
+10001 {"buy_type": [0], "item_id": 10001, "limit": {}, "type": 1, "valid": 1}
+10002 {"buy_type": [0], "item_id": 10002, "limit": {}, "type": 1, "valid": 1}
+10003 {"buy_type": [0], "item_id": 10003, "limit": {}, "type": 1, "valid": 1}
+10006 {"buy_type": [0], "item_id": 10006, "limit": {}, "type": 1, "valid": 1}
+10007 {"buy_type": [0], "item_id": 10007, "limit": {}, "type": 1, "valid": 1}
+buy_type dist: [('[0]', 168), ('[3]', 136), ('[2]', 86), ('null', 74), ('[11]', 50), ('[1]', 35), ('[2, 3]', 4), ('[3, 6]', 1)]
+type dist: [(1, 554)]
+valid dist: [(1, 474), (None, 80)]
+
+==================== armes_bt.json FULL ====================
+{
+ "ca_info_close_combat": {
+  "1005": {
+   "action_time": 1.2,
+   "attach_socket": "blade",
+   "attack_height_offset": 13.0,
+   "attack_interval": 0.5,
+   "attack_lengh": 30.0,
+   "can_hit_terrain": 1,
+   "hit_effect": "effect/demo/scene_jz_shouji_01.sfx",
+   "hit_effect_size": 1.0,
+   "is_reboundable": false,
+   "name": "Lame de givre",
+   "radius": 7.0,
+   "rebound_interval": [
+    0.1,
+    0.3
+   ],
+   "shape_delay": 0.1,
+   "shape_time": 0.2,
+   "switch_time": 0.5,
+   "weapon_id": 11
+  }
+ },
+ "ca_info_gun": {
+  "1542": {
+   "ads_coe": 1.0,
+   "ads_position": 14,
+   "aim_ads_coe": 1.0,
+   "aim_ads_position": 14,
+   "aim_auto_shoot": 1,
+   "aim_camera_speed_coe": 1.0,
+   "aim_deviation_coe": 0.2,
+   "aim_recoil_coe": 0.8,
+   "aim_shoot_ui_enlarge_time": 0.035,
+   "aim_shoot_ui_recovery_time": 0.1,
+   "aim_shoot_ui_size": 1.06,
+   "aim_time": 0.2,
+   "attach_socket": "weapon",
+   "attack_duration": 0.0,
+   "auto_position": 4,
+   "auto_reload": 1,
+   "auto_shoot_delay": 0.15,
+   "auto_shoot_distance_coe": 1.0,
+   "auto_shoot_distance_sight": 3620,
+   "auto_shoot_pitch_width": 7.99096,
+   "auto_shoot_stop_delay": 0.2,
+   "auto_shoot_target_width": 82.0,
+   "auto_shoot_yaw_width": 4.794576,
+   "be_rebound_pct": 0.4,
+   "before_aim_ads_coe": 1.0,
+   "boom_effect": "",
+   "boom_effect_size": 0.0,
+   "boom_min_damage": 0.0,
+   "boom_range": 0.0,
+   "bullet_cap": 1,
+   "bullet_gravity": 0.0,
+   "bullet_hole_effect_size": 0.35,
+   "bullet_model_size": 2.0,
+   "bullet_num_per_shot": 1,
+   "bullet_range_coe": 0.1,
+   "bullet_shrink_interval": 0.067,
+   "bullet_size": 1.0,
+   "bullet_speed": 3000,
+   "bullet_time": 5.0,
+   "bullet_type": 2003,
+   "can_hit_terrain": 0,
+   "can_switch_clip": 0,
+   "capacity": 1,
+   "capacity_ex": 1,
+   "cone_angle": 0.075,
+   "crosshair_scale_frame": 2,
+   "crosshair_shrink_scale": 0.85,
+   "crosshair_size_pct": 1.0,
+   "crosshair_type": 1,
+   "crouch_deviation_coe": 0.8,
+   "crouch_recoil_coe": 0.6,
+   "cylinder_range": 2.0,
+   "decelerate_acceleration": 77.7768151994,
+   "delayed_boom_time": 0.0,
+   "destruct_use": 0,
+   "deviation_reduce_coe": 0.4,
+   "deviation_reduce_num": 6.0,
+   "deviation_weight": 1.0,
+   "fast_clip_reload_coe": 0.6,
+   "fire_range": 8000,
+   "fire_sound_num": 1,
+   "first_few_recoil_pitch_coe": 0.6,
+   "first_few_recoil_yaw_coe": 0.5,
+   "first_few_recoil_yaw_nums": 2.0,
+   "fps_crouch_aim_anim": "stand_shoot_sasr",
+   "fps_stand_aim_anim": "stand_shoot_sasr",
+   "fps_stand_handup_anim": "stand_close_m16",
+   "fps_stand_reload_anim": "stand_reload_awp",
+   "fps_stand_shoot_anim": "stand_fire_sasr",
+   "fps_stand_switch_anim": "stand_switch_awp",
+   "gun_des": "Carabine a un coup : une balle, puis il faut recharger.",
+   "gun_name": "carabine",
+   "gun_type": 5,
+   "hit_boom": 0,
+   "hit_effect": "effects/fx/weapon/playshouji_01x.sfx",
+   "hit_effect_size": 1.1,
+   "hit_stop": 0,
+   "hold_gun_speed_coe": 1.0,
+   "impact_sound": "bullet_impact_single",
+   "impact_sound_switch": 1,
+   "instant_hit": 0,
+   "jump_deviation_coe": 2.0,
+   "jump_recoil_coe": 1.3,
+   "lie_deviation_coe": 0.6,
+   "lie_recoil_coe": 0.5,
+   "max_boom_time": 3.0,
+   "max_crosshair_radius": 12.0,
+   "max_crosshair_zoom_velocity": 200.0,
+   "max_damage": 90,
+   "max_deviation_angle": 1.2,
+   "max_recoil_decay_rate": 0.763355781924,
+   "max_recoil_deviation": 0.3,
+   "max_recoil_pitch_speed": 30.0,
+   "max_recoil_roll_speed": 3.5,
+   "max_recoil_time": 0.1005,
+   "max_recoil_yaw_speed": 3.5,
+   "max_tra_bul_size": 1.5,
+   "min_crosshair_radius": 0.1,
+   "min_deviation_angle": 0.15,
+   "min_hit_effect_size": 0.7,
+   "min_tra_bul_size": 1.0,
+   "name": "Carabine de chasse (Epique)",
+   "pc_bullet_gravity": 73.5,
+   "pc_deviation_coe": 1.3,
+   "pc_recoil_coe": 1.1,
+   "pc_running_fire_num": -1,
+   "pitch_recover_reset_limit": 3.14226111087,
+   "recoil_decay_rate": 0.190838945481,
+   "recoil_decay_time": 0.3,
+   "recoil_deviation": 0.151571656651,
+   "recoil_recover_ads_coe": 1.6,
+   "recover_acceleration": 4.3891542102,
+   "recover_delay": 0.067,
+   "recover_percent": 1.0,
+   "recover_speed": 5.38846107985,
+   "recover_time": 0.2,
+   "reload_time": 2.4,
+   "roll_time": 0.07,
+   "running_fire_interval": 0.0,
+   "running_fire_num": -1,
+   "scattering_angle": 0.0,
+   "shoot_anim_time": 0.6,
+   "shoot_end_sound": "",
+   "shoot_sound_loop": 0,
+   "show_aim_loading": 0,
+   "single_reload_time": 0.0,
+   "single_sound": "awp_blast",
+   "stand_deviation_coe": 1.0,
+   "stand_recoil_coe": 1.0,
+   "start_distance": 2500,
+   "strong_distance": 750,
+   "switch_time": 0.5,
+   "tips_fire_range": 1.0,
+   "tips_max_damage": 0.9,
+   "tips_precise": 0.57273768614,
+   "tips_shoot_speed": 0.03,
+   "tips_stability": 0.475251779521,
+   "tps_crouch_aim_anim": "stand_shoot_m16",
+   "tps_shoulder_fire_anim": "stand_shoul_fire_scar",
+   "tps_stand_aim_anim": "stand_shoot_m16",
+   "tps_stand_handup_anim": "stand_close_m16",
+   "tps_stand_reload_anim": "stand_reload_awp",
+   "tps_stand_shoot_anim": "stand_fire_sasr",
+   "tps_stand_switch_anim": "stand_switch_awp",
+   "trail_length": 0,
+   "trajectory_effect_path": "effects/model/zidan_01x.gim",
+   "unaim_time": 0.2,
+   "walk_deviation_coe": 1.6,
+   "walk_recoil_coe": 1.2,
+   "weapon_id": 1,
+   "wptrail": 3,
+   "yaw_hit_distance": 3620.0,
+   "yaw_recover_reset_limit": 3.14226111087,
+   "zeroing_distance": "500",
+   "zoom_scale": 1.0
+  },
+  "1543": {
+   "ads_coe": 1.0,
+   "ads_position": 14,
+   "aim_ads_coe": 1.0,
+   "aim_ads_position": 14,
+   "aim_auto_shoot": 1,
+   "aim_camera_speed_coe": 1.0,
+   "aim_deviation_coe": 0.2,
+   "aim_recoil_coe": 0.8,
+   "aim_shoot_ui_enlarge_time": 0.035,
+   "aim_shoot_ui_recovery_time": 0.1,
+   "aim_shoot_ui_size": 1.06,
+   "aim_time": 0.2,
+   "attach_socket": "weapon",
+   "attack_duration": 0.0,
+   "auto_position": 4,
+   "auto_reload": 1,
+   "auto_shoot_delay": 0.15,
+   "auto_shoot_distance_coe": 1.0,
+   "auto_shoot_distance_sight": 3620,
+   "auto_shoot_pitch_width": 7.99096,
+   "auto_shoot_stop_delay": 0.2,
+   "auto_shoot_target_width": 82.0,
+   "auto_shoot_yaw_width": 4.794576,
+   "be_rebound_pct": 0.4,
+   "before_aim_ads_coe": 1.0,
+   "boom_effect": "",
+   "boom_effect_size": 0.0,
+   "boom_min_damage": 0.0,
+   "boom_range": 0.0,
+   "bullet_cap": 1,
+   "bullet_gravity": 0.0,
+   "bullet_hole_effect_size": 0.35,
+   "bullet_model_size": 2.0,
+   "bullet_num_per_shot": 1,
+   "bullet_range_coe": 0.1,
+   "bullet_shrink_interval": 0.067,
+   "bullet_size": 1.0,
+   "bullet_speed": 3000,
+   "bullet_time": 5.0,
+   "bullet_type": 2003,
+   "can_hit_terrain": 0,
+   "can_switch_clip": 0,
+   "capacity": 1,
+   "capacity_ex": 1,
+   "cone_angle": 0.075,
+   "crosshair_scale_frame": 2,
+   "crosshair_shrink_scale": 0.85,
+   "crosshair_size_pct": 1.0,
+   "crosshair_type": 1,
+   "crouch_deviation_coe": 0.8,
+   "crouch_recoil_coe": 0.6,
+   "cylinder_range": 2.0,
+   "decelerate_acceleration": 77.7768151994,
+   "delayed_boom_time": 0.0,
+   "destruct_use": 0,
+   "deviation_reduce_coe": 0.4,
+   "deviation_reduce_num": 6.0,
+   "deviation_weight": 1.0,
+   "fast_clip_reload_coe": 0.6,
+   "fire_range": 8000,
+   "fire_sound_num": 1,
+   "first_few_recoil_pitch_coe": 0.6,
+   "first_few_recoil_yaw_coe": 0.5,
+   "first_few_recoil_yaw_nums": 2.0,
+   "fps_crouch_aim_anim": "stand_shoot_sasr",
+   "fps_stand_aim_anim": "stand_shoot_sasr",
+   "fps_stand_handup_anim": "stand_close_m16",
+   "fps_stand_reload_anim": "stand_reload_awp",
+   "fps_stand_shoot_anim": "stand_fire_sasr",
+   "fps_stand_switch_anim": "stand_switch_awp",
+   "gun_des": "Carabine a un coup : une balle, puis il faut recharger.",
+   "gun_name": "carabine",
+   "gun_type": 5,
+   "hit_boom": 0,
+   "hit_effect": "effects/fx/weapon/playshouji_01x.sfx",
+   "hit_effect_size": 1.1,
+   "hit_stop": 0,
+   "hold_gun_speed_coe": 1.0,
+   "impact_sound": "bullet_impact_single",
+   "impact_sound_switch": 1,
+   "instant_hit": 0,
+   "jump_deviation_coe": 2.0,
+   "jump_recoil_coe": 1.3,
+   "lie_deviation_coe": 0.6,
+   "lie_recoil_coe": 0.5,
+   "max_boom_time": 3.0,
+   "max_crosshair_radius": 12.0,
+   "max_crosshair_zoom_velocity": 200.0,
+   "max_damage": 100,
+   "max_deviation_angle": 1.2,
+   "max_recoil_decay_rate": 0.763355781924,
+   "max_recoil_deviation": 0.3,
+   "max_recoil_pitch_speed": 30.0,
+   "max_recoil_roll_speed": 3.5,
+   "max_recoil_time": 0.1005,
+   "max_recoil_yaw_speed": 3.5,
+   "max_tra_bul_size": 1.5,
+   "min_crosshair_radius": 0.1,
+   "min_deviation_angle": 0.15,
+   "min_hit_effect_size": 0.7,
+   "min_tra_bul_size": 1.0,
+   "name": "Carabine de chasse (Legendaire)",
+   "pc_bullet_gravity": 73.5,
+   "pc_deviation_coe": 1.3,
+   "pc_recoil_coe": 1.1,
+   "pc_running_fire_num": -1,
+   "pitch_recover_reset_limit": 3.14226111087,
+   "recoil_decay_rate": 0.190838945481,
+   "recoil_decay_time": 0.3,
+   "recoil_deviation": 0.151571656651,
+   "recoil_recover_ads_coe": 1.6,
+   "recover_acceleration": 4.3891542102,
+   "recover_delay": 0.067,
+   "recover_percent": 1.0,
+   "recover_speed": 5.38846107985,
+   "recover_time": 0.2,
+   "reload_time": 2.4,
+   "roll_time": 0.07,
+   "running_fire_interval": 0.0,
+   "running_fire_num": -1,
+   "scattering_angle": 0.0,
+   "shoot_anim_time": 0.6,
+   "shoot_end_sound": "",
+   "shoot_sound_loop": 0,
+   "show_aim_loading": 0,
+   "single_reload_time": 0.0,
+   "single_sound": "awp_blast",
+   "stand_deviation_coe": 1.0,
+   "stand_recoil_coe": 1.0,
+   "start_distance": 2500,
+   "strong_distance": 750,
+   "switch_time": 0.5,
+   "tips_fire_range": 1.0,
+   "tips_max_damage": 1.0,
+   "tips_precise": 0.57273768614,
+   "tips_shoot_speed": 0.03,
+   "tips_stability": 0.475251779521,
+   "tps_crouch_aim_anim": "stand_shoot_m16",
+   "tps_shoulder_fire_anim": "stand_shoul_fire_scar",
+   "tps_stand_aim_anim": "stand_shoot_m16",
+   "tps_stand_handup_anim": "stand_close_m16",
+   "tps_stand_reload_anim": "stand_reload_awp",
+   "tps_stand_shoot_anim": "stand_fire_sasr",
+   "tps_stand_switch_anim": "stand_switch_awp",
+   "trail_length": 0,
+   "trajectory_effect_path": "effects/model/zidan_01x.gim",
+   "unaim_time": 0.2,
+   "walk_deviation_coe": 1.6,
+   "walk_recoil_coe": 1.2,
+   "weapon_id": 1,
+   "wptrail": 3,
+   "yaw_hit_distance": 3620.0,
+   "yaw_recover_reset_limit": 3.14226111087,
+   "zeroing_distance": "500",
+   "zoom_scale": 1.0
+  }
+ },
+ "ca_info_item": {
+  "1005": {
+   "can_drop": 1,
+   "desc": "Frappe, fonce, recommence",
+   "drop_roll_angle": 90.0,
+   "drop_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "drop_sound_effect": "ui_drop_gun",
+   "equip_slot_list": [
+    101,
+    102
+   ],
+   "icon": 1005,
+   "item_class": 2,
+   "item_id": 1005,
+   "item_type": 1,
+   "max_stack": 1,
+   "model_path": "structure_res/bt_armes/lame_givre/lame_givre.gim",
+   "model_path_lod1": "structure_res/bt_armes/lame_givre/lame_givre_lod01.gim",
+   "name": "Lame de givre",
+   "picklist_desc": "Arme de corps a corps",
+   "pickup_height": 4.0,
+   "pickup_mod": 1,
+   "pickup_sound_effect": "ui_pickup_gun",
+   "priority": 1494,
+   "rarity": 5,
+   "sub_type": 10,
+   "type": 1
+  },
+  "1542": {
+   "can_drop": 1,
+   "desc": "Une balle, un tir",
+   "drop_roll_angle": 90.0,
+   "drop_scale": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "drop_sound_effect": "ui_drop_gun",
+   "elt_slot_list": [
+    1,
+    3
+   ],
+   "equip_slot_list": [
+    101,
+    102
+   ],
+   "icon": 1541,
+   "item_class": 2,
+   "item_id": 1542,
+   "item_type": 1,
+   "max_stack": 1,
+   "model_path": "structure_res/bt_armes/carabine/carabine.gim",
+   "model_path_lod1": "structure_res/bt_armes/carabine/carabine_lod01.gim",
+   "name": "Carabine de chasse",
+   "picklist_desc": "使用7.62毫米子弹",
+   "pickup_height": 4.0,
+   "pickup_mod": 1,
+   "pickup_sound_effect": "ui_pickup_gun",
+   "priority": 1496,
+   "rarity": 4,
+   "sub_type": 15,
+   "type": 1
+  },
+  "1543": {
+   "can_drop": 1,
+   "desc": "Une balle, un tir",
+   "drop_roll_angle": 90.0,
+   "drop_scale": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "drop_sound_effect": "ui_drop_gun",
+   "elt_slot_list": [
+    1,
+    3
+   ],
+   "equip_slot_list": [
+    101,
+    102
+   ],
+   "icon": 1541,
+   "item_class": 2,
+   "item_id": 1543,
+   "item_type": 1,
+   "max_stack": 1,
+   "model_path": "structure_res/bt_armes/carabine/carabine.gim",
+   "model_path_lod1": "structure_res/bt_armes/carabine/carabine_lod01.gim",
+   "name": "Carabine de chasse",
+   "picklist_desc": "使用7.62毫米子弹",
+   "pickup_height": 4.0,
+   "pickup_mod": 1,
+   "pickup_sound_effect": "ui_pickup_gun",
+   "priority": 1495,
+   "rarity": 5,
+   "sub_type": 15,
+   "type": 1
+  }
+ },
+ "lame_givre": {
+  "cadence": 0.5,
+  "charges": 3,
+  "dash_charge": 0.35,
+  "dash_degats": 60,
+  "dash_distance": 150.0,
+  "dash_duree": 0.28,
+  "dash_rayon": 13.0,
+  "degats": 25,
+  "elan_angle": 38.0,
+  "elan_arret": 15.0,
+  "elan_duree": 0.13,
+  "elan_portee": 75.0,
+  "objet": 1005,
+  "portee": 30.0,
+  "rayon": 7.0,
+  "recharge": 8.0
+ }
+}
+==================== objets_noel.json FULL ====================
+{
+ "ca_info_game_item": {
+  "12090": {
+   "big_icon": "ui1/bt_salon/noel_obj_cadeau_g.png",
+   "can_give": 0,
+   "content": "物品",
+   "desc": "Cadeau de Noel : 5000 contre un coupon dans la Boutique de Noel.",
+   "display_on": 1,
+   "icon": "ui1/bt_salon/noel_obj_cadeau.png",
+   "id": 12090,
+   "name": "Cadeau de Noel",
+   "rarity": 4,
+   "type": 18
+  },
+  "12091": {
+   "big_icon": "ui1/bt_salon/noel_obj_coupon_g.png",
+   "can_give": 0,
+   "content": "物品",
+   "desc": "Coupon de Noel : 2 objets de la boutique offerts (hors packs).",
+   "display_on": 1,
+   "icon": "ui1/bt_salon/noel_obj_coupon.png",
+   "id": 12091,
+   "name": "Coupon de Noel",
+   "rarity": 5,
+   "type": 27,
+   "use_args": {
+    "discount": 0.0
+   },
+   "use_method": "use_discount_card"
+  },
+  "12092": {
+   "big_icon": "ui1/bt_salon/noel_obj_coupon_entame_g.png",
+   "can_give": 0,
+   "content": "物品",
+   "desc": "Coupon de Noel entame : encore 1 objet de la boutique offert (hors packs).",
+   "display_on": 1,
+   "icon": "ui1/bt_salon/noel_obj_coupon_entame.png",
+   "id": 12092,
+   "name": "Coupon de Noel entame",
+   "rarity": 5,
+   "type": 27,
+   "use_args": {
+    "discount": 0.0
+   },
+   "use_method": "use_discount_card"
+  }
+ },
+ "ca_info_game_item_exchange": {
+  "24": {
+   "exchange_item_cnt": 5000,
+   "exchange_item_id": 12090,
+   "item_cnt": 1,
+   "item_id": 12091,
+   "off_time": "",
+   "on_time": ""
+  }
+ },
+ "corrections": {
+  "12061": {
+   "big_icon": "ui1/bt_salon/noel_obj_reduc20_g.png",
+   "icon": "ui1/bt_salon/noel_obj_reduc20.png"
+  },
+  "12062": {
+   "big_icon": "ui1/bt_salon/noel_obj_reduc10_g.png",
+   "icon": "ui1/bt_salon/noel_obj_reduc10.png"
+  }
+ }
+}

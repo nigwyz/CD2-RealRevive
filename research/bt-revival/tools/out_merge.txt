@@ -1,0 +1,9 @@
+﻿ca_info_shop base 554 +cd new 623 cd overrides 56 +ab new 0 +noel new 0 over noel 0 => merged 1177
+ca_info_game_item base 16218 +cd new 897 cd overrides 0 +ab new 0 +noel new 3 over noel 0 => merged 17118
+ca_info_china_shop base 94 +cd new 34 cd overrides 0 +ab new 0 +noel new 0 over noel 0 => merged 128
+ca_info_china_rand_rule base 1170 +cd new 638 cd overrides 0 +ab new 0 +noel new 0 over noel 0 => merged 1808
+ca_info_game_item_exchange base 23 +cd new 0 cd overrides 0 +ab new 0 +noel new 1 over noel 0 => merged 24
+ca_info_item base 2473 +cd new 0 cd overrides 0 +ab new 3 +noel new 0 over noel 0 => merged 2476
+ca_info_gun base 86 +cd new 0 cd overrides 0 +ab new 2 +noel new 0 over noel 0 => merged 88
+ca_info_close_combat base 3 +cd new 0 cd overrides 0 +ab new 1 +noel new 0 over noel 0 => merged 4
+boutique_jour articles 786 in merged shop 58 invalid replaced 58 missing 728

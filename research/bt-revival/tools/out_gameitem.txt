@@ -1,0 +1,242 @@
+=== game_item type -> content labels / slots / samples / rarity dist ===
+type=1 n=1607 content=[('枪械皮肤', 1411), ('投掷物涂装', 126), ('1', 64), ('枪械涂装', 6)] slots=[('ak47', 100), ('pump', 91), ('ts', 91), ('scar', 86), ('vss', 79), ('xm8', 74)] rarity={3: 628, 4: 377, 2: 292, 5: 280, 1: 30} samples=['黄金', '黄金（1天）', '黄金（3天）', '黄金（7天）']
+type=2 n=639 content=[('近战武器', 457), ('析构机皮肤', 180), ('2', 1), ('1', 1)] slots=[('hoe', 639)] rarity={4: 535, 3: 84, 2: 13, 5: 6, 1: 1} samples=['大黄蜂机器人', '消防栓锤', '消防栓锤（1天）', '消防栓锤（3天）']
+type=3 n=1944 content=[('时装套装', 1944)] slots=[('clothes_all', 1944)] rarity={4: 1384, 3: 360, 2: 180, 5: 20} samples=['灰度迷彩', '灰度迷彩（1天）', '灰度迷彩（3天）', '灰度迷彩（7天）']
+type=4 n=6328 content=[('帽子', 2204), ('裤子', 1942), ('上衣', 1936), ('4', 124), ('脸部', 111), ('挂件', 6), (None, 5)] slots=[('clothes_hair', 2182), ('clothes_leg', 1962), ('clothes_upper', 1956), ('clothes_face', 179), ('clothes_head', 24), ('hair_type', 12)] rarity={4: 4366, 3: 1124, 2: 540, 5: 187, 1: 111} samples=['默认亚洲女性下身', '亚洲肤色', '欧洲肤色', '红色头发']
+type=5 n=490 content=[('降落伞', 487), ('滑翔伞', 3)] slots=[('parachute', 490)] rarity={4: 393, 3: 54, 2: 43} samples=['红色滑翔伞', '红色滑翔伞（1天）', '红色滑翔伞（3天）', '红色滑翔伞（7天）']
+type=6 n=734 content=[('建筑涂鸦', 734)] slots=[('doodle', 734)] rarity={3: 619, 2: 91, 4: 24} samples=['默认墙面', '鬼脸', '鬼脸（1天）', '鬼脸（3天）']
+type=8 n=948 content=[('动作', 948)] slots=[] rarity={3: 450, 2: 396, 4: 84, 1: 18} samples=['害羞', '害羞（1天）', '害羞（3天）', '害羞（7天）']
+type=9 n=3 content=[('大厅', 3)] slots=[('hall_scene', 3)] rarity={1: 3} samples=['默认大厅', '金色殿堂', '风车小镇']
+type=10 n=21 content=[('特殊', 8), ('物品', 5), ('货币', 4), ('道具', 4)] slots=[('cons1', 4)] rarity={1: 8, 2: 6, 4: 3, 3: 2, 5: 2} samples=['金币', '经验', '勋章', '星币']
+type=11 n=8 content=[('角色外观', 6), ('11', 2)] slots=[('clothes_base', 8)] rarity={1: 8} samples=['欧美男外观', '欧美女外观', '拉丁男外观', '拉丁女外观']
+type=12 n=2251 content=[('挂件', 2228), ('配饰', 23)] slots=[('clothes_back', 1199), ('clothes_glasses', 366), ('clothes_mask', 274), ('clothes_head', 220), ('clothes_tail', 144), ('clothes_arm', 12)] rarity={4: 1473, 3: 742, 2: 36} samples=['口罩', '口罩（1天）', '口罩（3天）', '口罩（7天）']
+type=14 n=17 content=[('礼包', 12), ('星币', 3), ('金币', 1), ('外观碎片', 1)] slots=[] rarity={2: 10, 3: 7} samples=['木质宝箱', '金质宝箱', '时尚涂装宝箱', '精品服饰宝箱']
+type=15 n=1 content=[('物品', 1)] slots=[] rarity={1: 1} samples=['打分券']
+type=16 n=55 content=[('足迹', 55)] slots=[('footmark', 55)] rarity={2: 55} samples=['默认足迹', '星星', '星星（1天）', '星星（3天）']
+type=17 n=41 content=[('礼包', 34), ('物品', 6), ('道具', 1)] slots=[] rarity={3: 16, 2: 11, 4: 8, 1: 4, 5: 2} samples=['回归礼盒', '大黄蜂回归礼盒', '白色恋人礼盒', '赛季通行证加油包']
+type=18 n=56 content=[('道具', 42), ('物品', 11), ('礼包', 2), (None, 1)] slots=[('cons1', 8), ('cons2', 3)] rarity={2: 32, 4: 18, 3: 4, 5: 1, 1: 1} samples=['S5豪华折扣券', 'S5至尊折扣券', 'S6豪华折扣券', 'S6至尊折扣券']
+type=19 n=24 content=[('礼包', 20), (None, 4)] slots=[] rarity={5: 20, 3: 4} samples=['夏日主题特惠礼盒', '黑衣绅士特惠礼盒', '金饰舞娘特惠礼盒', '喵星来客特惠礼盒']
+type=20 n=42 content=[('播报', 42)] slots=[('broadcast', 42)] rarity={3: 24, 4: 18} samples=['流光闪', '流光闪（1天）', '流光闪（3天）', '流光闪（7天）']
+type=22 n=13 content=[('音乐', 13)] slots=[] rarity={1: 13} samples=['music00', 'music01', 'music02', 'music03']
+type=23 n=9 content=[('图标', 9)] slots=[] rarity={1: 9} samples=['icon00', 'icon01', 'icon02', 'icon03']
+type=24 n=13 content=[('礼包', 13)] slots=[] rarity={5: 13} samples=['银臂博士礼包', '冰晶女王礼包', '机甲雄鹰礼包', '牛仔雏鹰礼包']
+type=25 n=1 content=[('物品', 1)] slots=[] rarity={1: 1} samples=['先锋密令']
+type=26 n=9 content=[('物品', 9)] slots=[] rarity={1: 6, 4: 3} samples=['双倍金币卡（1天）', '双倍金币卡（3天）', '双倍金币卡（7天）', '双倍经验卡（1天）']
+type=27 n=6 content=[('物品', 6)] slots=[] rarity={1: 6} samples=['折扣卡（4折）', '折扣卡（5折）', '折扣卡（6折）', '折扣卡（7折）']
+type=28 n=2 content=[('物品', 2)] slots=[] rarity={4: 2} samples=['夏日主题礼盒', '大黄蜂回归积分礼盒']
+type=29 n=94 content=[('破晓者', 91), ('时装套装', 3)] slots=[('clothes_all', 94)] rarity={5: 94} samples=['灰烬使徒尼斯', '灰烬使徒尼斯（1天）', '灰烬使徒尼斯（3天）', '灰烬使徒尼斯（7天）']
+type=30 n=13 content=[('滑板', 13)] slots=[('skateboard', 13)] rarity={4: 12, 2: 1} samples=['滑板', '喷射滑板', '喷射滑板（1天）', '喷射滑板（3天）']
+type=31 n=82 content=[('礼包', 82)] slots=[] rarity={4: 55, 5: 26, 3: 1} samples=['近卫战警礼包（男）', '近卫战警礼包（女）', '街头暴走礼包（男）', '街头暴走礼包（女）']
+type=32 n=3 content=[('礼包', 3)] slots=[] rarity={2: 3} samples=['前线补给箱', '精英时装补给箱', '枪械皮肤补给箱']
+type=33 n=10 content=[('飞行轨迹', 10)] slots=[('streak', 10)] rarity={4: 9, 3: 1} samples=['测试飞行轨迹', '烟雨流光', '飞火流星', '破空闪蓝']
+type=34 n=58 content=[('载具', 58)] slots=[('vehicle_skin', 58)] rarity={2: 55, 4: 2, 5: 1} samples=['经典山地车', '警车', '警车（1天）', '警车（3天）']
+type=35 n=1 content=[('物品', 1)] slots=[] rarity={4: 1} samples=['改名卡']
+type=36 n=1 content=[('物品', 1)] slots=[] rarity={4: 1} samples=['易容卡']
+type=37 n=23 content=[('载具', 23)] slots=[('car_skin', 23)] rarity={5: 20, 4: 2, 2: 1} samples=['蓝色轿车', '大黄蜂', '紫黄飞电', '紫黄飞电（1天）']
+type=38 n=2 content=[(None, 2)] slots=[] rarity={3: 1, 4: 1} samples=['大黄蜂初级时装宝箱', '大黄蜂高级时装宝箱']
+type=39 n=4 content=[('礼包', 4)] slots=[] rarity={4: 2, 5: 2} samples=['稀有外观碎片礼包', '星章礼包', '红汤碧浪礼包（男）', '红汤碧浪礼包（女）']
+type=40 n=5 content=[('精灵', 5)] slots=[('jxw', 5)] rarity={4: 4, 3: 1} samples=['光影记录', '海域寻宝', '魔幻奇遇', '狂野摇滚']
+type=200 n=14 content=[(None, 14)] slots=[] rarity={1: 11, 5: 3} samples=['双倍金币卡', '双倍经验卡', '火箭筒', 'AWP狙击枪']
+type=201 n=22 content=[(None, 22)] slots=[] rarity={1: 13, 3: 7, 4: 2} samples=['大锤', '魔盒', '稀金元素', 'SCAR步枪']
+type=202 n=523 content=[('道具', 523)] slots=[] rarity={3: 366, 4: 79, 2: 36, 5: 36, 1: 6} samples=['S2初心青铜头像框', 'S2初心青铜头像框（1天）', 'S2初心青铜头像框（3天）', 'S2初心青铜头像框（7天）']
+type=203 n=2 content=[('物品', 2)] slots=[] rarity={1: 2} samples=['巅峰赛皇冠（永久）', '巅峰赛皇冠（7天）']
+type=204 n=64 content=[('过场图', 64)] slots=[] rarity={3: 64} samples=['过场图', '过场图', '过场图', '过场图']
+type=903 n=4 content=[('礼包', 4)] slots=[] rarity={5: 4} samples=['太空旅行者礼包', '混沌使者礼包', '未来女警礼包', '法老遗愿礼包']
+type=907 n=30 content=[('降落伞', 30)] slots=[('parachute', 30)] rarity={5: 30} samples=['冰霜雏龙', '冰霜雏龙（1天）', '冰霜雏龙（3天）', '冰霜雏龙（7天）']
+type=910 n=1 content=[('物品', 1)] slots=[] rarity={5: 1} samples=['礼包券']
+
+=== rarity naming: check code refs to rarity in lobby/classement ===
+=== share_game_item keys ===
+  APPEARANCE_DOODLE_TYPE_SET -> {"6": true}
+  APPEARANCE_ITEM_TYPE_SET -> {"1": true, "2": true, "5": true, "7": true, "9": true, "30": true, "34": true, "37": true, "907": true}
+  APPEARANCE_SLOT_BROADCAST -> 'broadcast'
+  APPEARANCE_SLOT_CAR_SKIN -> 'car_skin'
+  APPEARANCE_SLOT_CLOTHES_ALL -> 'clothes_all'
+  APPEARANCE_SLOT_CLOTHES_ARM -> 'clothes_arm'
+  APPEARANCE_SLOT_CLOTHES_BACK -> 'clothes_back'
+  APPEARANCE_SLOT_CLOTHES_BASE -> 'clothes_base'
+  APPEARANCE_SLOT_CLOTHES_FACE -> 'clothes_face'
+  APPEARANCE_SLOT_CLOTHES_GLASSES -> 'clothes_glasses'
+  APPEARANCE_SLOT_CLOTHES_HAIR -> 'clothes_hair'
+  APPEARANCE_SLOT_CLOTHES_HEAD -> 'clothes_head'
+  APPEARANCE_SLOT_CLOTHES_LEG -> 'clothes_leg'
+  APPEARANCE_SLOT_CLOTHES_MASK -> 'clothes_mask'
+  APPEARANCE_SLOT_CLOTHES_TAIL -> 'clothes_tail'
+  APPEARANCE_SLOT_CLOTHES_UPPER -> 'clothes_upper'
+  APPEARANCE_SLOT_DOODLE -> 'doodle'
+  APPEARANCE_SLOT_FACE_TYPE -> 'face_type'
+  APPEARANCE_SLOT_FLIGHT_EFFECT -> 'flight_effect'
+  APPEARANCE_SLOT_FOOTMARK -> 'footmark'
+  APPEARANCE_SLOT_HAIR_COLOR -> 'hair_color'
+  APPEARANCE_SLOT_HAIR_TYPE -> 'hair_type'
+  APPEARANCE_SLOT_HALL_SCENE -> 'hall_scene'
+  APPEARANCE_SLOT_HAMMER -> 'hammer'
+  APPEARANCE_SLOT_HOE -> 'hoe'
+  APPEARANCE_SLOT_MUSIC_DANCE -> 'music_dance'
+  APPEARANCE_SLOT_PARACHUTE -> 'parachute'
+  APPEARANCE_SLOT_PET_SKIN -> 'jxw'
+  APPEARANCE_SLOT_SKATEBOARD -> 'skateboard'
+  APPEARANCE_SLOT_SKIN_COLOR -> 'skin_color'
+  APPEARANCE_SLOT_STREAK -> 'streak'
+  APPEARANCE_SLOT_VEHICLE_SKIN -> 'vehicle_skin'
+  APPEARANCE_VEHICLE_TYPE_SET -> {"34": true, "37": true}
+  BREAK_TYPE_2_VIRTUAL_TYPE -> {"1": 6, "2": 7}
+  BREAK_TYPE_KEY -> {"1": "fragment_break", "2": "rare_fragment_break"}
+  BUY_TYPE_KEY -> {"1": ["gold_cost", "gold_prime_cost"], "2": ["star_cost", "star_prime_cost"], "3": ["diamond_cost", "diamond_prime_cost"], "4": ["medal_cost", "medal_prime_cost"], "5": ["fragment_cost", "fragment_prime_cost"], "6": ["rare_fragment_cost", "rare_fragment_prime
+  CHARACTER_FEMALE_MAP -> {"17": true, "11001": true, "11003": true, "11005": true}
+  CHARACTER_ITEM_TYPE_SET -> {"2": true, "5": true, "6": true, "7": true, "20": true, "30": true, "907": true}
+  CHARACTER_MALE_MAP -> {"16": true, "11000": true, "11002": true, "11004": true}
+  CHARACTER_SCORE_SLOT_SET -> {"doodle": true, "hoe": true, "parachute": true, "skateboard": true}
+  CID_TO_PORTRAIT -> {"16": "res/ui1/icon/portrait/as_m_1.png", "17": "res/ui1/icon/portrait/as_f_1.png", "11000": "res/ui1/icon/portrait/eu_m.png", "11001": "res/ui1/icon/portrait/eu_f.png", "11002": "res/ui1/icon/portrait/la_m.png", "11003": "res/ui1/icon/portrait/la_f.png", "11
+  CLOTHES_ALL_PART -> {"clothes_face": true, "clothes_hair": true, "clothes_leg": true, "clothes_upper": true}
+  CLOTHES_COLOR_TYPE_SET -> {"3": true, "4": true, "12": true, "29": true}
+  CLOTHES_INDEX_SET -> [1, 2, 3]
+  CLOTHES_ITEM_TYPE_SET -> {"3": true, "4": true, "11": true, "12": true, "29": true}
+  CLOTHES_SLOT_SET -> {"clothes_all": true, "clothes_arm": true, "clothes_back": true, "clothes_base": true, "clothes_face": true, "clothes_glasses": true, "clothes_hair": true, "clothes_head": true, "clothes_leg": true, "clothes_mask": true, "clothes_tail": true, "clothes_upper": 
+  CLOTHES_SUIT_SCORE_SLOT_SET -> {"clothes_all": true, "clothes_arm": true, "clothes_back": true, "clothes_face": true, "clothes_glasses": true, "clothes_hair": true, "clothes_head": true, "clothes_leg": true, "clothes_mask": true, "clothes_tail": true, "clothes_upper": true, "face_type": tru
+  CN_APPEARANCE_MERGE_LIST -> {}
+  CONSUMABLE_BAG -> {"17": true, "28": true}
+  DAILY_SALE_CHINA_BOX -> 2
+  DAILY_SALE_REWARD_BOX -> 1
+  DAILY_SALE_TYPE_SET -> {"39": true}
+  DANCE_ITEM_TYPE_SET -> {"8": true}
+  DEFAULT_CHARACTER_AFRICA_FEMALE -> 11005
+  DEFAULT_CHARACTER_AFRICA_MALE -> 11004
+  DEFAULT_CHARACTER_ASIA_FEMALE -> 17
+  DEFAULT_CHARACTER_ASIA_MALE -> 16
+  DEFAULT_CHARACTER_EUROPE_FEMALE -> 11001
+  DEFAULT_CHARACTER_EUROPE_MALE -> 11000
+  DEFAULT_CHARACTER_LATIN_FEMALE -> 11003
+  DEFAULT_CHARACTER_LATIN_MALE -> 11002
+  DEFAULT_CLOTHES_BASE_FEMALE -> 17
+  DEFAULT_CLOTHES_BASE_MALE -> 16
+  DEFAULT_DISCOUNT_CONFIG -> {"10": 90}
+  DEFAULT_PORTRAIT -> 'ui1/icon/portrait/photo.png'
+  DEFAULT_SLOT_MODEL -> {"car_skin": 21005, "footmark": 8000, "hall_scene": 10000, "hammer": 43, "hoe": 533, "jxw": 557, "parachute": 15, "skateboard": 18, "streak": 20000, "vehicle_skin": 21000}
+  DISCOUNT_BASE_NUM -> 100
+  DISCOUNT_BASE_RATE -> 1
+  FACE_COLOR_LIST -> [100, 101]
+  FEMALE_BATTLE_APPEARANCE_TEMPLATE -> {"1": {"ag": 1015, "awp": 1017, "burst": 1039, "clothes_all": 3004, "clothes_mask": 4005, "doodle": 7001, "flame": 1013, "gl": 1020, "hoe": 2000, "m16": 1022, "parachute": 13000, "pistol": 1000, "pump": 1024, "revolver": 1027, "rocket": 1042, "scar": 1007, "sc
+  FEMALE_FACE_ITEM_LIST -> [77, 79, 81, 83]
+  FEMALE_HAIR_ITEM_LIST -> [69, 71, 73, 75, 86, 87]
+  FIXED_SLOT_SET -> ["hair_type", "face_type", "hair_color", "skin_color"]
+  FLY_ITEM_TYPE_SET -> {"5": true, "907": true}
+  FRAGMENT_GAME_ITEM_ID -> 12006
+  GAME_ITEM_ID_2_VIRTUAL_TYPE -> {"12006": 6, "12007": 7}
+  GAME_USE_OR_CANCEL_ITEM_TIME -> 1
+  GAME_USE_OR_CANCEL_ITEM_UPPER_LIMIT -> 1000
+  GIFT_BAG_TYPE_SET -> {"31": true, "903": true}
+  GMCMD_CANCEL_FASHION_WHITE_LIST -> [16, 17, 11000, 11001, 11002, 11003, 11004, 11005, 68, 70, 72, 74, 84, 85, 69, 71, 73, 75, 86, 87, 76, 78, 80, 82, 77, 79, 81, 83, 113, 111, 112, 100, 101]
+  GOODS_TYPE_NORMAL -> 1
+  GOODS_TYPE_TIME_LIMIT -> 2
+  HAIR_COLOR_LIST -> [113, 111, 112]
+  HOE_APP_SUBTYPE_TO_ITEM_ID -> {"1": 1001, "2": 1011, "3": 1002, "4": 1003}
+  IEM_TYPE_REWARD_PREVIEW_BOX -> 38
+  ITEM_BREAK_TYPE_FRAGMENT -> 1
+  ITEM_BREAK_TYPE_RARE_FRAGMENT -> 2
+  ITEM_BUY_TYPE_CASH -> 8
+  ITEM_BUY_TYPE_DIAMOND -> 3
+  ITEM_BUY_TYPE_FRAGMENT -> 5
+  ITEM_BUY_TYPE_FT_MEDAL -> 10
+  ITEM_BUY_TYPE_GIFT_BAG_COUPON -> 11
+  ITEM_BUY_TYPE_GOLD -> 1
+  ITEM_BUY_TYPE_LIMIT -> 0
+  ITEM_BUY_TYPE_MEDAL -> 4
+  ITEM_BUY_TYPE_RARE_FRAGMENT -> 6
+  ITEM_BUY_TYPE_RARE_SMEDAL -> 9
+  ITEM_BUY_TYPE_STAR -> 2
+  ITEM_BUY_TYPE_TEMPLATE -> 7
+  ITEM_DEFAULT_CREATE_TIME -> 1545883200
+  ITEM_SOLD_TYPE_GOLD -> 1
+  ITEM_SOLD_TYPE_LIMIT -> 0
+  ITEM_SOLD_TYPE_STAR -> 2
+  ITEM_SUB_TYPE_EXCHANGE -> 1
+  ITEM_TYPE_ACTIVITY_SPECIAL -> 201
+  ITEM_TYPE_ANIM_BG_MUSIC -> 22
+  ITEM_TYPE_BOX -> 13
+  ITEM_TYPE_BUFF -> 26
+  ITEM_TYPE_CAR_SKIN -> 37
+  ITEM_TYPE_CHINA_SHOP_BOX -> 32
+  ITEM_TYPE_CHINA_SHOP_GIFTBAG -> 31
+  ITEM_TYPE_CLOTHES_BASE -> 11
+  ITEM_TYPE_CLOTHES_PART -> 4
+  ITEM_TYPE_CLOTHES_SUIT -> 3
+  ITEM_TYPE_CLOTHES_WIDGET -> 12
+  ITEM_TYPE_COLLECT_ITEM -> 200
+  ITEM_TYPE_CONSUMABLE_BOX -> 17
+  ITEM_TYPE_CONSUMABLE_GIFT_BAG -> 28
+  ITEM_TYPE_DAILY_SALE -> 39
+  ITEM_TYPE_DANCE_CREATOR -> 21
+  ITEM_TYPE_DANCE_ICON -> 23
+  ITEM_TYPE_DAWN_BREAKER -> 29
+  ITEM_TYPE_DISCOUNT -> 27
+  ITEM_TYPE_EXCHANGE_TICKET -> 18
+  ITEM_TYPE_FLIGHT_EFFECT -> 7
+  ITEM_TYPE_FLYING_MOUNT -> 907
+  ITEM_TYPE_FOOTMARK -> 16
+  ITEM_TYPE_GIFT_BAG -> 19
+  ITEM_TYPE_GIFT_BAG_COUPON -> 910
+  ITEM_TYPE_GIFT_BAG_V2 -> 24
+  ITEM_TYPE_GUN_SKIN -> 1
+  ITEM_TYPE_HALL_SCENE -> 9
+  ITEM_TYPE_HEAD_FRAME -> 202
+  ITEM_TYPE_HOE_APPEARANCE -> 2
+  ITEM_TYPE_ID_TO_SLOT -> {"2": "hoe", "3": "clothes_all", "5": "parachute", "6": "doodle", "7": "flight_effect", "8": "music_dance", "9": "hall_scene", "11": "clothes_base", "12": "clothes_mask", "16": "footmark", "20": "broadcast", "30": "skateboard", "33": "streak", "34": "vehicle_s
+  ITEM_TYPE_ID_TO_TAG -> {"1": "uiview.handbook.HandBook", "2": "uiview.exterior.Exterior", "3": "uiview.exterior.Exterior", "4": "uiview.exterior.Exterior", "5": "uiview.exterior.Exterior", "6": "uiview.exterior.Exterior", "7": "uiview.exterior.Exterior", "8": "uiview.exterior.Exteri
+  ITEM_TYPE_LOADING -> 204
+  ITEM_TYPE_MUSIC_DANCE -> 8
+  ITEM_TYPE_NOTICE -> 20
+  ITEM_TYPE_ORANGE_OUTFIT -> 905
+  ITEM_TYPE_PARACHUTE -> 5
+  ITEM_TYPE_PROP -> 36
+  ITEM_TYPE_RATING_TICKET -> 15
+  ITEM_TYPE_REWARD_BOX -> 14
+  ITEM_TYPE_SHOW -> 203
+  ITEM_TYPE_SKATEBOARD -> 30
+  ITEM_TYPE_SPECIAL_CAN_USE_ITEM -> 35
+  ITEM_TYPE_SPRITE_SKIN -> 40
+  ITEM_TYPE_STREAK -> 33
+  ITEM_TYPE_STRUCTURE_DOODLE -> 6
+  ITEM_TYPE_SUPREME_SUPPLY -> 903
+  ITEM_TYPE_TASK -> 25
+  ITEM_TYPE_TEMPLATE_EXCHANGE_ITEM -> 18
+  ITEM_TYPE_VEHICLE_SKIN -> 34
+  ITEM_TYPE_VIRTUAL -> 10
+  MALE_BATTLE_APPEARANCE_TEMPLATE -> {"1": {"ag": 1015, "awp": 1017, "burst": 1039, "clothes_all": 3000, "clothes_mask": 4004, "doodle": 7001, "flame": 1013, "gl": 1020, "hoe": 2000, "m16": 1022, "parachute": 13000, "pistol": 1000, "pump": 1024, "revolver": 1027, "rocket": 1042, "scar": 1007, "sc
+  MALE_FACE_ITEM_LIST -> [76, 78, 80, 82]
+  MALE_HAIR_ITEM_LIST -> [68, 70, 72, 74, 84, 85]
+  RECALL_GAME_ITEM_ID -> 12021
+  RERE_FRAGMENT_GAME_ITEM_ID -> 12007
+  ROTATION_TYPE_NONE -> 0
+  ROTATION_TYPE_X -> 1
+  ROTATION_TYPE_Y -> 2
+  ROTATION_TYPE_Z -> 3
+  SHARE_CHARACTER_ITEM_TYPE_SET -> {"1": true, "9": true, "16": true, "33": true, "34": true, "37": true}
+  SHARE_CHARACTER_SCORE_EXCLUDE_SLOT_SET -> {"hall_scene": true}
+  SHOP_BUY_SINGLE -> 1
+  SHOP_RARE_SMEDAL_GIVE_ITEM_ID -> 15048
+  SMEDAL_ITEM_ID_AND_GOODS_ID -> 12008
+  SUIT_ITEM_TYPE_SET -> {"3": true, "29": true}
+  UNIQUE_ITEM_TYPE_SET -> [910]
+  USER_USE_OR_CANCEL_ITEM_UPPER_LIMIT -> 2
+  VIRTUAL_TYPE_BREAKER_FRAGMENT -> 16
+  VIRTUAL_TYPE_EXP -> 4
+  VIRTUAL_TYPE_EXP_BONUS -> 11
+  VIRTUAL_TYPE_FIGHTTEAM_ACTIVITY -> 18
+  VIRTUAL_TYPE_FIGHTTEAM_MEDAL -> 17
+  VIRTUAL_TYPE_FRAGMENT -> 6
+  VIRTUAL_TYPE_FREE_DIAMOND -> 3
+  VIRTUAL_TYPE_GOLD -> 1
+  VIRTUAL_TYPE_MEDAL -> 5
+  VIRTUAL_TYPE_PASS_EXP -> 8
+  VIRTUAL_TYPE_PASS_EXP_100 -> 12
+  VIRTUAL_TYPE_PASS_EXP_1000 -> 13
+  VIRTUAL_TYPE_PASS_EXP_50 -> 9
+  VIRTUAL_TYPE_PASS_LEVEL -> 10
+  VIRTUAL_TYPE_PASS_LUXURY -> 19
+  VIRTUAL_TYPE_RARE_FRAGMENT -> 7
+  VIRTUAL_TYPE_RARE_SMEDAL -> 15
+  VIRTUAL_TYPE_STAR -> 2
+  VIRTUAL_TYPE_TASK_PIECE -> 14
+  VIRTUAL_TYPE_WEEKEND_POINT -> 20
+  VIRTUAL_TYPE_WISH_ENERGY -> 21

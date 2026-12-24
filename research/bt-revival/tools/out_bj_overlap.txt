@@ -1,0 +1,10 @@
+﻿bj&cd 0 bj&base 58 bj&(cd|base) 58
+sample bj keys ['1000', '10046', '10047', '10054', '10055', '10056', '10057', '10060', '10061', '10064'] sample cd keys ['10000', '10001', '10002', '10003', '10004', '10005', '10006', '10007', '10008', '10009']
+1093 base: {'buy_type': [0], 'item_id': 1093, 'limit': {}, 'type': 1}
+1140 base: {'buy_type': [0], 'item_id': 1140, 'limit': {}, 'type': 1}
+1168 base: {'buy_type': [0], 'item_id': 1168, 'limit': {}, 'type': 1}
+1169 base: {'buy_type': [0], 'item_id': 1169, 'limit': {}, 'type': 1}
+1170 base: {'buy_type': [0], 'item_id': 1170, 'limit': {}, 'type': 1}
+cd shop valid dist {'1': 0}
+Counter({'1': 679})
+bj cats sample in cd? [('4315', None), ('3135', None), ('1244', None)]

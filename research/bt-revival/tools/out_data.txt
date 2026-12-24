@@ -1,0 +1,56 @@
+========================= armes_bt.json =========================
+top-level dict, keys: 4
+   'ca_info_close_combat' -> dict(1): ['1005']
+       {"1005": {"action_time": 1.2, "attach_socket": "blade", "attack_height_offset": 13.0, "attack_interval": 0.5, "attack_lengh": 30.0, "can_hit_terrain": 1, "hit_effect": "effect/demo/scene_jz_shouji_01.sfx", "hit_effect_size": 1.0, "is_reboundable": false, "name": "Lame de givre", "radius": 7.0, "rebound_interval": [0.1, 0.3], "shape_delay": 0.1, "shape_time": 0.2, "switch_time": 0.5, "weapon_id": 1
+   'ca_info_gun' -> dict(2): ['1542', '1543']
+       {"1542": {"ads_coe": 1.0, "ads_position": 14, "aim_ads_coe": 1.0, "aim_ads_position": 14, "aim_auto_shoot": 1, "aim_camera_speed_coe": 1.0, "aim_deviation_coe": 0.2, "aim_recoil_coe": 0.8, "aim_shoot_ui_enlarge_time": 0.035, "aim_shoot_ui_recovery_time": 0.1, "aim_shoot_ui_size": 1.06, "aim_time": 0.2, "attach_socket": "weapon", "attack_duration": 0.0, "auto_position": 4, "auto_reload": 1, "auto_s
+   'ca_info_item' -> dict(3): ['1005', '1542', '1543']
+       {"1005": {"can_drop": 1, "desc": "Frappe, fonce, recommence", "drop_roll_angle": 90.0, "drop_scale": [1.0, 1.0, 1.0], "drop_sound_effect": "ui_drop_gun", "equip_slot_list": [101, 102], "icon": 1005, "item_class": 2, "item_id": 1005, "item_type": 1, "max_stack": 1, "model_path": "structure_res/bt_armes/lame_givre/lame_givre.gim", "model_path_lod1": "structure_res/bt_armes/lame_givre/lame_givre_lod0
+   'lame_givre' -> dict(16): ['cadence', 'charges', 'dash_charge', 'dash_degats', 'dash_distance', 'dash_duree', 'dash_rayon', 'degats', 'elan_angle', 'elan_arret', 'elan_duree', 'elan_portee']
+========================= objets_noel.json =========================
+top-level dict, keys: 3
+   'ca_info_game_item' -> dict(3): ['12090', '12091', '12092']
+       {"12090": {"big_icon": "ui1/bt_salon/noel_obj_cadeau_g.png", "can_give": 0, "content": "物品", "desc": "Cadeau de Noel : 5000 contre un coupon dans la Boutique de Noel.", "display_on": 1, "icon": "ui1/bt_salon/noel_obj_cadeau.png", "id": 12090, "name": "Cadeau de Noel", "rarity": 4, "type": 18}, "12091": {"big_icon": "ui1/bt_salon/noel_obj_coupon_g.png", "can_give": 0, "content": "物品", "desc": "Coup
+   'ca_info_game_item_exchange' -> dict(1): ['24']
+       {"24": {"exchange_item_cnt": 5000, "exchange_item_id": 12090, "item_cnt": 1, "item_id": 12091, "off_time": "", "on_time": ""}}
+   'corrections' -> dict(2): ['12061', '12062']
+       {"12061": {"big_icon": "ui1/bt_salon/noel_obj_reduc20_g.png", "icon": "ui1/bt_salon/noel_obj_reduc20.png"}, "12062": {"big_icon": "ui1/bt_salon/noel_obj_reduc10_g.png", "icon": "ui1/bt_salon/noel_obj_reduc10.png"}}
+========================= boutique_jour.json =========================
+top-level dict, keys: 7
+   'articles' -> dict(786): ['1000', '10046', '10047', '10054', '10055', '10056', '10057', '10060', '10061', '10064', '10065', '10066']
+   'depart' -> str(10) '2026-11-15'
+   'graine' -> str(21) 'bt-boutique-du-jour-1'
+   'heure' -> 5
+   'ordre' -> list(13): ["tenue_f"]
+   'quotas' -> dict(13): ['accessoire_f', 'accessoire_h', 'arme', 'cadre', 'danse_f', 'danse_h', 'ecran', 'effet', 'graffiti', 'outil', 'tenue_f', 'tenue_h']
+   'version' -> 1
+========================= points_interieurs.json =========================
+top-level dict, keys: 3
+   'source' -> str(102) 'notes/data/points_butin.json (planchers des batiments, grilles de scene de data.npk), cf. notes/07 §'
+   'champs' -> list(7): ["x"]
+   'points' -> list(3912): [[-17375.0, 806.25, -15875.0, 0, 0, 1, 1]]
+========================= points_interieurs_demo_4096.json =========================
+top-level dict, keys: 3
+   'source' -> str(113) 'data/destruct/demo_4096/*.mp de la version PC d aout 2018 (grilles de scene) : tools/premiere_carte.'
+   'champs' -> list(7): ["x"]
+   'points' -> list(2340): [[-17125.0, 1471.25, 13375.0, 0, 0, 0, 1]]
+========================= ressources_manquantes.json =========================
+top-level dict, keys: 4
+   'game_item' -> dict(346): ['1022', '102201', '102202', '102203', '102204', '102205', '1023', '102301', '102302', '102303', '102304', '102305']
+   'gun' -> dict(0): []
+   'gun_effets' -> dict(3): ['1671', '1672', '1802']
+   'item' -> dict(23): ['100022', '100023', '100047', '100187', '100239', '100240', '100242', '100261', '110077', '110078', '110079', '110080']
+========================= objets_cd.json =========================
+top-level dict, keys: 7
+   'ca_info_china_rand_rule' -> dict(638): ['950000001', '950000002', '950000003', '950000004', '950000005', '950000006', '950000007', '950000101', '950000102', '950000103', '950000104', '950000105']
+   'ca_info_china_shop' -> dict(34): ['914033', '914036', '914037', '914047', '914056', '914057', '914059', '914060', '914064', '914068', '914072', '914074']
+   'ca_info_game_item' -> dict(897): ['20007', '20008', '20010', '20011', '20012', '20013', '20016', '20017', '20018', '20019', '20020', '20021']
+   'ca_info_shop' -> dict(679): ['10000', '10001', '10002', '10003', '10004', '10005', '10006', '10007', '10008', '10009', '10010', '10011']
+   'ca_info_streak' -> dict(21): ['20007', '20008', '20010', '20011', '20012', '20013', '20016', '20017', '20018', '20019', '20020', '20021']
+   'corrections' -> dict(21): ['13059', '17575', '17576', '17577', '17579', '17580', '4633', '4701', '4702', '5025', '5026', '5027']
+   'danses' -> dict(3): ['offertes', 'valides', 'vendues']
+========================= protos.json =========================
+top-level dict, keys: 3
+   'messages' -> list(1536): [{"body": [], "cmd": 103, "desc": "", "dir": "C", "func": "handle_C_GAME_ABANDON_WISH_SUIT", "mod": "service.game.activity_msg_handler", "mo
+   'modules' -> dict(32): ['activity_pto', 'avatar_pto', 'breakout_pto', 'chat_pto', 'conquer_pto', 'death_pto', 'dt_pto', 'dt_terrain_pto', 'fight2_pto', 'fight_pto', 'fight_tool_pto', 'game2_pto']
+   'proto_ver' -> dict(1): ['PROTO_VER']

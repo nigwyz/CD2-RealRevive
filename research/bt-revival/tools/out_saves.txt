@@ -1,0 +1,11 @@
+﻿compte_compte_709.json dict 5 keys ['aid', 'roles', 'sdkuid', 'created', 'next_uid']
+    aid -> int 100001
+    roles -> list 1
+    sdkuid -> str compte_709
+    created -> int 1797797316
+    next_uid -> int 1000002
+parties_en_ligne.json list 0
+compte_compte_709.nuage.json dict 3 keys ['version', 'sale', 'classement_sale']
+    version -> int 60
+    sale -> bool False
+    classement_sale -> bool False

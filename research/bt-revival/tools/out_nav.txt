@@ -1,0 +1,20 @@
+﻿navigation.bin magic b'BTNAV\x01' hdrlen 482 filesize 4997196
+   version : 1
+   cell : 25.0
+   origine : -20500.0
+   n : 1640
+   echelle_y : 2.0
+   macro : 8
+   couches : 2747012
+   tableaux : list(10) [['nb', '|u1', 2689600, 0], ['y', '<i2', 2747012, 2689600], ['liens', '<u4', 2747012, 8183624], ['drap', '|u1', 2747012, 19171672], ['libre', '|u1', 2747012, 21918684], ['haut', '<i2', 2689600, 24665696], ['relief', '<i2', 2689600, 30044896], ['macro_rep', '<i4', 42025, 35424096]]
+  data bytes after header: 4996704 couches 2747012 couches*?
+navigation_demo_4096.bin magic b'BTNAV\x01' hdrlen 482 filesize 3576692
+   version : 1
+   cell : 25.0
+   origine : -20500.0
+   n : 1640
+   echelle_y : 2.0
+   macro : 8
+   couches : 2535704
+   tableaux : list(10) [['nb', '|u1', 2689600, 0], ['y', '<i2', 2535704, 2689600], ['liens', '<u4', 2535704, 7761008], ['drap', '|u1', 2535704, 17903824], ['libre', '|u1', 2535704, 20439528], ['haut', '<i2', 2689600, 22975232], ['relief', '<i2', 2689600, 28354432], ['macro_rep', '<i4', 42025, 33733632]]
+  data bytes after header: 3576200 couches 2535704 couches*?

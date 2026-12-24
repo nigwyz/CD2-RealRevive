@@ -1,0 +1,12 @@
+﻿ca_info_shop 1905 int keys sample [10000, 10001, 10002]
+ca_info_game_item 17118 int keys sample [10, 100, 1000]
+ca_info_item 2476 int keys sample [100000, 100001, 100002]
+ca_info_gun 88 int keys sample [1011, 1101, 1102]
+ca_info_close_combat 4 int keys sample [1001, 1002, 1003]
+ca_info_game_mode 29 int keys sample [1, 10, 11]
+ca_info_drama 8 int keys sample [1000, 1001, 1002]
+bj in table: 786 of 786
+sample 1000: {'id': 1000, 'item_id': 1000, 'valid': 1, 'buy_type': [3], 'diamond_cost': 960, 'diamond_prime_cost': 960, 'no_display': 1, 'bt_jour': 1, 'can_give': 0, 'limit': {}, 'on_time': '', 'off_time': '', 'order': 0, 'type': 1} sample 10046: {'id': 10046, 'item_id': 10046, 'valid': 1, 'buy_type': [3], 'diamond_cost': 336, 'diamond_prime_cost': 336, 'no_display': 1, 'bt_jour': 1, 'can_give': 0, 'limit': {}, 'on_time': '', 'off_time': '', 'order': 0, 'type': 1}
+sample 10011: {'buy_type': [3], 'can_give': 1, 'desc': 'قر║ق┐╗', 'diamond_cost': 120, 'diamond_prime_cost': 120, 'item_id': 10011, 'limit': {}, 'off_time': '', 'on_time': '', 'order': 3, 'type': 1, 'valid': 1}
+bt_jour count: 786
+valid count: 1883
