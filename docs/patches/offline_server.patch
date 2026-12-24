@@ -1,0 +1,96 @@
+--- a/reborn/server/offline_server.py
++++ b/reborn/server/offline_server.py
+@@ -66,7 +66,7 @@
+ # overflows when it adds rewards locally (INT32 max is 2 147 483 647).
+ MAX_CURRENCY = 999999999
+ DEFAULT_SAVE = {"uid": 10001, "aid": 10001, "name": "", "gender": 1, "guide_finish": 255,
+-                "gold": MAX_CURRENCY, "star": MAX_CURRENCY, "diamond": MAX_CURRENCY}
++                "gold": MAX_CURRENCY, "star": MAX_CURRENCY, "diamond": MAX_CURRENCY, "bot_count": 30}
+ 
+ 
+ def load_save():
+@@ -166,9 +166,9 @@
+     conn.send("S_LOGIN_JOIN_QUEUE", {"conn_key": "offline_conn", "queue_pos": -1, "line_time": 0.0})
+ 
+ 
+-def enter_game(conn):
++def enter_game(conn, relogin=0):
+     conn.send("S_LOGIN_RES", {"err_code": 0, "err_msg": "", "info": {"client_version": "", "login_key": "offline_key"},
+-                              "is_relogin": 0, "server_region": "EU"})
++                              "is_relogin": 1 if relogin else 0, "server_region": "EU"})
+     conn.send("S_AVATAR_GAME_PLAYER", {
+         "uid": SAVE["uid"], "aid": SAVE["aid"], "name": SAVE["name"], "gender": SAVE["gender"],
+         "guide_finish": SAVE["guide_finish"], "is_inner_host": 0, "is_daily_first": 0, "good_uid": 0,
+@@ -190,6 +190,13 @@
+ @handler("C_LOGIN_ENTER")
+ def on_login_enter(conn, msg):
+     enter_game(conn)
++
++
++@handler("C_LOGIN_RELOGIN")
++def on_login_relogin(conn, msg):
++    """The client reconnected after the connection dropped (e.g. server restarted): log it back in."""
++    log("relogin uid=%s client_version=%r" % (msg.get("uid"), msg.get("client_version")))
++    enter_game(conn, relogin=1)
+ 
+ 
+ @handler("C_LOGIN_RAND_NAME")
+@@ -517,6 +524,11 @@
+     conn.stage = "prepare"
+     conn.player_pos = None
+     conn.loot, conn.inv = loot.Loot(), loot.Inventory()
++    # This newer client's guide prompt sums the bag's material amount every tick and crashes
++    # (int + None) until the common material exists in the bag: create it at 0 from the start.
++    mat_entry, _ = conn.inv.add_bag(COMMON_MATERIAL, 0)
++    conn.send("S_FIGHT_ADD_BAG_ITEM", {"unit_id": mat_entry["uid"], "item_id": COMMON_MATERIAL,
++                                        "amount": 0, "gain_amount": 0})
+     conn.ground = bots.GroundMap()
+     threading.Thread(target=loot_brain, args=(conn,), daemon=True).start()
+     threading.Thread(target=ground_mapper, args=(conn,), daemon=True).start()
+@@ -524,6 +536,23 @@
+     if conn.bots:
+         log("%d bots in this match" % len(conn.bots), console=True)
+         threading.Thread(target=bot_brain, args=(conn,), daemon=True).start()
++    threading.Thread(target=auto_start_when_bots_ready, args=(conn,), daemon=True).start()
++
++
++def auto_start_when_bots_ready(conn):
++    """Offline convenience: start the match automatically once the bots have joined the
++    pre-lobby (or after a timeout when there are none). Typing `start` in the ~ console
++    still starts it earlier."""
++    t0 = time.time()
++    while conn.alive and not getattr(conn, "match_started", False) and conn.stage == "prepare":
++        bots_ = getattr(conn, "bots", [])
++        ready = bool(bots_) and all(b.state == "lobby" for b in bots_)
++        waited = time.time() - t0
++        if (ready and waited >= 6.0) or waited >= 30.0:
++            break
++        time.sleep(0.2)
++    if conn.alive and not getattr(conn, "match_started", False):
++        log("auto-start: %s" % cmd_start(""), console=True)
+ 
+ 
+ ACTIVE_BATTLE = {"conn": None}
+@@ -628,6 +657,22 @@
+ 
+ @handler("C_FIGHT_END_PARACHUTE")
+ def on_end_parachute(conn, msg):
++    finish_parachute(conn)
++
++
++@handler("C_FIGHT_SYNC_TOUCH_GROUND")
++def on_touch_ground(conn, msg):
++    """This client does not always send C_FIGHT_END_PARACHUTE when it lands (seen on 3.0.271.0):
++    the first ground contact after the jump also ends the parachute."""
++    if getattr(conn, "jumped", False) and not getattr(conn, "parachute_ended", False):
++        finish_parachute(conn)
++
++
++def finish_parachute(conn):
++    """Landing: guess the bots' landing height and give the pickaxe back (the jump clears it)."""
++    if getattr(conn, "parachute_ended", False):
++        return
++    conn.parachute_ended = True
+     # bots whose landing ground is still unknown: guess the height the player landed at
+     if getattr(conn, "player_pos", None):
+         conn.ground_guess_y = conn.player_pos[1]

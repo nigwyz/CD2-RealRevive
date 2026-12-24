@@ -1,0 +1,23 @@
+# Game files / local working copies (never commit)
+Creative DestructionS18/
+Creative DestructionS18.zip
+Creative Destruction*/
+work/
+publish/
+Documents/
+*.npk
+client.exe
+
+# Reborn runtime state
+reborn/server/logs/
+reborn/server/save/
+reborn/backup/
+reborn/server/__pycache__/
+__pycache__/
+*.pyc
+*.log
+
+# Local Python / OS noise
+.venv/
+Thumbs.db
+desktop.ini

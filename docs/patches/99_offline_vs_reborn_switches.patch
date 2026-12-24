@@ -1,0 +1,81 @@
+--- a/reborn/client_mod/src/switches.py
++++ b/client_patch/99_offline.py
+@@ -1349,6 +1349,16 @@
+         pass
+ 
+ 
++def _offline_poll_start():
++    """Deferred start of the Reborn offline hooks (CDRevive's SDK replacement handles login here,
++    so there is no social channel login callback to trigger _poll_debug_traces)."""
++    try:
++        _poll_debug_traces()
++    except Exception:
++        import traceback
++        offline_log('offline poll start failed', traceback.format_exc())
++
++
+ def _install_offline_hooks():
+     import sys
+     if not isinstance(sys.stderr, _LogStream):
+@@ -1359,7 +1369,60 @@
+         social.get_channel = lambda *a: _channel
+         offline_log('offline hooks installed')
+     except Exception as e:
+-        offline_log('hook install failed', repr(e))
++        offline_log('social hook skipped', repr(e))
++    # In this client CDRevive's patch logs in for us (there is no social channel login
++    # callback to trigger _poll_debug_traces), so start the offline hooks on our own once
++    # the lobby module is loaded: post-import hook + timer + g.callback fallbacks.
++    started = [False]
++
++    def _start(*a):
++        if started[0]:
++            return
++        started[0] = True
++        _offline_poll_start()
++
++    class _StartHook(object):
++        def __init__(self):
++            self._busy = set()
++
++        def find_module(self, fullname, path=None):
++            if fullname == 'game_world.GWLobby' and fullname not in self._busy:
++                return self
++            return None
++
++        def load_module(self, fullname):
++            if fullname in sys.modules:
++                _start()
++                return sys.modules[fullname]
++            self._busy.add(fullname)
++            try:
++                __import__(fullname)
++            finally:
++                self._busy.discard(fullname)
++            _start()
++            return sys.modules[fullname]
++
++    try:
++        sys.meta_path.insert(0, _StartHook())
++        offline_log('start hook installed')
++    except Exception as e:
++        offline_log('start hook failed', repr(e))
++    if 'game_world.GWLobby' in sys.modules:
++        _start()
++        return
++    try:
++        import game3d
++        game3d.delay_exec(1500, _start, (), False)
++        offline_log('offline hooks scheduled (game3d)')
++        return
++    except Exception as e:
++        offline_log('game3d schedule not available at load', repr(e))
++    try:
++        import g
++        g.callback(0.5, _start)
++        offline_log('offline hooks scheduled (g.callback)')
++    except Exception as e:
++        offline_log('g schedule failed', repr(e))
+ 
+ 
+ _install_offline_hooks()
