@@ -23,6 +23,7 @@ import traceback
 
 import bots
 import loot
+import storm
 from nexproto import Protocol
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -507,6 +508,12 @@ def battle_start_prepare(conn):
     conn.fight_started = True
     now = time.time()
     spawn = SAVE.get("debug_spawn", PRE_LOBBY_SPAWN)
+    # player vitals (server-authoritative; pushed to the client through S_FIGHT_PLAYER_UPDATE)
+    conn.hp, conn.shield = PLAYER_MAX_HP, 0
+    conn.live_state = PLAYER_LIVE_STATE_ALIVE
+    conn.kills = 0
+    conn.damage_dealt = 0
+    conn.match_over = False
     conn.send("S_FIGHT_STATE_INFO", {"stage": STAGE_PREPARE, "start_stage_time": int(now)})
     send_frame(conn, [("S_FIGHT_PLAYER_INIT", {
         "unit_id": PLAYER_UNIT_ID,
@@ -553,6 +560,88 @@ def auto_start_when_bots_ready(conn):
         time.sleep(0.2)
     if conn.alive and not getattr(conn, "match_started", False):
         log("auto-start: %s" % cmd_start(""), console=True)
+
+
+def alive_bots(conn):
+    return sum(1 for b in getattr(conn, "bots", []) if b.state not in ("dead", "gone"))
+
+
+def send_vitals(conn, extra=None):
+    """Push the player's HP / shield / live_state to the client (HP bar, hit flash, death)."""
+    basic = {"hp": int(conn.hp), "shield": int(conn.shield), "live_state": int(conn.live_state)}
+    if extra:
+        basic.update(extra)
+    send_frame(conn, [("S_FIGHT_PLAYER_UPDATE", {"unit_id": PLAYER_UNIT_ID, "move_info": {}, "avatar_basic": basic})])
+
+
+def finish_match(conn, win, killer="", dead_reason=0):
+    """End of the match for the player: S_FIGHT_OVER (+ S_FIGHT_END when winning) and a log line."""
+    if getattr(conn, "match_over", False):
+        return
+    conn.match_over = True
+    total = min(127, max(1, len(getattr(conn, "bots", [])) + 1))
+    if win:
+        rank = 1
+    else:
+        conn.live_state = PLAYER_LIVE_STATE_DEAD
+        conn.hp = 0
+        conn.shield = 0
+        rank = min(127, max(2, alive_bots(conn) + 1))
+    kills = int(getattr(conn, "kills", 0))
+    gold = 50 + 20 * kills + (200 if win else 0)
+    live_exp, kill_exp, rank_exp = 0, 20 * kills, 50 + (100 if win else 10)
+    conn.send("S_FIGHT_OVER", {
+        "is_win": 1 if win else 0, "total": total, "rank": rank, "timeout": 15, "killer": killer,
+        "reward": gold, "dead_reason": dead_reason, "team_mode": 1, "team_remain": 0, "reconnect": 0,
+        "road_map": [], "kill_map": [], "kill": kills, "human_damage": int(getattr(conn, "damage_dealt", 0)),
+        "build_num": int(getattr(conn, "builds", 0)), "move_dist": 0, "collect_material_num": 0,
+        "building_damaged": 0, "first_fight": 0, "gender": SAVE.get("gender", 1), "live_exp": live_exp,
+        "kill_exp": kill_exp, "rank_exp": rank_exp, "battle_gold_num": gold, "level": SAVE.get("lv", 1),
+        "exp": SAVE.get("exp", 0), "appearance": player_appearance(),
+        "alive_team_num": 0 if win else alive_bots(conn), "death_time": 0 if win else int(time.time()),
+    })
+    if win:
+        conn.send("S_FIGHT_END", {"winner": SAVE.get("name", ""), "timeout": 15, "team_mode": 1})
+    log("match over: win=%s rank=%d/%d killer=%r dead_reason=%s kills=%d" % (
+        bool(win), rank, total, killer, dead_reason, kills), console=True)
+
+
+def check_victory(conn):
+    """The last player standing wins: send the victory result (S_FIGHT_OVER + S_FIGHT_END)."""
+    if getattr(conn, "match_over", False) or getattr(conn, "live_state", 0) != PLAYER_LIVE_STATE_ALIVE:
+        return
+    if not getattr(conn, "match_started", False) or getattr(conn, "stage", "") in ("prepare", "show"):
+        return
+    if alive_bots(conn) == 0:
+        finish_match(conn, win=1)
+
+
+def player_die(conn, killer="", dead_reason=0):
+    """The player died: push the final vitals, then the result screen."""
+    if getattr(conn, "live_state", 0) == PLAYER_LIVE_STATE_DEAD:
+        return
+    conn.live_state = PLAYER_LIVE_STATE_DEAD
+    send_vitals(conn)
+    finish_match(conn, win=0, killer=killer, dead_reason=dead_reason)
+
+
+@handler("C_FIGHT_QUIT")
+def on_fight_quit(conn, msg):
+    """The player pressed Leave / Exit: end the battle. The client sends C_FIGHT_QUIT either on the
+    battle connection or on the lobby connection, so end the active battle either way and only close
+    the connection that actually belongs to the battle."""
+    log("C_FIGHT_QUIT: leaving the match (kind=%s stage=%s)" % (conn.kind, getattr(conn, "stage", "?")), console=True)
+    battle = ACTIVE_BATTLE.get("conn")
+    if battle is not None:
+        battle.match_over = True
+        battle.stage = "lobby"
+        if battle is conn:
+            battle.leaving = True
+        elif battle.alive:
+            battle.leaving = True          # its client_loop closes the battle socket
+    if conn is not battle:
+        conn.match_over = True
+        conn.stage = "lobby"
 
 
 ACTIVE_BATTLE = {"conn": None}
@@ -623,6 +712,11 @@ def run_match_timeline(conn, start_at):
         "open_door_time": int(t0) + AIRLINE_DOOR_DELAY, "force_jump_time": int(t0 + bus),
         "left_player_num": aboard_count(conn), "is_spec_airline": 0, "airstrike_time": 0, "broken_time": 0,
         "duration": int(bus)}]})
+    # storm circle: starts when the bus takes off (stage START), like the sister revival
+    conn.storm = storm.load_storm_from_env(os.path.join(HERE, "data"), fight_id=FIGHT_STATE.get("fight_id", 1))
+    if conn.storm is not None:
+        conn.storm.start(t0)
+        threading.Thread(target=storm_brain, args=(conn,), daemon=True).start()
     while conn.alive and time.time() < t0 + bus:
         time.sleep(1.0)
         now = time.time()
@@ -634,6 +728,44 @@ def run_match_timeline(conn, start_at):
     conn.stage = "air"
     if conn.alive:
         conn.send("S_FIGHT_AIRLINE_LEAVE", {"airline_id": AIRLINE_ID})
+
+
+def storm_brain(conn):
+    """Sends S_FIGHT_UPDATE_POISON_STATUS on every storm change and raises the 1 Hz damage flag."""
+    st = getattr(conn, "storm", None)
+    while conn.alive and st is not None and conn.storm is st and not getattr(conn, "match_over", False):
+        now = time.time()
+        try:
+            st.tick(now)
+            if st.dirty:
+                st.dirty = False
+                conn.send("S_FIGHT_UPDATE_POISON_STATUS", st.message(now))
+            if st.pending_damage:
+                st.pending_damage = False
+                apply_zone_damage(conn, st, now)
+            check_victory(conn)
+        except Exception:
+            log("storm tick failed\n%s" % traceback.format_exc())
+            time.sleep(0.5)
+        time.sleep(0.1)
+
+
+def apply_zone_damage(conn, st, now):
+    """1 Hz zone tick: the player outside the current circle loses HP (the zone ignores shields)."""
+    dmg = st.damage_now()
+    if dmg <= 0 or getattr(conn, "live_state", 0) != PLAYER_LIVE_STATE_ALIVE:
+        return
+    # only after landing: in the plane / under parachute the zone does not hurt
+    if not getattr(conn, "parachute_ended", False) or getattr(conn, "match_over", False):
+        return
+    pos = getattr(conn, "player_pos", None)
+    if not pos or not st.outside(pos, now):
+        return
+    conn.hp = max(0, int(conn.hp) - dmg)
+    log("storm: player outside (phase %s dmg %d) -> hp %d" % (st.phase["id"], dmg, conn.hp))
+    send_vitals(conn)
+    if conn.hp <= 0:
+        player_die(conn, killer="", dead_reason=1)  # 1 = died in the storm
 
 
 @handler("C_FIGHT_START_PARACHUTE")
@@ -971,8 +1103,13 @@ def on_pick_item(conn, msg):
 
 @handler("C_FIGHT_CLOSE_COMBAT_HIT")
 def on_close_combat_hit(conn, msg):
-    """Pickaxe hit: chests lose a point, the last one opens them (scenery: see on_destruct_hit)."""
+    """Pickaxe hit: bots lose HP (killed at 0), chests lose a point, the last one opens them (scenery: see on_destruct_hit)."""
     uid = msg.get("hit_unit", 0)
+    bot = bot_by_uid(conn, uid)
+    if bot is not None and bot.state == "ground":
+        part = int(msg.get("hit_part") or 2)
+        damage_bot(conn, bot, MELEE_DAMAGE, time.time(), hit_part=part, item_id=1001)
+        return
     chest = getattr(conn, "loot", None) and conn.loot.chests.get(uid)
     if not chest or chest["hp"] <= 0:
         return
@@ -1328,6 +1465,20 @@ BOT_EQUIP_UNIT_BASE = 9000000
 BOT_GUN_SLOT = 101
 GUN_DAMAGE = {"11": 16, "12": 45, "13": 13, "14": 18, "15": 60}    # pistol, shotgun, smg, rifle, sniper
 GUN_RATE = {"11": 0.45, "12": 0.9, "13": 0.15, "14": 0.22, "15": 1.6}
+
+
+def _load_cd_table(name):
+    """A data table dumped from the client into data/cd_tables (ca_info_gun, ca_info_drama, ...)."""
+    try:
+        with open(os.path.join(HERE, "data", "cd_tables", name + ".json"), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        log("cd table %s missing: %s" % (name, traceback.format_exc(limit=1)))
+        return {}
+
+
+GUNS_CD = {int(k): v for k, v in _load_cd_table("ca_info_gun").items()}
+MELEE_DAMAGE = 35.0   # pickaxe hit on a player/bot (sister revival value; ca_info_close_combat has no damage column)
 DEAD_BODY_SECONDS = 6.0
 PLAYER_LIVE_STATE_DEAD = 3
 
@@ -1376,7 +1527,117 @@ def bot_pick_goal(conn, b):
     return msgs
 
 
+def player_in_play(conn):
+    """True once the human is on the ground, alive and the match is still running."""
+    return (getattr(conn, "live_state", 0) == PLAYER_LIVE_STATE_ALIVE
+            and getattr(conn, "parachute_ended", False)
+            and not getattr(conn, "match_over", False))
+
+
+def bot_by_uid(conn, uid):
+    for b in getattr(conn, "bots", []):
+        if b.unit_id == uid:
+            return b
+    return None
+
+
+def weapon_item_from_equip(conn, equip):
+    """Resolve the gun item id from C_FIGHT_FIRE_HIT.equip (equip uid, item id or slot)."""
+    try:
+        eq = int(equip or 0)
+    except Exception:
+        eq = 0
+    inv = getattr(conn, "inv", None)
+    if inv is not None:
+        for slot, w in inv.weapons.items():
+            if eq and eq in (w.get("uid"), w.get("item_id"), slot):
+                return w.get("item_id", 0)
+    if eq in GUNS_CD:
+        return eq
+    if inv is not None and inv.weapons:
+        return next(iter(inv.weapons.values())).get("item_id", 0)
+    return 0
+
+
+def gun_damage(item_id, hit_part=2):
+    """Bullet damage from the client's own ca_info_gun: max_damage x headshot_rate / 0.8 limbs / 1.0."""
+    g = GUNS_CD.get(int(item_id or 0)) or {}
+    base = float(g.get("max_damage") or 0) or 20.0
+    if hit_part == 1:
+        mult = float(g.get("headshot_rate") or 2.0)
+    elif hit_part in (3, 4, 5, 6):
+        mult = 0.8
+    else:
+        mult = 1.0
+    return base * mult
+
+
+def damage_bot(conn, bot, dmg, now, hit_part=2, item_id=0):
+    """The player hurt a bot (bullet or pickaxe): apply damage, push its HP, kill it at 0."""
+    if bot is None or bot.state != "ground" or getattr(conn, "match_over", False):
+        return
+    if not getattr(conn, "match_started", False) or getattr(conn, "stage", "") in ("prepare", "show", "lobby"):
+        return
+    dmg = max(1, int(round(dmg)))
+    bot.hp -= dmg
+    conn.damage_dealt = getattr(conn, "damage_dealt", 0) + dmg
+    if bot.hp > 0:
+        if bot.in_aoi:
+            send_frame(conn, [bot_update_msg(bot, {}, {"hp": int(bot.hp)})], quiet=True)
+        return
+    bot.hp, bot.state, bot.dead_at, bot.walk = 0, "dead", now, None
+    conn.kills += 1
+    if bot.in_aoi:
+        send_frame(conn, [bot_update_msg(bot, {}, {"hp": 0, "live_state": PLAYER_LIVE_STATE_DEAD})], quiet=True)
+    conn.send("S_FIGHT_KILL_NOTICE", {"notice": "tips_killer1", "kill_type": 1, "kill_count": int(conn.kills),
+                                      "kill_count_tip": 1, "reason": "dy", "die_type": 1, "victim_name": bot.name})
+    send_player_num(conn, alive_count(conn))
+    log("you killed %s (%d alive, %d kills)" % (bot.name, alive_count(conn), conn.kills), console=True)
+    check_victory(conn)
+
+
+def damage_player(conn, dmg, attacker=""):
+    """A bot hit the player: shield first, then HP (the client HUD updates from S_FIGHT_PLAYER_UPDATE)."""
+    if not player_in_play(conn):
+        return
+    dmg = max(1, int(round(dmg)))
+    to_shield = min(int(conn.shield), dmg)
+    conn.shield -= to_shield
+    to_hp = min(int(conn.hp), dmg - to_shield)
+    conn.hp -= to_hp
+    log("bot %s hit you: -%d (shield -%d, hp -%d) -> hp %d shield %d" % (
+        attacker, dmg, to_shield, to_hp, conn.hp, conn.shield))
+    send_vitals(conn)
+    if conn.hp <= 0:
+        player_die(conn, killer=attacker, dead_reason=0)
+
+
+@handler("C_FIGHT_FIRE_HIT")
+def on_fire_hit(conn, msg):
+    handle_fire_hits(conn, [msg])
+
+
+@handler("C_FIGHT_FIRE_HIT_EX")
+def on_fire_hit_ex(conn, msg):
+    handle_fire_hits(conn, msg.get("fire_list") or [])
+
+
+def handle_fire_hits(conn, hits):
+    """Client-declared bullet hits (C_FIGHT_FIRE_HIT / _EX): damage the bot that was hit."""
+    now = time.time()
+    for hit in hits:
+        if not isinstance(hit, dict) or hit.get("fight_stage") == 1:
+            continue
+        bot = bot_by_uid(conn, hit.get("hit_unit_id"))
+        if bot is None:
+            continue
+        part = int(hit.get("hit_part") or 2)
+        item_id = weapon_item_from_equip(conn, hit.get("equip"))
+        damage_bot(conn, bot, gun_damage(item_id, part), now, hit_part=part, item_id=item_id)
+
+
 def find_enemy(conn, b):
+    """Nearest target in sight: another bot, or the human player (once landed and alive)."""
     best, best_d = None, BOT_SIGHT * BOT_SIGHT
     for o in conn.bots:
         if o is b or o.state != "ground" or o.hp <= 0:
@@ -1384,6 +1645,11 @@ def find_enemy(conn, b):
         d = (o.pos[0] - b.pos[0]) ** 2 + (o.pos[2] - b.pos[2]) ** 2
         if d < best_d:
             best, best_d = o, d
+    pp = getattr(conn, "player_pos", None)
+    if pp and player_in_play(conn):
+        d = (pp[0] - b.pos[0]) ** 2 + (pp[2] - b.pos[2]) ** 2
+        if d < best_d and abs(pp[1] - b.pos[1]) < 600:
+            best, best_d = "player", d
     return best, best_d ** 0.5
 
 
@@ -1399,6 +1665,7 @@ def bot_die(conn, victim, killer, now):
             "reason": "", "die_type": 1, "victim_name": victim.name}))
     send_player_num(conn, alive_count(conn))
     log("bots: %s killed %s (%d alive)" % (killer.name, victim.name, alive_count(conn)))
+    check_victory(conn)
     return msgs
 
 
@@ -1408,18 +1675,23 @@ def bot_fire(conn, b, enemy, dist, now, rng):
     cls = b.weapon.get("class", "14")
     b.next_shot = now + GUN_RATE.get(cls, 0.3) * rng.uniform(0.8, 1.5)
     b.walk = None
-    b.dir = bots.heading_deg(enemy.pos[0] - b.pos[0], enemy.pos[2] - b.pos[2])
+    target_pos = (getattr(conn, "player_pos", None) or b.pos) if enemy == "player" else enemy.pos
+    b.dir = bots.heading_deg(target_pos[0] - b.pos[0], target_pos[2] - b.pos[2])
     msgs = []
     if near_player(conn, b.pos):
         msgs.append(bot_update_msg(b, bot_move_info(b, b.pos, now, {"move_v": 0.0}),
                                    {"move_state": bots.MOVE_STATE_STOP}))
         msgs.append(bot_action_msg(b, bots.ACTION_SHOOT, bots.msgpack_shoot_mode(1)))
     if rng.random() < max(0.15, 0.55 - dist / 1500.0):
-        enemy.hp -= GUN_DAMAGE.get(cls, 18)
-        if enemy.hp <= 0:
-            msgs += bot_die(conn, enemy, b, now)
-        elif enemy.in_aoi:
-            send_frame(conn, [bot_update_msg(enemy, {}, {"hp": enemy.hp})], quiet=True)
+        dmg = GUN_DAMAGE.get(cls, 18)
+        if enemy == "player":
+            damage_player(conn, dmg, b.name)
+        else:
+            enemy.hp -= dmg
+            if enemy.hp <= 0:
+                msgs += bot_die(conn, enemy, b, now)
+            elif enemy.in_aoi:
+                send_frame(conn, [bot_update_msg(enemy, {}, {"hp": enemy.hp})], quiet=True)
     return msgs
 
 
@@ -1759,11 +2031,17 @@ def client_loop(conn, on_connect):
                     fn(conn, data or {})
                 except Exception:
                     log("handler %s failed\n%s" % (name, traceback.format_exc()))
+                if getattr(conn, "leaving", False):
+                    break
             elif name not in QUIET_MESSAGES:
                 log("%s (%d,%d) %s" % (name or "?", cmd, sub, short(data, 600)), "unhandled.log")
     except (ConnectionError, OSError) as e:
         log("[%s] socket error %s" % (conn.kind, e))
     conn.alive = False
+    try:
+        conn.sock.close()
+    except Exception:
+        pass
     log("[%s] disconnect %s" % (conn.kind, conn.addr))
 
 

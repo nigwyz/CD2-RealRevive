@@ -11,13 +11,14 @@ and a client patch loader. Offline first, then real multiplayer.
 Working offline with the CDRevive-patched Season-18 PC client (client build `3.0.36.290869`, proto `3.0.271.0`):
 
 - login without NetEase → lobby → **Play** → pre-lobby island with bots (default 30, up to 99)
-- automatic match start (6 s after the bots joined) → countdown → players presentation → bus → jump → parachute
-- landing (with pickaxe re-equip), loot & chests generated around the player, destructible scenery, building
-- bots land, loot, walk and shoot each other
+- automatic match start (6 s after the bots joined) → countdown → players presentation → bus → jump → parachute → landing (pickaxe re-equipped)
+- loot & chests generated around the player, destructible scenery, building
+- **storm circle**: CD's own `ca_info_drama` (8 phases, 25.5 min, 0–5 HP/s), HUD timer, shrinking wall, 1 Hz zone damage after landing
+- **combat**: bots land, loot, shoot each other and **you**; you can shoot/pickaxe bots (damage from `ca_info_gun`, headshot/limb multipliers), kills and kill feed
+- **results**: death → `S_FIGHT_OVER` → spectating → **Leave** → lobby; last one standing → `S_FIGHT_OVER` + `S_FIGHT_END` → victory result screen
 - server restart / reconnect returns the client to the lobby (`C_LOGIN_RELOGIN`)
 
-Not there yet (next milestones): storm circle, end-of-match results / victory screen, damage on the player,
-bots attacking the player, healing, then two-PC multiplayer.
+Not there yet: healing/shield consumables, bot wall collision, loot drops on bot death, pickup retry quirk, then Phase 2 (two-PC multiplayer).
 
 ## What is in this repo
 

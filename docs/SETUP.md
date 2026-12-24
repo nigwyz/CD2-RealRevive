@@ -77,9 +77,21 @@ client); do not click inside the server console.
 
 Console (`~` or `²` key): `bots N` (0–99, default 30, takes effect next match), `start`, `botview`, `noclip`.
 
+### Test knobs (environment variables for the server)
+
+| Variable | Default | Effect |
+|---|---|---|
+| `CDR_CIRCLE_SPEED` | `1.0` | Divides all storm waits/shrinks (25.5 min at 1.0; `10` = 153 s full storm) |
+| `CDR_ZONE_DAMAGE` | `1.0` | Multiplies zone damage per second (`max(1, round(hurt × mult))`, shield ignored) |
+| `CDR_STORM_OFF` | `0` | `1` = no storm at all |
+
+Example fast test: `$env:CDR_CIRCLE_SPEED='10'; $env:CDR_ZONE_DAMAGE='3'; python reborn\server\offline_server.py`.
+
 ## 7. Check
 
-- `reborn\server\logs\server.log` — message log; `unhandled.log` — client messages without a handler
+- `reborn/server/data/cd_tables/` — `ca_info_drama.json` (storm phases, used by `storm.py`) and `ca_info_gun.json`
+  (weapon damage, used by the combat pipeline). Both dumped from the live client.
+- `reborn/server/logs/server.log` — message log; `unhandled.log` — client messages without a handler
 - `Documents\offline_mod.log` — Reborn client hooks log (should show `start hook installed`, `debug traces
   installed`, `console installed`, `destruct hits installed`, `bot button installed`, ...)
 - `Documents\cdrevive\cdrevive.log` / `client_script.log` — CDRevive patch logs
@@ -88,9 +100,16 @@ Console (`~` or `²` key): `bots N` (0–99, default 30, takes effect next match
 
 - After a successful pickup the client keeps re-asking for the same item until you walk away (server answers
   `succ: 0`; the item is already in your bag).
-- No storm circle and no end-of-match / victory screen yet (Reborn v1.2 scope).
-- Bots fight each other only; they neither attack the player nor take damage from the player yet.
+- Healing / shield consumables are not wired yet (items can be picked up but `C_FIGHT_USE_ITEM` is unhandled).
+- Bots follow ground height only — no wall collision, they can walk through houses/scenery.
+- Bots do not drop loot on death; no airdrops; no vehicles/traps.
 - CDRevive's own patch logs unrelated tracebacks from time to time (`helper.imagecache`, `structure_manager`…).
+
+## What works today
+
+Login → lobby → Play → pre-lobby with bots → auto-start → show → bus → jump → land → loot/chests → destructible
+scenery → building → **storm (8 phases, HUD, zone damage)** → **bots shoot each other and you, you can shoot/pickaxe
+them** → **death result → spectating → Leave → lobby** or **victory result screen (S_FIGHT_OVER + S_FIGHT_END)**.
 
 ## Removing
 

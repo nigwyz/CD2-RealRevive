@@ -52,8 +52,23 @@ Client-side `boot.py` change (not shipped, documented in `SETUP.md` §5): add `'
 - Upstream `README.md` is kept as `docs/REBORN-UPSTREAM-README.md`; root `README.md` is this project's.
 - Upstream `docs/banner.jpg`.
 
+## 5. Phase 1 — offline full match: storm, zone damage, results, combat
+
+Added after the first commit.
+
+| Change | Why |
+|---|---|
+| **New `reborn/server/storm.py`** — storm state machine fed by `reborn/server/data/cd_tables/ca_info_drama.json` (8 phases, radius 34000→12288→6144→4096→2048→1024→512→0, waits/shrinks, hurt 0/1/2/3/5), random next centre inside `(r−nr)×ratio`, 1 Hz clock. Env knobs: `CDR_CIRCLE_SPEED` (default 1.0; 10 = 153 s), `CDR_ZONE_DAMAGE` (default 1.0), `CDR_STORM_OFF=1` | CD's own storm table, dumped from the live client (`ca.info_drama.gData`) |
+| Storm wired in `run_match_timeline`: starts when the bus takes off (stage START), `S_FIGHT_UPDATE_POISON_STATUS` (23,122 — same 13-field layout as the table) sent on every transition; `storm_brain` thread ticks at 10 Hz; `apply_zone_damage` at 1 Hz | Client shows "Safe zone shrinks in mm:ss", shrinking wall and countdown |
+| **New `reborn/server/data/cd_tables/`** — `ca_info_drama.json` (storm) and `ca_info_gun.json` (weapon stats: `max_damage`, `headshot_rate`, `shoot_anim_time`, `boom_range`…). The other 39 tables dumped locally (item/game_item/structure_level/buff/close_combat/…) are reference only and not shipped | Runtime needs these two; verified on the live client |
+| **Player vitals + death**: `conn.hp / shield / live_state / kills / damage_dealt / match_over`; `send_vitals()` pushes `S_FIGHT_PLAYER_UPDATE.avatar_basic {hp, shield, live_state}`; zone damage ignores shield, only after landing; 0 HP → `player_die()` → `S_FIGHT_OVER {is_win:0, total, rank=alive_bots+1, killer, dead_reason:1, …}`; client switches to spectating | Verified: HP drops in the HUD, death opens the spectating view (Leave button) |
+| **Victory**: `check_victory()` (no bots alive after start) → `finish_match(win=1)` sends `S_FIGHT_OVER {is_win:1, rank:1, reward…}` + `S_FIGHT_END {winner, timeout, team_mode}` → full CD result screen (stats, map legend, rewards, player card) | Verified with `bots 0` at bus take-off |
+| **`C_FIGHT_QUIT` handler** + `client_loop` closes the socket when `conn.leaving`; ends the active battle whether the message comes on the battle or the gate connection | Verified: Leave → `C_FIGHT_QUIT` → battle closes → `C_GAME_WATCH_QUIT` + `C_GAME_SWITCH_TO_LOBBY_FROM_BATTLE` → lobby |
+| **Combat — player → bots**: `C_FIGHT_FIRE_HIT` / `C_FIGHT_FIRE_HIT_EX` → hit bot = `max_damage × headshot_rate` (head, `hit_part == 1`), ×0.8 limbs (3–6), ×1.0 body from `ca_info_gun`; pickaxe `C_FIGHT_CLOSE_COMBAT_HIT` on a bot = 35; bot HP pushed via `S_FIGHT_PLAYER_UPDATE`; at 0 → dead, `S_FIGHT_KILL_NOTICE`, kill counter, `check_victory` | Weapons do table damage, kills count toward the result screen |
+| **Combat — bots → player**: bots pick the human once landed/alive (`find_enemy` returns `"player"`), shoot on their cadence/accuracy roll; `damage_player()` = shield first then HP → `S_FIGHT_PLAYER_UPDATE`; 0 HP → death result with killer name | Bots fight the player, not only each other |
+
+Known gaps at this point: healing/shield consumable use (`C_FIGHT_USE_ITEM` / `C_FIGHT_CANCEL_MEDICINE`), auto-pick retry quirk, bots walk through walls (they only follow ground height; no collision-aware pathing), no bot loot drops on death.
+
 ## Known issues / next
 
-See `docs/SETUP.md` §Known issues and `docs/NOTES.md`. Next milestone: storm circle (`ca_info_drama` from the
-client), player HP/shield/damage + healing, bots attacking the player, `S_FIGHT_OVER` + `S_FIGHT_END` results and
-return to lobby — then multiplayer.
+See `docs/SETUP.md` §Known issues and `docs/NOTES.md`.
